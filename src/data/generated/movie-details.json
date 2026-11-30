@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T04:56:09.936Z",
+  "generatedAt": "2026-11-30T20:36:39.729Z",
   "movies": {
     "avatar-aang-the-last-airbender-2026": {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -32266,11 +32266,11 @@
       "crew": [
         {
           "name": "Gints Zilbalodis",
-          "job": "Director"
+          "job": "Original Music Composer"
         },
         {
           "name": "Gints Zilbalodis",
-          "job": "Original Music Composer"
+          "job": "Director"
         },
         {
           "name": "Gints Zilbalodis",
@@ -32293,11 +32293,11 @@
           "job": "Screenplay"
         },
         {
-          "name": "Matīss Kaža",
+          "name": "Ron Dyens",
           "job": "Producer"
         },
         {
-          "name": "Ron Dyens",
+          "name": "Matīss Kaža",
           "job": "Producer"
         },
         {
@@ -32306,8 +32306,8 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:55:59.568Z",
-        "tmdbVoteAverage": 8.042,
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.400Z",
+        "tmdbVoteAverage": 8,
         "tmdbVoteCount": 3207
       },
       "synopsis": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together."
@@ -120932,7 +120932,7 @@
       "id": "squid-game-making-season-2-2025",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:55:59.660Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.460Z",
         "tmdbVoteAverage": 8.316,
         "tmdbVoteCount": 463
       },
@@ -151230,7 +151230,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:55:59.800Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.505Z",
         "tmdbVoteAverage": 6.2,
         "tmdbVoteCount": 10
       },
@@ -163958,7 +163958,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:55:59.892Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.624Z",
         "tmdbVoteAverage": 8.398,
         "tmdbVoteCount": 320
       },
@@ -201872,7 +201872,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:55:59.987Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.547Z",
         "tmdbVoteAverage": 6.607,
         "tmdbVoteCount": 28
       },
@@ -242974,7 +242974,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.117Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.843Z",
         "tmdbVoteAverage": 8.2,
         "tmdbVoteCount": 15
       },
@@ -243609,7 +243609,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.212Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.674Z",
         "tmdbVoteAverage": 8.128,
         "tmdbVoteCount": 1798
       },
@@ -291124,7 +291124,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.315Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.715Z",
         "tmdbVoteAverage": 6.8,
         "tmdbVoteCount": 100
       },
@@ -330452,7 +330452,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.409Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.760Z",
         "tmdbVoteAverage": 6.2,
         "tmdbVoteCount": 13
       },
@@ -381119,7 +381119,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.502Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.887Z",
         "tmdbVoteAverage": 8.3,
         "tmdbVoteCount": 66
       },
@@ -381704,16 +381704,16 @@
           "job": "Original Music Composer"
         },
         {
-          "name": "Fabienne Rawley",
+          "name": "Jeff Draheim",
           "job": "Editor"
         },
         {
-          "name": "Jeff Draheim",
+          "name": "Fabienne Rawley",
           "job": "Editor"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.597Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.925Z",
         "tmdbVoteAverage": 8.073,
         "tmdbVoteCount": 395
       },
@@ -383785,7 +383785,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.694Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.975Z",
         "tmdbVoteAverage": 7.907,
         "tmdbVoteCount": 427
       },
@@ -385398,7 +385398,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.784Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.463Z",
         "tmdbVoteAverage": 7.8,
         "tmdbVoteCount": 191
       },
@@ -388455,12 +388455,16 @@
       "id": "if-anything-happens-i-love-you-2020",
       "crew": [
         {
+          "name": "Will McCormack",
+          "job": "Writer"
+        },
+        {
           "name": "Michael Govier",
           "job": "Writer"
         },
         {
           "name": "Will McCormack",
-          "job": "Writer"
+          "job": "Director"
         },
         {
           "name": "Michael Govier",
@@ -388468,18 +388472,14 @@
         },
         {
           "name": "Michael Govier",
-          "job": "Producer"
-        },
-        {
-          "name": "Will McCormack",
-          "job": "Director"
-        },
-        {
-          "name": "Gary Gilbert",
           "job": "Producer"
         },
         {
           "name": "Maryann Garger",
+          "job": "Producer"
+        },
+        {
+          "name": "Gary Gilbert",
           "job": "Producer"
         },
         {
@@ -388496,7 +388496,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.875Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.015Z",
         "tmdbVoteAverage": 7.713,
         "tmdbVoteCount": 1035
       },
@@ -392175,7 +392175,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:00.965Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.058Z",
         "tmdbVoteAverage": 7.6,
         "tmdbVoteCount": 15
       },
@@ -400509,7 +400509,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.064Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.094Z",
         "tmdbVoteAverage": 7.445,
         "tmdbVoteCount": 860
       },
@@ -413453,7 +413453,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.158Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.136Z",
         "tmdbVoteAverage": 7.248,
         "tmdbVoteCount": 635
       },
@@ -420922,7 +420922,7 @@
       "id": "reunion-goals-the-beginning-2017",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.254Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.181Z",
         "tmdbVoteAverage": 7.094,
         "tmdbVoteCount": 16
       },
@@ -427943,7 +427943,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.347Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.221Z",
         "tmdbVoteAverage": 7.002,
         "tmdbVoteCount": 642
       },
@@ -436713,7 +436713,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.442Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.262Z",
         "tmdbVoteAverage": 6.948,
         "tmdbVoteCount": 398
       },
@@ -504298,7 +504298,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.532Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.301Z",
         "tmdbVoteAverage": 6.216,
         "tmdbVoteCount": 44
       },
@@ -509948,7 +509948,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.626Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.344Z",
         "tmdbVoteAverage": 6.1,
         "tmdbVoteCount": 84
       },
@@ -518828,7 +518828,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.725Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:33.801Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 14
       },
@@ -569823,16 +569823,16 @@
           "job": "Writer"
         },
         {
-          "name": "Miguel Asensio Llamas",
+          "name": "Rodrigo Trujillo",
           "job": "Producer"
         },
         {
-          "name": "Rodrigo Trujillo",
+          "name": "Miguel Asensio Llamas",
           "job": "Producer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.816Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.528Z",
         "tmdbVoteAverage": 8.422,
         "tmdbVoteCount": 129
       },
@@ -569933,7 +569933,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:01.917Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.580Z",
         "tmdbVoteAverage": 8.281,
         "tmdbVoteCount": 16
       },
@@ -570018,7 +570018,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.016Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.625Z",
         "tmdbVoteAverage": 8.2,
         "tmdbVoteCount": 54
       },
@@ -570459,16 +570459,16 @@
           "job": "Editor"
         },
         {
-          "name": "连洁",
+          "name": "李皖青",
           "job": "Writer"
         },
         {
-          "name": "李皖青",
+          "name": "连洁",
           "job": "Writer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.091Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.666Z",
         "tmdbVoteAverage": 8,
         "tmdbVoteCount": 15
       },
@@ -570703,7 +570703,7 @@
       "id": "making-squid-game-the-challenge-2023",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.182Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.706Z",
         "tmdbVoteAverage": 7.971,
         "tmdbVoteCount": 242
       },
@@ -570726,7 +570726,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.281Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.767Z",
         "tmdbVoteAverage": 8,
         "tmdbVoteCount": 85
       },
@@ -571470,7 +571470,7 @@
       "id": "creating-the-queen-s-gambit-2021",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.375Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:34.809Z",
         "tmdbVoteAverage": 7.9,
         "tmdbVoteCount": 142
       },
@@ -573646,7 +573646,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.471Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.234Z",
         "tmdbVoteAverage": 7.766,
         "tmdbVoteCount": 122
       },
@@ -574089,7 +574089,7 @@
       "id": "santana-greatest-hits-live-at-montreux-2011-2011",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.564Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.276Z",
         "tmdbVoteAverage": 7.8,
         "tmdbVoteCount": 11
       },
@@ -574794,7 +574794,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.665Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.318Z",
         "tmdbVoteAverage": 7.795,
         "tmdbVoteCount": 361
       },
@@ -574903,7 +574903,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.797Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.361Z",
         "tmdbVoteAverage": 7.652,
         "tmdbVoteCount": 56
       },
@@ -575637,11 +575637,11 @@
       "crew": [
         {
           "name": "Alberto Arnaut Estrada",
-          "job": "Director"
+          "job": "Writer"
         },
         {
           "name": "Alberto Arnaut Estrada",
-          "job": "Writer"
+          "job": "Director"
         },
         {
           "name": "Pedro G. García",
@@ -575665,7 +575665,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.888Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.407Z",
         "tmdbVoteAverage": 7.7,
         "tmdbVoteCount": 12
       },
@@ -576936,6 +576936,10 @@
           "job": "Writer"
         },
         {
+          "name": "Médéric Albouy",
+          "job": "Producer"
+        },
+        {
           "name": "Xavier Rigault",
           "job": "Producer"
         },
@@ -576944,16 +576948,12 @@
           "job": "Producer"
         },
         {
-          "name": "Médéric Albouy",
-          "job": "Producer"
-        },
-        {
           "name": "Aurélien Dubois",
           "job": "Director of Photography"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:02.979Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.461Z",
         "tmdbVoteAverage": 7.7,
         "tmdbVoteCount": 13
       },
@@ -578158,7 +578158,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.073Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.527Z",
         "tmdbVoteAverage": 7.6,
         "tmdbVoteCount": 15
       },
@@ -578392,7 +578392,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.217Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.569Z",
         "tmdbVoteAverage": 7.578,
         "tmdbVoteCount": 160
       },
@@ -578458,7 +578458,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.308Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.610Z",
         "tmdbVoteAverage": 7.568,
         "tmdbVoteCount": 81
       },
@@ -579913,7 +579913,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.399Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.650Z",
         "tmdbVoteAverage": 7.5,
         "tmdbVoteCount": 62
       },
@@ -580139,7 +580139,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.492Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.714Z",
         "tmdbVoteAverage": 7.5,
         "tmdbVoteCount": 13
       },
@@ -580915,9 +580915,9 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.582Z",
-        "tmdbVoteAverage": 7.534,
-        "tmdbVoteCount": 442
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.760Z",
+        "tmdbVoteAverage": 7.528,
+        "tmdbVoteCount": 443
       },
       "synopsis": "A lost-and-found box holds a mysterious and unseen monster within."
     },
@@ -581249,7 +581249,7 @@
       "id": "naruto-to-boruto-the-live-2019-2019",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.673Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.804Z",
         "tmdbVoteAverage": 7.463,
         "tmdbVoteCount": 82
       },
@@ -582436,7 +582436,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.767Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:35.847Z",
         "tmdbVoteAverage": 7.5,
         "tmdbVoteCount": 19
       },
@@ -583220,7 +583220,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.898Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.144Z",
         "tmdbVoteAverage": 7.431,
         "tmdbVoteCount": 331
       },
@@ -584910,7 +584910,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:03.989Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.217Z",
         "tmdbVoteAverage": 7.4,
         "tmdbVoteCount": 55
       },
@@ -588192,7 +588192,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.083Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.263Z",
         "tmdbVoteAverage": 7.304,
         "tmdbVoteCount": 194
       },
@@ -591530,7 +591530,7 @@
       "id": "black-adam-saviour-or-destroyer-2022",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.176Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.303Z",
         "tmdbVoteAverage": 7.2,
         "tmdbVoteCount": 459
       },
@@ -592549,11 +592549,11 @@
       "crew": [
         {
           "name": "Ian Kirby",
-          "job": "Director"
+          "job": "Producer"
         },
         {
           "name": "Ian Kirby",
-          "job": "Producer"
+          "job": "Director"
         },
         {
           "name": "Jordan Goldberg",
@@ -592569,7 +592569,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.269Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.344Z",
         "tmdbVoteAverage": 7.247,
         "tmdbVoteCount": 322
       },
@@ -595898,7 +595898,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.365Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.386Z",
         "tmdbVoteAverage": 7.189,
         "tmdbVoteCount": 61
       },
@@ -596351,7 +596351,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.470Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.429Z",
         "tmdbVoteAverage": 7.1,
         "tmdbVoteCount": 55
       },
@@ -597653,14 +597653,10 @@
         },
         {
           "name": "Dieudo Hamadi",
-          "job": "Producer"
-        },
-        {
-          "name": "Dieudo Hamadi",
           "job": "Writer"
         },
         {
-          "name": "Quentin Laurent",
+          "name": "Dieudo Hamadi",
           "job": "Producer"
         },
         {
@@ -597668,20 +597664,24 @@
           "job": "Producer"
         },
         {
+          "name": "Quentin Laurent",
+          "job": "Producer"
+        },
+        {
           "name": "Aurelien Bodinaux",
           "job": "Producer"
         },
         {
-          "name": "Catherine Catella",
+          "name": "Hélène Ballis",
           "job": "Editor"
         },
         {
-          "name": "Hélène Ballis",
+          "name": "Catherine Catella",
           "job": "Editor"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.603Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.472Z",
         "tmdbVoteAverage": 7.1,
         "tmdbVoteCount": 12
       },
@@ -597730,31 +597730,31 @@
       "id": "end-game-2018",
       "crew": [
         {
+          "name": "Rob Epstein",
+          "job": "Director"
+        },
+        {
           "name": "Jeffrey Friedman",
           "job": "Director"
         },
         {
           "name": "Rob Epstein",
-          "job": "Director"
+          "job": "Producer"
         },
         {
           "name": "Jeffrey Friedman",
           "job": "Producer"
-        },
-        {
-          "name": "Rob Epstein",
-          "job": "Editor"
         },
         {
           "name": "Rob Epstein",
           "job": "Director of Photography"
         },
         {
-          "name": "Rob Epstein",
-          "job": "Producer"
+          "name": "Jeffrey Friedman",
+          "job": "Editor"
         },
         {
-          "name": "Jeffrey Friedman",
+          "name": "Rob Epstein",
           "job": "Editor"
         },
         {
@@ -597771,7 +597771,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.699Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.515Z",
         "tmdbVoteAverage": 7.117,
         "tmdbVoteCount": 81
       },
@@ -604669,7 +604669,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.790Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.553Z",
         "tmdbVoteAverage": 7.045,
         "tmdbVoteCount": 694
       },
@@ -605208,7 +605208,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.881Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.593Z",
         "tmdbVoteAverage": 6.958,
         "tmdbVoteCount": 24
       },
@@ -608573,7 +608573,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:04.986Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.637Z",
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 60
       },
@@ -609034,7 +609034,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.080Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.686Z",
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 57
       },
@@ -610488,7 +610488,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.173Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.731Z",
         "tmdbVoteAverage": 6.883,
         "tmdbVoteCount": 132
       },
@@ -610937,7 +610937,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.270Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.771Z",
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 69
       },
@@ -612541,7 +612541,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.372Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.817Z",
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 656
       },
@@ -617525,7 +617525,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.470Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:36.860Z",
         "tmdbVoteAverage": 6.8,
         "tmdbVoteCount": 60
       },
@@ -621095,7 +621095,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.564Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.199Z",
         "tmdbVoteAverage": 6.8,
         "tmdbVoteCount": 14
       },
@@ -623568,7 +623568,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.699Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.245Z",
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 10
       },
@@ -623716,11 +623716,11 @@
       "crew": [
         {
           "name": "Elsa Rosengren",
-          "job": "Screenplay"
+          "job": "Director"
         },
         {
           "name": "Elsa Rosengren",
-          "job": "Director"
+          "job": "Screenplay"
         },
         {
           "name": "Elsa Rosengren",
@@ -623736,7 +623736,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.793Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.294Z",
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 80
       },
@@ -625627,7 +625627,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.885Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.338Z",
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 582
       },
@@ -626235,7 +626235,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:05.979Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.380Z",
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 10
       },
@@ -627800,7 +627800,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.091Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.422Z",
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 18
       },
@@ -628186,7 +628186,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.183Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.462Z",
         "tmdbVoteAverage": 6.6,
         "tmdbVoteCount": 57
       },
@@ -631721,15 +631721,15 @@
       "crew": [
         {
           "name": "Russell Howard",
-          "job": "Writer"
+          "job": "Director"
         },
         {
           "name": "Russell Howard",
-          "job": "Director"
+          "job": "Writer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.276Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.570Z",
         "tmdbVoteAverage": 6.6,
         "tmdbVoteCount": 13
       },
@@ -633841,7 +633841,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.373Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.632Z",
         "tmdbVoteAverage": 6.6,
         "tmdbVoteCount": 16
       },
@@ -638524,7 +638524,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.468Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.679Z",
         "tmdbVoteAverage": 6.477,
         "tmdbVoteCount": 66
       },
@@ -639101,7 +639101,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.567Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.724Z",
         "tmdbVoteAverage": 6.5,
         "tmdbVoteCount": 90
       },
@@ -639839,7 +639839,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.659Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:37.765Z",
         "tmdbVoteAverage": 6.5,
         "tmdbVoteCount": 59
       },
@@ -640440,7 +640440,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.752Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.272Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 57
       },
@@ -641126,7 +641126,7 @@
       "id": "blood-type-o-watermelon-chest-housekeeper-2021",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.883Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.307Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 17
       },
@@ -641298,7 +641298,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:06.979Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.348Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 15
       },
@@ -643285,7 +643285,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.070Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.395Z",
         "tmdbVoteAverage": 6.353,
         "tmdbVoteCount": 312
       },
@@ -643347,7 +643347,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.165Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.444Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 20
       },
@@ -643999,7 +643999,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.263Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.492Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 57
       },
@@ -644142,11 +644142,11 @@
           "job": "Writer"
         },
         {
-          "name": "Lincoln Lageson",
+          "name": "Randy Pope",
           "job": "Producer"
         },
         {
-          "name": "Randy Pope",
+          "name": "Lincoln Lageson",
           "job": "Producer"
         },
         {
@@ -644163,7 +644163,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.398Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.530Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 12
       },
@@ -644666,7 +644666,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.540Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.572Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 325
       },
@@ -644681,7 +644681,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.635Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.611Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 1346
       },
@@ -644704,7 +644704,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.728Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.654Z",
         "tmdbVoteAverage": 6.4,
         "tmdbVoteCount": 1006
       },
@@ -648796,7 +648796,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:07.871Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.699Z",
         "tmdbVoteAverage": 6.3,
         "tmdbVoteCount": 15
       },
@@ -649092,7 +649092,7 @@
           "job": "Director"
         },
         {
-          "name": "Richard Berge",
+          "name": "Bonni Cohen",
           "job": "Producer"
         },
         {
@@ -649100,7 +649100,7 @@
           "job": "Producer"
         },
         {
-          "name": "Bonni Cohen",
+          "name": "Richard Berge",
           "job": "Producer"
         },
         {
@@ -649113,7 +649113,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.008Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.745Z",
         "tmdbVoteAverage": 6.33,
         "tmdbVoteCount": 138
       },
@@ -649632,7 +649632,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.102Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.797Z",
         "tmdbVoteAverage": 6.25,
         "tmdbVoteCount": 12
       },
@@ -650203,7 +650203,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.194Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.839Z",
         "tmdbVoteAverage": 6.3,
         "tmdbVoteCount": 563
       },
@@ -651163,11 +651163,11 @@
           "job": "Producer"
         },
         {
-          "name": "Jake B. Miller",
+          "name": "Ryan Bauslaugh",
           "job": "Producer"
         },
         {
-          "name": "Ryan Bauslaugh",
+          "name": "Jake B. Miller",
           "job": "Producer"
         },
         {
@@ -651176,7 +651176,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.290Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.881Z",
         "tmdbVoteAverage": 6.331,
         "tmdbVoteCount": 77
       },
@@ -653028,11 +653028,11 @@
         },
         {
           "name": "Mitchell Stafiej",
-          "job": "Producer"
+          "job": "Writer"
         },
         {
           "name": "Mitchell Stafiej",
-          "job": "Writer"
+          "job": "Producer"
         },
         {
           "name": "Mitchell Stafiej",
@@ -653056,7 +653056,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.383Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.926Z",
         "tmdbVoteAverage": 6.2,
         "tmdbVoteCount": 206
       },
@@ -655265,16 +655265,16 @@
           "job": "Director"
         },
         {
-          "name": "Auguste Lumière",
+          "name": "Louis Lumière",
           "job": "Producer"
         },
         {
-          "name": "Louis Lumière",
+          "name": "Auguste Lumière",
           "job": "Producer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.475Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:38.968Z",
         "tmdbVoteAverage": 6.163,
         "tmdbVoteCount": 43
       },
@@ -657080,7 +657080,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.585Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.007Z",
         "tmdbVoteAverage": 6.2,
         "tmdbVoteCount": 35
       },
@@ -659335,7 +659335,7 @@
       "id": "cosmic-chaos-2023",
       "crew": [],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.680Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.048Z",
         "tmdbVoteAverage": 6.1,
         "tmdbVoteCount": 51
       },
@@ -662571,6 +662571,10 @@
       "crew": [
         {
           "name": "John Lasseter",
+          "job": "Producer"
+        },
+        {
+          "name": "John Lasseter",
           "job": "Writer"
         },
         {
@@ -662578,16 +662582,12 @@
           "job": "Director"
         },
         {
-          "name": "John Lasseter",
-          "job": "Producer"
-        },
-        {
           "name": "David Slusser",
           "job": "Original Music Composer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.778Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.088Z",
         "tmdbVoteAverage": 6.123,
         "tmdbVoteCount": 379
       },
@@ -664020,7 +664020,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.870Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.134Z",
         "tmdbVoteAverage": 6.1,
         "tmdbVoteCount": 186
       },
@@ -665238,7 +665238,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:08.963Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.173Z",
         "tmdbVoteAverage": 6.09,
         "tmdbVoteCount": 133
       },
@@ -666262,7 +666262,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:09.058Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.223Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 10
       },
@@ -668819,7 +668819,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:09.151Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.269Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 15
       },
@@ -668842,7 +668842,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:09.246Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.315Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 13
       },
@@ -669197,7 +669197,7 @@
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:09.337Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.364Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 195
       },
@@ -669602,15 +669602,15 @@
       "crew": [
         {
           "name": "Umashankar Gummadidala",
-          "job": "Writer"
+          "job": "Director"
         },
         {
           "name": "Umashankar Gummadidala",
-          "job": "Director"
+          "job": "Writer"
         }
       ],
       "source": {
-        "tmdbUpdatedAt": "2026-11-30T04:56:09.445Z",
+        "tmdbUpdatedAt": "2026-11-30T20:36:39.408Z",
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 119
       },
