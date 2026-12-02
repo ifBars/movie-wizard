@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T12:49:31.704Z",
+  "generatedAt": "2026-12-02T07:03:01.516Z",
   "movies": [
     {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -3318,6 +3318,45 @@
       "source": {
         "tmdbVoteAverage": 6.7,
         "tmdbVoteCount": 22
+      }
+    },
+    {
+      "id": "hansel-and-gretel-s-halloween-2026",
+      "tmdbId": 1741617,
+      "imdbId": "tt41927454",
+      "title": "Hansel & Gretel's Halloween",
+      "originalLanguage": "en",
+      "year": 2026,
+      "releaseDate": "2026-08-01",
+      "runtimeMinutes": 94,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "tags": [],
+      "directors": [
+        "Marcus Mallard",
+        "Logan Walcher"
+      ],
+      "cast": [
+        "Christy Tate",
+        "Griffin Edge",
+        "Alexia Berry",
+        "Aubree Payne",
+        "Nehemiah Auxer",
+        "Madison Sein"
+      ],
+      "posterPath": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+      "backdropPath": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+      "posterTone": "from-red-300 via-stone-800 to-black",
+      "popularity": 100,
+      "criticalScore": 67,
+      "plexFit": "A compact horror option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/ix27wcPrFw4",
+      "synopsisPreview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "source": {
+        "tmdbVoteAverage": 6.7,
+        "tmdbVoteCount": 10
       }
     },
     {
@@ -181315,41 +181354,6 @@
       }
     },
     {
-      "id": "human-2015",
-      "tmdbId": 359364,
-      "imdbId": "tt3327994",
-      "title": "Human",
-      "originalLanguage": "fr",
-      "year": 2015,
-      "releaseDate": "2015-09-12",
-      "runtimeMinutes": 191,
-      "genres": [
-        "Documentary"
-      ],
-      "tags": [
-        "thought-provoking",
-        "society",
-        "culture",
-        "humanity"
-      ],
-      "directors": [
-        "Yann Arthus-Bertrand"
-      ],
-      "cast": [],
-      "posterPath": "/l02W63OGQKYugJrs3Uw8nA9gii4.jpg",
-      "backdropPath": "/c0gtBfDyOrba9e5wnFjrxn8rxQr.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 3,
-      "criticalScore": 84,
-      "plexFit": "A useful documentary title for broadening the local catalog.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/0-Retnj3TsA",
-      "synopsisPreview": "A collection of stories about and images of our world, offering an immersion to the core of what it means to be human. Through these stories full of love and happiness, as well as hatred and violence, it brings us face t...",
-      "source": {
-        "tmdbVoteAverage": 8.398,
-        "tmdbVoteCount": 320
-      }
-    },
-    {
       "id": "wild-london-2026",
       "tmdbId": 1604628,
       "imdbId": "tt39298503",
@@ -268630,6 +268634,41 @@
       }
     },
     {
+      "id": "human-2015",
+      "tmdbId": 359364,
+      "imdbId": "tt3327994",
+      "title": "Human",
+      "originalLanguage": "fr",
+      "year": 2015,
+      "releaseDate": "2015-09-12",
+      "runtimeMinutes": 191,
+      "genres": [
+        "Documentary"
+      ],
+      "tags": [
+        "thought-provoking",
+        "society",
+        "culture",
+        "humanity"
+      ],
+      "directors": [
+        "Yann Arthus-Bertrand"
+      ],
+      "cast": [],
+      "posterPath": "/l02W63OGQKYugJrs3Uw8nA9gii4.jpg",
+      "backdropPath": "/c0gtBfDyOrba9e5wnFjrxn8rxQr.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 3,
+      "criticalScore": 84,
+      "plexFit": "A useful documentary title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/0-Retnj3TsA",
+      "synopsisPreview": "A collection of stories about and images of our world, offering an immersion to the core of what it means to be human. Through these stories full of love and happiness, as well as hatred and violence, it brings us face t...",
+      "source": {
+        "tmdbVoteAverage": 8.398,
+        "tmdbVoteCount": 320
+      }
+    },
+    {
       "id": "la-leyenda-de-los-chaneques-2023",
       "tmdbId": 1150394,
       "imdbId": "tt28283972",
@@ -269022,54 +269061,6 @@
       "source": {
         "tmdbVoteAverage": 8.194,
         "tmdbVoteCount": 193
-      }
-    },
-    {
-      "id": "evangelion-30th-anniversary-special-screening-2026",
-      "tmdbId": 1600672,
-      "imdbId": "tt39215384",
-      "title": "EVANGELION 30th Anniversary Special Screening",
-      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
-      "originalLanguage": "ja",
-      "year": 2026,
-      "releaseDate": "2026-02-21",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "tags": [
-        "reunion",
-        "mecha",
-        "anniversary",
-        "heart warming",
-        "anime",
-        "self parody",
-        "joyful",
-        "love letters"
-      ],
-      "directors": [
-        "Naoyuki Asano"
-      ],
-      "cast": [
-        "Yuko Miyamura",
-        "Megumi Ogata",
-        "Akira Ishida",
-        "Kotono Mitsuishi",
-        "Miki Nagasawa",
-        "Maria Kawamura"
-      ],
-      "posterPath": "/25csgA1l0jpvvSRwdFgjrI7PDnk.jpg",
-      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 82,
-      "plexFit": "A useful animation title for broadening the local catalog.",
-      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
-      "source": {
-        "tmdbVoteAverage": 8.2,
-        "tmdbVoteCount": 15
       }
     },
     {
@@ -382335,6 +382326,42 @@
       }
     },
     {
+      "id": "new-golden-lotus-iii-1996",
+      "tmdbId": 492105,
+      "imdbId": "tt12952242",
+      "title": "New Golden Lotus III",
+      "originalTitle": "新金瓶梅 第三集",
+      "originalLanguage": "cn",
+      "year": 1996,
+      "releaseDate": "1996-03-22",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [],
+      "directors": [
+        "Tam Yui-Ming"
+      ],
+      "cast": [
+        "Pal Sinn Lap-Man",
+        "Asami Kanno",
+        "Cindy Yip Sin-yi",
+        "Choi Mei-yau"
+      ],
+      "posterPath": "/lPgjena9aMaGtKzji4wkY0FDn2J.jpg",
+      "backdropPath": "/stJlG2HefS8XUXAVqVSB9X6K0W0.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 3,
+      "criticalScore": 60,
+      "plexFit": "A useful drama title for broadening the local catalog.",
+      "synopsisPreview": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concu...",
+      "source": {
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 14
+      }
+    },
+    {
       "id": "night-shift-1982",
       "tmdbId": 14742,
       "imdbId": "tt0084412",
@@ -421345,6 +421372,54 @@
       }
     },
     {
+      "id": "evangelion-30th-anniversary-special-screening-2026",
+      "tmdbId": 1600672,
+      "imdbId": "tt39215384",
+      "title": "EVANGELION 30th Anniversary Special Screening",
+      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
+      "originalLanguage": "ja",
+      "year": 2026,
+      "releaseDate": "2026-02-21",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "tags": [
+        "reunion",
+        "mecha",
+        "anniversary",
+        "heart warming",
+        "anime",
+        "self parody",
+        "joyful",
+        "love letters"
+      ],
+      "directors": [
+        "Naoyuki Asano"
+      ],
+      "cast": [
+        "Yuko Miyamura",
+        "Megumi Ogata",
+        "Akira Ishida",
+        "Kotono Mitsuishi",
+        "Miki Nagasawa",
+        "Maria Kawamura"
+      ],
+      "posterPath": "/25csgA1l0jpvvSRwdFgjrI7PDnk.jpg",
+      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 82,
+      "plexFit": "A useful animation title for broadening the local catalog.",
+      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
+      "source": {
+        "tmdbVoteAverage": 8.2,
+        "tmdbVoteCount": 15
+      }
+    },
+    {
       "id": "gintama-the-very-final-2021",
       "tmdbId": 732203,
       "imdbId": "tt10766468",
@@ -426157,42 +426232,6 @@
       "source": {
         "tmdbVoteAverage": 7.83,
         "tmdbVoteCount": 1166
-      }
-    },
-    {
-      "id": "blush-2021",
-      "tmdbId": 818350,
-      "imdbId": "tt14460998",
-      "title": "Blush",
-      "originalLanguage": "en",
-      "year": 2021,
-      "releaseDate": "2021-06-13",
-      "runtimeMinutes": 11,
-      "genres": [
-        "Animation",
-        "Romance",
-        "Science Fiction",
-        "Family",
-        "Fantasy"
-      ],
-      "tags": [
-        "based on a true story"
-      ],
-      "directors": [
-        "Joseph Mateo"
-      ],
-      "cast": [],
-      "posterPath": "/vbQ5CVld2AjH8DEo0L8Wz8ag3Xy.jpg",
-      "backdropPath": "/8iGYeG3Co5LROEx0Uf8NhH1xCTg.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 1,
-      "criticalScore": 78,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/sTz__zyOhds",
-      "synopsisPreview": "When a horticulturalist-astronaut crashes onto a desolate planet, he encounters an ethereal visitor and discovers the joy of building a new life—realizing the universe has delivered something astonishing.",
-      "source": {
-        "tmdbVoteAverage": 7.8,
-        "tmdbVoteCount": 191
       }
     },
     {
@@ -573540,42 +573579,6 @@
       }
     },
     {
-      "id": "new-golden-lotus-iii-1996",
-      "tmdbId": 492105,
-      "imdbId": "tt12952242",
-      "title": "New Golden Lotus III",
-      "originalTitle": "新金瓶梅 第三集",
-      "originalLanguage": "cn",
-      "year": 1996,
-      "releaseDate": "1996-03-22",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tags": [],
-      "directors": [
-        "Tam Yui-Ming"
-      ],
-      "cast": [
-        "Pal Sinn Lap-Man",
-        "Asami Kanno",
-        "Cindy Yip Sin-yi",
-        "Choi Mei-yau"
-      ],
-      "posterPath": "/lPgjena9aMaGtKzji4wkY0FDn2J.jpg",
-      "backdropPath": "/stJlG2HefS8XUXAVqVSB9X6K0W0.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 3,
-      "criticalScore": 60,
-      "plexFit": "A useful drama title for broadening the local catalog.",
-      "synopsisPreview": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concu...",
-      "source": {
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 14
-      }
-    },
-    {
       "id": "no-one-lives-2013",
       "tmdbId": 123109,
       "imdbId": "tt1763264",
@@ -630668,6 +630671,42 @@
       "source": {
         "tmdbVoteAverage": 7.845,
         "tmdbVoteCount": 1193
+      }
+    },
+    {
+      "id": "blush-2021",
+      "tmdbId": 818350,
+      "imdbId": "tt14460998",
+      "title": "Blush",
+      "originalLanguage": "en",
+      "year": 2021,
+      "releaseDate": "2021-06-13",
+      "runtimeMinutes": 11,
+      "genres": [
+        "Animation",
+        "Romance",
+        "Science Fiction",
+        "Family",
+        "Fantasy"
+      ],
+      "tags": [
+        "based on a true story"
+      ],
+      "directors": [
+        "Joseph Mateo"
+      ],
+      "cast": [],
+      "posterPath": "/vbQ5CVld2AjH8DEo0L8Wz8ag3Xy.jpg",
+      "backdropPath": "/8iGYeG3Co5LROEx0Uf8NhH1xCTg.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 1,
+      "criticalScore": 78,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/sTz__zyOhds",
+      "synopsisPreview": "When a horticulturalist-astronaut crashes onto a desolate planet, he encounters an ethereal visitor and discovers the joy of building a new life—realizing the universe has delivered something astonishing.",
+      "source": {
+        "tmdbVoteAverage": 7.8,
+        "tmdbVoteCount": 191
       }
     },
     {
