@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T11:55:40.785Z",
+  "generatedAt": "2026-12-04T18:09:10.079Z",
   "movies": {
     "avatar-aang-the-last-airbender-2026": {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -10576,6 +10576,33 @@
       },
       "synopsis": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires."
     },
+    "in-a-holidaze-2026": {
+      "id": "in-a-holidaze-2026",
+      "crew": [
+        {
+          "name": "Tiffany Paulsen",
+          "job": "Director"
+        },
+        {
+          "name": "Tiffany Paulsen",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Leslie Morgenstein",
+          "job": "Producer"
+        },
+        {
+          "name": "Elysa Koplovitz Dutton",
+          "job": "Producer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T18:09:09.596Z",
+        "tmdbVoteAverage": 7.089,
+        "tmdbVoteCount": 28
+      },
+      "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants."
+    },
     "virgin-2024": {
       "id": "virgin-2024",
       "crew": [
@@ -11844,6 +11871,45 @@
         "tmdbVoteCount": 1872
       },
       "synopsis": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine."
+    },
+    "violent-night-2-2026": {
+      "id": "violent-night-2-2026",
+      "crew": [
+        {
+          "name": "Tommy Wirkola",
+          "job": "Director"
+        },
+        {
+          "name": "Pat Casey",
+          "job": "Writer"
+        },
+        {
+          "name": "Josh Miller",
+          "job": "Writer"
+        },
+        {
+          "name": "David Leitch",
+          "job": "Producer"
+        },
+        {
+          "name": "Kelly McCormick",
+          "job": "Producer"
+        },
+        {
+          "name": "Dominic Lewis",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Martin Stoltz",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T18:09:09.616Z",
+        "tmdbVoteAverage": 6.8,
+        "tmdbVoteCount": 17
+      },
+      "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus."
     },
     "ring-0-2000": {
       "id": "ring-0-2000",
@@ -95686,16 +95752,6 @@
       },
       "synopsis": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916."
     },
-    "squid-game-making-season-2-2025": {
-      "id": "squid-game-making-season-2-2025",
-      "crew": [],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:34.976Z",
-        "tmdbVoteAverage": 8.311,
-        "tmdbVoteCount": 464
-      },
-      "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life."
-    },
     "stop-making-sense-1984": {
       "id": "stop-making-sense-1984",
       "crew": [
@@ -114717,6 +114773,21 @@
       },
       "synopsis": "Anthology movie, three stories about marriages in crisis."
     },
+    "new-golden-lotus-i-1996": {
+      "id": "new-golden-lotus-i-1996",
+      "crew": [
+        {
+          "name": "Tam Yui-Ming",
+          "job": "Director"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:34.952Z",
+        "tmdbVoteAverage": 6.2,
+        "tmdbVoteCount": 10
+      },
+      "synopsis": "No synopsis is available yet."
+    },
     "open-season-2006": {
       "id": "open-season-2006",
       "crew": [
@@ -121007,6 +121078,16 @@
         "tmdbVoteCount": 505
       },
       "synopsis": "In a Mexican border town plagued by neglect, corruption, and violence, a frustrated teacher tries an unorthodox new method to break through his students’ apathy and unlock their curiosity, their potential... and perhaps even their genius."
+    },
+    "squid-game-making-season-2-2025": {
+      "id": "squid-game-making-season-2-2025",
+      "crew": [],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:34.976Z",
+        "tmdbVoteAverage": 8.311,
+        "tmdbVoteCount": 464
+      },
+      "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life."
     },
     "the-silence-of-the-lambs-1991": {
       "id": "the-silence-of-the-lambs-1991",
@@ -151290,21 +151371,6 @@
         "tmdbVoteCount": 7299
       },
       "synopsis": "A couple with a newborn baby face unexpected difficulties after they are forced to live next to a fraternity house."
-    },
-    "new-golden-lotus-i-1996": {
-      "id": "new-golden-lotus-i-1996",
-      "crew": [
-        {
-          "name": "Tam Yui-Ming",
-          "job": "Director"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:34.952Z",
-        "tmdbVoteAverage": 6.2,
-        "tmdbVoteCount": 10
-      },
-      "synopsis": "No synopsis is available yet."
     },
     "night-at-the-museum-battle-of-the-smithsonian-2009": {
       "id": "night-at-the-museum-battle-of-the-smithsonian-2009",
@@ -201898,29 +201964,6 @@
       },
       "synopsis": "A psychiatrist evaluating a self-confessed serial killer unravels a twisted web of trauma, deceit, and psychological manipulation—only to question if the killer is truly guilty or just another victim in a larger, darker game."
     },
-    "summer-house-2026": {
-      "id": "summer-house-2026",
-      "crew": [
-        {
-          "name": "Erdem Tepegöz",
-          "job": "Director"
-        },
-        {
-          "name": "Aylin Alıveren",
-          "job": "Writer"
-        },
-        {
-          "name": "Aslı Ilgın Kopuz",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:34.997Z",
-        "tmdbVoteAverage": 6.607,
-        "tmdbVoteCount": 28
-      },
-      "synopsis": "Selin travels back in time at a summer house and finds herself in her mother's youth, changing her family's fate and rebuilding her own life."
-    },
     "suspect-1987": {
       "id": "suspect-1987",
       "crew": [
@@ -243602,45 +243645,6 @@
         "tmdbVoteCount": 2407
       },
       "synopsis": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never receiving any answer."
-    },
-    "piper-2016": {
-      "id": "piper-2016",
-      "crew": [
-        {
-          "name": "Alan Barillaro",
-          "job": "Director"
-        },
-        {
-          "name": "Alan Barillaro",
-          "job": "Writer"
-        },
-        {
-          "name": "Marc Sondheimer",
-          "job": "Producer"
-        },
-        {
-          "name": "Adrian Belew",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Derek Williams",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Erik Smitt",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Sarah K. Reimers",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:35.044Z",
-        "tmdbVoteAverage": 8.1,
-        "tmdbVoteCount": 1800
-      },
-      "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive."
     },
     "samsara-2011": {
       "id": "samsara-2011",
@@ -304025,6 +304029,29 @@
       },
       "synopsis": "When a young rape victim takes justice into her own hands and becomes a serial killer, it's up to Dirty Harry Callahan, on suspension from the SFPD, to bring her to justice."
     },
+    "summer-house-2026": {
+      "id": "summer-house-2026",
+      "crew": [
+        {
+          "name": "Erdem Tepegöz",
+          "job": "Director"
+        },
+        {
+          "name": "Aylin Alıveren",
+          "job": "Writer"
+        },
+        {
+          "name": "Aslı Ilgın Kopuz",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:34.997Z",
+        "tmdbVoteAverage": 6.607,
+        "tmdbVoteCount": 28
+      },
+      "synopsis": "Selin travels back in time at a summer house and finds herself in her mother's youth, changing her family's fate and rebuilding her own life."
+    },
     "swallow-2020": {
       "id": "swallow-2020",
       "crew": [
@@ -314331,6 +314358,16 @@
         "tmdbVoteCount": 196
       },
       "synopsis": "An ex-special forces operative wages a one man war through the streets of Amsterdam to rescue his friend's daughter from the local crime syndicate."
+    },
+    "blood-type-o-watermelon-chest-housekeeper-2021": {
+      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
+      "crew": [],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:38.313Z",
+        "tmdbVoteAverage": 6.4,
+        "tmdbVoteCount": 17
+      },
+      "synopsis": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the housework. When Jae Hyuk said she seemed to be trying to seduce him, Cheol Min tells the innocent Jae Hyuk how to get around her. Can Jae Hyuk succeed in having sex with a beautiful housekeeper?"
     },
     "bodies-at-rest-2019": {
       "id": "bodies-at-rest-2019",
@@ -344434,6 +344471,29 @@
         "tmdbVoteCount": 1063
       },
       "synopsis": "Earl Montgomery, a bombastic police academy reject, and Hank Rafferty, a disgraced, mild-mannered cop, can't seem to escape each other. They met on opposite sides of the law during a routine traffic stop that escalated out of control; now as lowly security guards they're thrown together to bust a smuggling operation."
+    },
+    "new-golden-lotus-iii-1996": {
+      "id": "new-golden-lotus-iii-1996",
+      "crew": [
+        {
+          "name": "Tam Yui-Ming",
+          "job": "Director"
+        },
+        {
+          "name": "Leung Lap-Yan",
+          "job": "Writer"
+        },
+        {
+          "name": "Lu Mu-Chuan",
+          "job": "Producer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:35.118Z",
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 14
+      },
+      "synopsis": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concubines, Simon has affairs with anything that movies, poisons Chinny's husband, and imprisons her brother-in-law. It soon becomes apparent that this is Simon's M.O. when he steals another man's wife and kills him as well"
     },
     "night-shift-1982": {
       "id": "night-shift-1982",
@@ -381074,37 +381134,6 @@
       },
       "synopsis": "A debt collector who looks intimidating, but actually has a warm heart, ends up becoming the guardian of a child, who has been left behind as collateral by her illegal immigrant mother."
     },
-    "versa-2025": {
-      "id": "versa-2025",
-      "crew": [
-        {
-          "name": "Malcon Pierce",
-          "job": "Director"
-        },
-        {
-          "name": "Malcon Pierce",
-          "job": "Writer"
-        },
-        {
-          "name": "Bradford Simonsen",
-          "job": "Producer"
-        },
-        {
-          "name": "Haim Mazar",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Pace Paulsen",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:35.752Z",
-        "tmdbVoteAverage": 8.3,
-        "tmdbVoteCount": 66
-      },
-      "synopsis": "A young couple looking to start a family who experience emotions—from grief and loss to ultimate joy—as they embark on an ethereal, abstract, and imaginative cosmic dance of life."
-    },
     "billie-eilish-the-world-s-a-little-blurry-2021": {
       "id": "billie-eilish-the-world-s-a-little-blurry-2021",
       "crew": [
@@ -381792,6 +381821,45 @@
         "tmdbVoteCount": 747
       },
       "synopsis": "Four inseparable friends try to face their midlife crisis with daytrips and pranks at the expense of their families and the people around them."
+    },
+    "piper-2016": {
+      "id": "piper-2016",
+      "crew": [
+        {
+          "name": "Alan Barillaro",
+          "job": "Director"
+        },
+        {
+          "name": "Alan Barillaro",
+          "job": "Writer"
+        },
+        {
+          "name": "Marc Sondheimer",
+          "job": "Producer"
+        },
+        {
+          "name": "Adrian Belew",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Derek Williams",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Erik Smitt",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Sarah K. Reimers",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:35.044Z",
+        "tmdbVoteAverage": 8.1,
+        "tmdbVoteCount": 1800
+      },
+      "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive."
     },
     "prayers-for-bobby-2009": {
       "id": "prayers-for-bobby-2009",
@@ -387290,6 +387358,37 @@
         "tmdbVoteCount": 323
       },
       "synopsis": "Tells the parallel stories of nine-year-old Carlitos and his mother, Rosario. In the hopes of providing a better life for her son, Rosario works illegally in the U.S. while her mother cares for Carlitos back in Mexico."
+    },
+    "us-again-2021": {
+      "id": "us-again-2021",
+      "crew": [
+        {
+          "name": "Zach Parrish",
+          "job": "Writer"
+        },
+        {
+          "name": "Zach Parrish",
+          "job": "Director"
+        },
+        {
+          "name": "Bradford Simonsen",
+          "job": "Producer"
+        },
+        {
+          "name": "Pinar Toprak",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Jesse Averna",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:35.735Z",
+        "tmdbVoteAverage": 7.795,
+        "tmdbVoteCount": 361
+      },
+      "synopsis": "In a vibrant city pulsating with rhythm and movement, an elderly man and his young-at-heart wife rekindle their youthful passion for life and each other on one magical night."
     },
     "whiplash-2013": {
       "id": "whiplash-2013",
@@ -428198,6 +428297,37 @@
         "tmdbVoteCount": 33
       },
       "synopsis": "A woman diagnosed with leukemia meets a Chinese-Scottish sailor who she loses contact with. In order to find him she enlists Worm, a man who runs a “lost and found” business, and the two set out to find what she’s looking for."
+    },
+    "luxo-jr-1986": {
+      "id": "luxo-jr-1986",
+      "crew": [
+        {
+          "name": "John Lasseter",
+          "job": "Producer"
+        },
+        {
+          "name": "John Lasseter",
+          "job": "Director"
+        },
+        {
+          "name": "William Reeves",
+          "job": "Producer"
+        },
+        {
+          "name": "Don Conway",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Craig Good",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:37.876Z",
+        "tmdbVoteAverage": 7,
+        "tmdbVoteCount": 694
+      },
+      "synopsis": "A baby lamp finds a ball to play with and it's all fun and games until the ball bursts. Just when the elder Luxo thinks his kid will settle down for a bit, Luxo Jr. finds a ball ten times bigger."
     },
     "mary-shelley-2017": {
       "id": "mary-shelley-2017",
@@ -475881,6 +476011,53 @@
       },
       "synopsis": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play."
     },
+    "the-holy-grill-2026": {
+      "id": "the-holy-grill-2026",
+      "crew": [
+        {
+          "name": "Marcus H. Rosenmüller",
+          "job": "Director"
+        },
+        {
+          "name": "Dietmar Jacobs",
+          "job": "Writer"
+        },
+        {
+          "name": "Moritz Netenjakob",
+          "job": "Writer"
+        },
+        {
+          "name": "Sandrine Mattes",
+          "job": "Producer"
+        },
+        {
+          "name": "Robert Marciniak",
+          "job": "Producer"
+        },
+        {
+          "name": "Annalena Frieling",
+          "job": "Producer"
+        },
+        {
+          "name": "Gerd Baumann",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Daniel Gottschalk",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Andrea Mertens",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:38.246Z",
+        "tmdbVoteAverage": 6.5,
+        "tmdbVoteCount": 90
+      },
+      "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart."
+    },
     "the-house-by-the-sea-2017": {
       "id": "the-house-by-the-sea-2017",
       "crew": [
@@ -518779,29 +518956,6 @@
         "tmdbVoteCount": 539
       },
       "synopsis": "Vada Sultenfuss has a holiday coming up, and an assignment: to do an essay on someone she admires and has never met. She decides she wants to do an assignment on her mother, but quickly realises she knows very little about her. She manages to get her father to agree to let her go to LA to stay with her Uncle Phil and do some research on her mother."
-    },
-    "new-golden-lotus-iii-1996": {
-      "id": "new-golden-lotus-iii-1996",
-      "crew": [
-        {
-          "name": "Tam Yui-Ming",
-          "job": "Director"
-        },
-        {
-          "name": "Leung Lap-Yan",
-          "job": "Writer"
-        },
-        {
-          "name": "Lu Mu-Chuan",
-          "job": "Producer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:35.118Z",
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 14
-      },
-      "synopsis": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concubines, Simon has affairs with anything that movies, poisons Chinny's husband, and imprisons her brother-in-law. It soon becomes apparent that this is Simon's M.O. when he steals another man's wife and kills him as well"
     },
     "no-one-lives-2013": {
       "id": "no-one-lives-2013",
@@ -569885,6 +570039,37 @@
       },
       "synopsis": "Armed with music and a message, influential hip-hop group Racionais MC's turned their street poetry into a powerful movement in Brazil and beyond."
     },
+    "versa-2025": {
+      "id": "versa-2025",
+      "crew": [
+        {
+          "name": "Malcon Pierce",
+          "job": "Director"
+        },
+        {
+          "name": "Malcon Pierce",
+          "job": "Writer"
+        },
+        {
+          "name": "Bradford Simonsen",
+          "job": "Producer"
+        },
+        {
+          "name": "Haim Mazar",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Pace Paulsen",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-04T11:55:35.752Z",
+        "tmdbVoteAverage": 8.3,
+        "tmdbVoteCount": 66
+      },
+      "synopsis": "A young couple looking to start a family who experience emotions—from grief and loss to ultimate joy—as they embark on an ethereal, abstract, and imaginative cosmic dance of life."
+    },
     "wings-2019": {
       "id": "wings-2019",
       "crew": [
@@ -574768,37 +574953,6 @@
         "tmdbVoteCount": 485
       },
       "synopsis": "A pair of seducers try to prove who has the best techniques while trying not to fall in love with each other."
-    },
-    "us-again-2021": {
-      "id": "us-again-2021",
-      "crew": [
-        {
-          "name": "Zach Parrish",
-          "job": "Writer"
-        },
-        {
-          "name": "Zach Parrish",
-          "job": "Director"
-        },
-        {
-          "name": "Bradford Simonsen",
-          "job": "Producer"
-        },
-        {
-          "name": "Pinar Toprak",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Jesse Averna",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:35.735Z",
-        "tmdbVoteAverage": 7.795,
-        "tmdbVoteCount": 361
-      },
-      "synopsis": "In a vibrant city pulsating with rhythm and movement, an elderly man and his young-at-heart wife rekindle their youthful passion for life and each other on one magical night."
     },
     "werckmeister-harmonies-2001": {
       "id": "werckmeister-harmonies-2001",
@@ -604643,37 +604797,6 @@
         "tmdbVoteCount": 336
       },
       "synopsis": "A middle-aged playboy becomes fascinated by the daughter of a private detective who has been hired to entrap him with a client's wife."
-    },
-    "luxo-jr-1986": {
-      "id": "luxo-jr-1986",
-      "crew": [
-        {
-          "name": "John Lasseter",
-          "job": "Producer"
-        },
-        {
-          "name": "John Lasseter",
-          "job": "Director"
-        },
-        {
-          "name": "William Reeves",
-          "job": "Producer"
-        },
-        {
-          "name": "Don Conway",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Craig Good",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:37.876Z",
-        "tmdbVoteAverage": 7,
-        "tmdbVoteCount": 694
-      },
-      "synopsis": "A baby lamp finds a ball to play with and it's all fun and games until the ball bursts. Just when the elder Luxo thinks his kid will settle down for a bit, Luxo Jr. finds a ball ten times bigger."
     },
     "malang-2020": {
       "id": "malang-2020",
@@ -639060,53 +639183,6 @@
       },
       "synopsis": "Gabriele Santoro is a Professor of Pianoforte at the Music Conservatory San Pietro a Majella who lives in a working-class area of the city. One morning, while shaving his beard, the postman buzzes at the intercom to tell him he has a package. Gabriele opens the door and, before greeting him, runs to rinse his face. In that short space of time, a ten-year-old child slips into his apartment and hides away. “The maestro” – as he’s called in his neighbourhood – only notices the stowaway late at night. And when he sees him, he recognises the intruder as Ciro, a child who lives with his parents and siblings on the top floor of his building. When asked why he has fled his home, Ciro refuses to speak. Nevertheless, the maestro instinctively decides to hide him in his home, setting Ciro’s enemies a uniquely difficult challenge."
     },
-    "the-holy-grill-2026": {
-      "id": "the-holy-grill-2026",
-      "crew": [
-        {
-          "name": "Marcus H. Rosenmüller",
-          "job": "Director"
-        },
-        {
-          "name": "Dietmar Jacobs",
-          "job": "Writer"
-        },
-        {
-          "name": "Moritz Netenjakob",
-          "job": "Writer"
-        },
-        {
-          "name": "Sandrine Mattes",
-          "job": "Producer"
-        },
-        {
-          "name": "Robert Marciniak",
-          "job": "Producer"
-        },
-        {
-          "name": "Annalena Frieling",
-          "job": "Producer"
-        },
-        {
-          "name": "Gerd Baumann",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Daniel Gottschalk",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Andrea Mertens",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:38.246Z",
-        "tmdbVoteAverage": 6.5,
-        "tmdbVoteCount": 90
-      },
-      "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart."
-    },
     "the-immortal-wars-rebirth-2021": {
       "id": "the-immortal-wars-rebirth-2021",
       "crew": [
@@ -641121,16 +641197,6 @@
         "tmdbVoteCount": 572
       },
       "synopsis": "He invents puzzles. He’s committed body and soul to his work and needs silence to be able to concentrate. She is an accomplished pianist and can’t live without music. She must prepare for a competition that could change her life. They are going to be forced to coexist without seeing each other."
-    },
-    "blood-type-o-watermelon-chest-housekeeper-2021": {
-      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
-      "crew": [],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-04T11:55:38.313Z",
-        "tmdbVoteAverage": 6.4,
-        "tmdbVoteCount": 17
-      },
-      "synopsis": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the housework. When Jae Hyuk said she seemed to be trying to seduce him, Cheol Min tells the innocent Jae Hyuk how to get around her. Can Jae Hyuk succeed in having sex with a beautiful housekeeper?"
     },
     "bobby-2006": {
       "id": "bobby-2006",
