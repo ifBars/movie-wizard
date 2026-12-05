@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T16:40:07.957Z",
-  "movieCount": 16629,
+  "generatedAt": "2026-12-05T18:11:28.455Z",
+  "movieCount": 16631,
   "indexFields": [
     "id",
     "tmdbId",
@@ -35,7 +35,7 @@
   "adultMovieCount": 881,
   "languageCounts": {
     "en": {
-      "total": 11194,
+      "total": 11195,
       "adult": 497
     },
     "ja": {
@@ -43,7 +43,7 @@
       "adult": 52
     },
     "ta": {
-      "total": 51,
+      "total": 52,
       "adult": 0
     },
     "es": {
