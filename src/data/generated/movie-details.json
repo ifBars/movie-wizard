@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:41:03.108Z",
+  "generatedAt": "2026-12-06T18:00:06.240Z",
   "movies": {
     "avatar-aang-the-last-airbender-2026": {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -12090,6 +12090,57 @@
         "tmdbVoteCount": 8324
       },
       "synopsis": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+    },
+    "the-further-mis-adventures-of-cliff-booth-2026": {
+      "id": "the-further-mis-adventures-of-cliff-booth-2026",
+      "crew": [
+        {
+          "name": "David Fincher",
+          "job": "Director"
+        },
+        {
+          "name": "Quentin Tarantino",
+          "job": "Writer"
+        },
+        {
+          "name": "Brad Pitt",
+          "job": "Producer"
+        },
+        {
+          "name": "Ceán Chaffin",
+          "job": "Producer"
+        },
+        {
+          "name": "Peter Mavromates",
+          "job": "Producer"
+        },
+        {
+          "name": "Trent Reznor",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Atticus Ross",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Erik Messerschmidt",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Kirk Baxter",
+          "job": "Editor"
+        },
+        {
+          "name": "Nihèd Benz",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-06T18:00:05.765Z",
+        "tmdbVoteAverage": 7.8,
+        "tmdbVoteCount": 44
+      },
+      "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
     },
     "the-godfather-1972": {
       "id": "the-godfather-1972",
@@ -202096,6 +202147,29 @@
       },
       "synopsis": "A psychiatrist evaluating a self-confessed serial killer unravels a twisted web of trauma, deceit, and psychological manipulation—only to question if the killer is truly guilty or just another victim in a larger, darker game."
     },
+    "summer-house-2026": {
+      "id": "summer-house-2026",
+      "crew": [
+        {
+          "name": "Erdem Tepegöz",
+          "job": "Director"
+        },
+        {
+          "name": "Aylin Alıveren",
+          "job": "Writer"
+        },
+        {
+          "name": "Aslı Ilgın Kopuz",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-06T16:40:57.194Z",
+        "tmdbVoteAverage": 6.607,
+        "tmdbVoteCount": 28
+      },
+      "synopsis": "Selin travels back in time at a summer house and finds herself in her mother's youth, changing her family's fate and rebuilding her own life."
+    },
     "suspect-1987": {
       "id": "suspect-1987",
       "crew": [
@@ -243602,41 +243676,6 @@
         "tmdbVoteCount": 40
       },
       "synopsis": "Soo Yeon decides to commit suicide to end the bullying she goes through at school, when a savior appears. A woman punishes the bullies on behalf of Soo Yeon and saves her from the reality of hell."
-    },
-    "far-from-the-tree-2021": {
-      "id": "far-from-the-tree-2021",
-      "crew": [
-        {
-          "name": "Natalie Nourigat",
-          "job": "Director"
-        },
-        {
-          "name": "Natalie Nourigat",
-          "job": "Writer"
-        },
-        {
-          "name": "Ruth Strother",
-          "job": "Producer"
-        },
-        {
-          "name": "Nami Melumad",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Fabienne Rawley",
-          "job": "Editor"
-        },
-        {
-          "name": "Jeff Draheim",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-06T16:40:57.286Z",
-        "tmdbVoteAverage": 8.073,
-        "tmdbVoteCount": 395
-      },
-      "synopsis": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe."
     },
     "love-hurts-2002": {
       "id": "love-hurts-2002",
@@ -304153,29 +304192,6 @@
         "tmdbVoteCount": 1012
       },
       "synopsis": "When a young rape victim takes justice into her own hands and becomes a serial killer, it's up to Dirty Harry Callahan, on suspension from the SFPD, to bring her to justice."
-    },
-    "summer-house-2026": {
-      "id": "summer-house-2026",
-      "crew": [
-        {
-          "name": "Erdem Tepegöz",
-          "job": "Director"
-        },
-        {
-          "name": "Aylin Alıveren",
-          "job": "Writer"
-        },
-        {
-          "name": "Aslı Ilgın Kopuz",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-06T16:40:57.194Z",
-        "tmdbVoteAverage": 6.607,
-        "tmdbVoteCount": 28
-      },
-      "synopsis": "Selin travels back in time at a summer house and finds herself in her mother's youth, changing her family's fate and rebuilding her own life."
     },
     "swallow-2020": {
       "id": "swallow-2020",
@@ -381897,6 +381913,41 @@
         "tmdbVoteCount": 461
       },
       "synopsis": "In a chaotic 19th-century Paris teeming with aristocrats, thieves, psychics, and courtesans, theater mime Baptiste is in love with the mysterious actress Garance. But Garance, in turn, is loved by three other men: pretentious actor Frederick, conniving thief Lacenaire, and Count Edouard of Montray."
+    },
+    "far-from-the-tree-2021": {
+      "id": "far-from-the-tree-2021",
+      "crew": [
+        {
+          "name": "Natalie Nourigat",
+          "job": "Director"
+        },
+        {
+          "name": "Natalie Nourigat",
+          "job": "Writer"
+        },
+        {
+          "name": "Ruth Strother",
+          "job": "Producer"
+        },
+        {
+          "name": "Nami Melumad",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Fabienne Rawley",
+          "job": "Editor"
+        },
+        {
+          "name": "Jeff Draheim",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-06T16:40:57.286Z",
+        "tmdbVoteAverage": 8.073,
+        "tmdbVoteCount": 395
+      },
+      "synopsis": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe."
     },
     "my-friends-1975": {
       "id": "my-friends-1975",
@@ -478857,6 +478908,49 @@
         "tmdbVoteCount": 17
       },
       "synopsis": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the housework. When Jae Hyuk said she seemed to be trying to seduce him, Cheol Min tells the innocent Jae Hyuk how to get around her. Can Jae Hyuk succeed in having sex with a beautiful housekeeper?"
+    },
+    "bread-and-roses-2024": {
+      "id": "bread-and-roses-2024",
+      "crew": [
+        {
+          "name": "Sahra Mani",
+          "job": "Director"
+        },
+        {
+          "name": "Sahra Mani",
+          "job": "Producer"
+        },
+        {
+          "name": "Jennifer Lawrence",
+          "job": "Producer"
+        },
+        {
+          "name": "Justine Ciarrocchi",
+          "job": "Producer"
+        },
+        {
+          "name": "Masoud Sekhavat Doust",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Abdul Sami Murtaza",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Maria Mavati",
+          "job": "Editor"
+        },
+        {
+          "name": "Hayedeh Safiyari",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-06T16:40:58.804Z",
+        "tmdbVoteAverage": 6.4,
+        "tmdbVoteCount": 15
+      },
+      "synopsis": "In the wake of the Taliban's return to power, a group of Kabul women lead a revolutionary fight for their rights—and their lives."
     },
     "brokedown-palace-1999": {
       "id": "brokedown-palace-1999",
@@ -641416,49 +641510,6 @@
         "tmdbVoteCount": 105
       },
       "synopsis": "Charlie Brown, Linus, Peppermint Patty and Marcie travel to France as foreign exchange students. Also along is Snoopy and Woodstock. While everyone is excited about the opportunity to travel to a foreign country, Charlie is disturbed by a letter he receives from a mysterious girl from France who invites him as a her guest only to find that he does not seem welcomed to her Chateau."
-    },
-    "bread-and-roses-2024": {
-      "id": "bread-and-roses-2024",
-      "crew": [
-        {
-          "name": "Sahra Mani",
-          "job": "Director"
-        },
-        {
-          "name": "Sahra Mani",
-          "job": "Producer"
-        },
-        {
-          "name": "Jennifer Lawrence",
-          "job": "Producer"
-        },
-        {
-          "name": "Justine Ciarrocchi",
-          "job": "Producer"
-        },
-        {
-          "name": "Masoud Sekhavat Doust",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Abdul Sami Murtaza",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Maria Mavati",
-          "job": "Editor"
-        },
-        {
-          "name": "Hayedeh Safiyari",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-06T16:40:58.804Z",
-        "tmdbVoteAverage": 6.4,
-        "tmdbVoteCount": 15
-      },
-      "synopsis": "In the wake of the Taliban's return to power, a group of Kabul women lead a revolutionary fight for their rights—and their lives."
     },
     "bring-it-on-in-it-to-win-it-2007": {
       "id": "bring-it-on-in-it-to-win-it-2007",
