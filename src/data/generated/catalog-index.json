@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T11:55:30.241Z",
+  "generatedAt": "2026-12-11T02:44:38.586Z",
   "movies": [
     {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -2685,6 +2685,54 @@
       }
     },
     {
+      "id": "operation-kabul-2025",
+      "tmdbId": 1481600,
+      "imdbId": "tt34375721",
+      "title": "Operation Kabul",
+      "originalTitle": "Sárkányok Kabul felett",
+      "originalLanguage": "hu",
+      "year": 2025,
+      "releaseDate": "2025-11-20",
+      "runtimeMinutes": 97,
+      "genres": [
+        "Action",
+        "History",
+        "Drama",
+        "War"
+      ],
+      "tags": [
+        "evacuation",
+        "hungary",
+        "afghanistan",
+        "afghanistan war (2001-2021)",
+        "kabul",
+        "military"
+      ],
+      "directors": [
+        "Zsombor Dyga"
+      ],
+      "cast": [
+        "Gábor Jászberényi",
+        "Blanka Mészáros",
+        "Tamás Borovics",
+        "Dávid Hajmási",
+        "Gusztáv Dietz",
+        "Nóra Trokán"
+      ],
+      "posterPath": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "backdropPath": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+      "posterTone": "from-orange-300 via-red-700 to-neutral-950",
+      "popularity": 100,
+      "criticalScore": 70,
+      "plexFit": "A compact action option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/N7Gu6GUfazA",
+      "synopsisPreview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+      "source": {
+        "tmdbVoteAverage": 6.95,
+        "tmdbVoteCount": 10
+      }
+    },
+    {
       "id": "the-breadwinner-2026",
       "tmdbId": 1440050,
       "imdbId": "tt34459219",
@@ -4453,6 +4501,53 @@
       }
     },
     {
+      "id": "dune-part-three-2026",
+      "tmdbId": 1170608,
+      "imdbId": "tt31378509",
+      "title": "Dune: Part Three",
+      "originalLanguage": "en",
+      "year": 2026,
+      "releaseDate": "2026-12-15",
+      "runtimeMinutes": 151,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "tags": [
+        "based on novel or book",
+        "religious war",
+        "sequel",
+        "space",
+        "planet",
+        "desert",
+        "space opera",
+        "space adventure"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé"
+      ],
+      "posterPath": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "backdropPath": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "posterTone": "from-teal-300 via-slate-700 to-black",
+      "popularity": 100,
+      "criticalScore": 57,
+      "plexFit": "A useful science fiction title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/uJqaGLmZpGo",
+      "synopsisPreview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in...",
+      "source": {
+        "tmdbVoteAverage": 5.733,
+        "tmdbVoteCount": 15
+      }
+    },
+    {
       "id": "surviving-hurricane-otis-2026",
       "tmdbId": 1780005,
       "imdbId": "tt37961714",
@@ -5228,6 +5323,53 @@
       "source": {
         "tmdbVoteAverage": 4,
         "tmdbVoteCount": 14
+      }
+    },
+    {
+      "id": "avengers-doomsday-2026",
+      "tmdbId": 1003596,
+      "imdbId": "tt21357150",
+      "title": "Avengers: Doomsday",
+      "originalLanguage": "en",
+      "year": 2026,
+      "releaseDate": "2026-12-15",
+      "runtimeMinutes": 152,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tags": [
+        "superhero",
+        "based on a comic",
+        "sequel",
+        "superhero team",
+        "team up",
+        "multiverse"
+      ],
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie"
+      ],
+      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "posterTone": "from-teal-300 via-slate-700 to-black",
+      "popularity": 100,
+      "criticalScore": 0,
+      "plexFit": "A useful science fiction title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/Wb8Tq_HD4E8",
+      "synopsisPreview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "source": {
+        "tmdbVoteAverage": 0,
+        "tmdbVoteCount": 0
       }
     },
     {
@@ -86294,6 +86436,43 @@
       }
     },
     {
+      "id": "squid-game-making-season-2-2025",
+      "tmdbId": 1412113,
+      "imdbId": "tt37546146",
+      "title": "Squid Game: Making Season 2",
+      "originalTitle": "오징어 게임: 시즌2 제작 이야기",
+      "originalLanguage": "ko",
+      "year": 2025,
+      "releaseDate": "2025-01-02",
+      "runtimeMinutes": 28,
+      "genres": [
+        "Documentary"
+      ],
+      "tags": [
+        "making of"
+      ],
+      "directors": [],
+      "cast": [
+        "Hwang Dong-hyuk",
+        "Lee Jung-jae",
+        "Lee Byung-hun",
+        "Chae Kyoung-sun",
+        "Kim Ji-yong",
+        "Gong Yoo"
+      ],
+      "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
+      "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 7,
+      "criticalScore": 83,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "synopsisPreview": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
+      "source": {
+        "tmdbVoteAverage": 8.311,
+        "tmdbVoteCount": 465
+      }
+    },
+    {
       "id": "the-great-dictator-1940",
       "tmdbId": 914,
       "imdbId": "tt0032553",
@@ -106423,43 +106602,6 @@
       "source": {
         "tmdbVoteAverage": 8.255,
         "tmdbVoteCount": 3275
-      }
-    },
-    {
-      "id": "squid-game-making-season-2-2025",
-      "tmdbId": 1412113,
-      "imdbId": "tt37546146",
-      "title": "Squid Game: Making Season 2",
-      "originalTitle": "오징어 게임: 시즌2 제작 이야기",
-      "originalLanguage": "ko",
-      "year": 2025,
-      "releaseDate": "2025-01-02",
-      "runtimeMinutes": 28,
-      "genres": [
-        "Documentary"
-      ],
-      "tags": [
-        "making of"
-      ],
-      "directors": [],
-      "cast": [
-        "Hwang Dong-hyuk",
-        "Lee Jung-jae",
-        "Lee Byung-hun",
-        "Chae Kyoung-sun",
-        "Kim Ji-yong",
-        "Gong Yoo"
-      ],
-      "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
-      "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 7,
-      "criticalScore": 83,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "synopsisPreview": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
-      "source": {
-        "tmdbVoteAverage": 8.311,
-        "tmdbVoteCount": 465
       }
     },
     {
@@ -269383,6 +269525,54 @@
       }
     },
     {
+      "id": "evangelion-30th-anniversary-special-screening-2026",
+      "tmdbId": 1600672,
+      "imdbId": "tt39215384",
+      "title": "EVANGELION 30th Anniversary Special Screening",
+      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
+      "originalLanguage": "ja",
+      "year": 2026,
+      "releaseDate": "2026-02-21",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "tags": [
+        "reunion",
+        "mecha",
+        "anniversary",
+        "heart warming",
+        "anime",
+        "self parody",
+        "joyful",
+        "love letters"
+      ],
+      "directors": [
+        "Naoyuki Asano"
+      ],
+      "cast": [
+        "Yuko Miyamura",
+        "Megumi Ogata",
+        "Akira Ishida",
+        "Kotono Mitsuishi",
+        "Miki Nagasawa",
+        "Maria Kawamura"
+      ],
+      "posterPath": "/25csgA1l0jpvvSRwdFgjrI7PDnk.jpg",
+      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 3,
+      "criticalScore": 82,
+      "plexFit": "A useful animation title for broadening the local catalog.",
+      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
+      "source": {
+        "tmdbVoteAverage": 8.2,
+        "tmdbVoteCount": 15
+      }
+    },
+    {
       "id": "given-2020",
       "tmdbId": 632632,
       "imdbId": "tt11802992",
@@ -270124,6 +270314,49 @@
       "source": {
         "tmdbVoteAverage": 8.1,
         "tmdbVoteCount": 2407
+      }
+    },
+    {
+      "id": "piper-2016",
+      "tmdbId": 399106,
+      "imdbId": "tt5613056",
+      "title": "Piper",
+      "originalLanguage": "en",
+      "year": 2016,
+      "releaseDate": "2016-06-16",
+      "runtimeMinutes": 6,
+      "genres": [
+        "Family",
+        "Animation"
+      ],
+      "tags": [
+        "cute",
+        "visually appealing",
+        "short",
+        "fear",
+        "anxious",
+        "playful",
+        "short film",
+        "assertive",
+        "shorebird",
+        "fledgling",
+        "3d animation"
+      ],
+      "directors": [
+        "Alan Barillaro"
+      ],
+      "cast": [],
+      "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
+      "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 3,
+      "criticalScore": 81,
+      "plexFit": "A compact family option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
+      "synopsisPreview": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
+      "source": {
+        "tmdbVoteAverage": 8.127,
+        "tmdbVoteCount": 1801
       }
     },
     {
@@ -275852,6 +276085,45 @@
       "source": {
         "tmdbVoteAverage": 7.7,
         "tmdbVoteCount": 2833
+      }
+    },
+    {
+      "id": "if-anything-happens-i-love-you-2020",
+      "tmdbId": 713776,
+      "imdbId": "tt11768948",
+      "title": "If Anything Happens I Love You",
+      "originalLanguage": "en",
+      "year": 2020,
+      "releaseDate": "2020-11-20",
+      "runtimeMinutes": 12,
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "tags": [
+        "tearjerker",
+        "social issues",
+        "grieving parents",
+        "loss of child",
+        "short film",
+        "sentimental"
+      ],
+      "directors": [
+        "Will McCormack",
+        "Michael Govier"
+      ],
+      "cast": [],
+      "posterPath": "/85tDhACvKDQxQoJhBYLvDU0ik1n.jpg",
+      "backdropPath": "/tfhKc6tMxBVZuiipbXWUYdXyMYj.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 3,
+      "criticalScore": 77,
+      "plexFit": "A compact drama option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/n18AbC8qfiw",
+      "synopsisPreview": "Grieving parents journey through an emotional void as they mourn the loss of a child after a tragic school shooting.",
+      "source": {
+        "tmdbVoteAverage": 7.714,
+        "tmdbVoteCount": 1036
       }
     },
     {
@@ -421568,54 +421840,6 @@
       }
     },
     {
-      "id": "evangelion-30th-anniversary-special-screening-2026",
-      "tmdbId": 1600672,
-      "imdbId": "tt39215384",
-      "title": "EVANGELION 30th Anniversary Special Screening",
-      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
-      "originalLanguage": "ja",
-      "year": 2026,
-      "releaseDate": "2026-02-21",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "tags": [
-        "reunion",
-        "mecha",
-        "anniversary",
-        "heart warming",
-        "anime",
-        "self parody",
-        "joyful",
-        "love letters"
-      ],
-      "directors": [
-        "Naoyuki Asano"
-      ],
-      "cast": [
-        "Yuko Miyamura",
-        "Megumi Ogata",
-        "Akira Ishida",
-        "Kotono Mitsuishi",
-        "Miki Nagasawa",
-        "Maria Kawamura"
-      ],
-      "posterPath": "/25csgA1l0jpvvSRwdFgjrI7PDnk.jpg",
-      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 3,
-      "criticalScore": 82,
-      "plexFit": "A useful animation title for broadening the local catalog.",
-      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
-      "source": {
-        "tmdbVoteAverage": 8.2,
-        "tmdbVoteCount": 15
-      }
-    },
-    {
       "id": "gintama-the-very-final-2021",
       "tmdbId": 732203,
       "imdbId": "tt10766468",
@@ -422169,49 +422393,6 @@
       "source": {
         "tmdbVoteAverage": 8.114,
         "tmdbVoteCount": 747
-      }
-    },
-    {
-      "id": "piper-2016",
-      "tmdbId": 399106,
-      "imdbId": "tt5613056",
-      "title": "Piper",
-      "originalLanguage": "en",
-      "year": 2016,
-      "releaseDate": "2016-06-16",
-      "runtimeMinutes": 6,
-      "genres": [
-        "Family",
-        "Animation"
-      ],
-      "tags": [
-        "cute",
-        "visually appealing",
-        "short",
-        "fear",
-        "anxious",
-        "playful",
-        "short film",
-        "assertive",
-        "shorebird",
-        "fledgling",
-        "3d animation"
-      ],
-      "directors": [
-        "Alan Barillaro"
-      ],
-      "cast": [],
-      "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
-      "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 3,
-      "criticalScore": 81,
-      "plexFit": "A compact family option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
-      "synopsisPreview": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
-      "source": {
-        "tmdbVoteAverage": 8.127,
-        "tmdbVoteCount": 1801
       }
     },
     {
@@ -430021,45 +430202,6 @@
       "source": {
         "tmdbVoteAverage": 7.712,
         "tmdbVoteCount": 1536
-      }
-    },
-    {
-      "id": "if-anything-happens-i-love-you-2020",
-      "tmdbId": 713776,
-      "imdbId": "tt11768948",
-      "title": "If Anything Happens I Love You",
-      "originalLanguage": "en",
-      "year": 2020,
-      "releaseDate": "2020-11-20",
-      "runtimeMinutes": 12,
-      "genres": [
-        "Drama",
-        "Animation"
-      ],
-      "tags": [
-        "tearjerker",
-        "social issues",
-        "grieving parents",
-        "loss of child",
-        "short film",
-        "sentimental"
-      ],
-      "directors": [
-        "Will McCormack",
-        "Michael Govier"
-      ],
-      "cast": [],
-      "posterPath": "/85tDhACvKDQxQoJhBYLvDU0ik1n.jpg",
-      "backdropPath": "/tfhKc6tMxBVZuiipbXWUYdXyMYj.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 3,
-      "criticalScore": 77,
-      "plexFit": "A compact drama option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/n18AbC8qfiw",
-      "synopsisPreview": "Grieving parents journey through an emotional void as they mourn the loss of a child after a tragic school shooting.",
-      "source": {
-        "tmdbVoteAverage": 7.714,
-        "tmdbVoteCount": 1036
       }
     },
     {
@@ -438111,6 +438253,43 @@
       "source": {
         "tmdbVoteAverage": 7.45,
         "tmdbVoteCount": 864
+      }
+    },
+    {
+      "id": "lou-2017",
+      "tmdbId": 433471,
+      "imdbId": "tt6267732",
+      "title": "Lou",
+      "originalLanguage": "en",
+      "year": 2017,
+      "releaseDate": "2017-06-16",
+      "runtimeMinutes": 6,
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Animation",
+        "Comedy"
+      ],
+      "tags": [
+        "short film",
+        "3d animation",
+        "short flims by pixar"
+      ],
+      "directors": [
+        "Dave Mullins"
+      ],
+      "cast": [],
+      "posterPath": "/4l9wSwvabTefMJ3TkXnh9evzmVV.jpg",
+      "backdropPath": "/f13RF99zjorGVJnSSsOqyj5dzYh.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 75,
+      "plexFit": "A compact family option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/0iYsBnj2BUk",
+      "synopsisPreview": "A lost-and-found box holds a mysterious and unseen monster within.",
+      "source": {
+        "tmdbVoteAverage": 7.529,
+        "tmdbVoteCount": 444
       }
     },
     {
@@ -457837,6 +458016,40 @@
       }
     },
     {
+      "id": "inception-the-cobol-job-2010",
+      "tmdbId": 64956,
+      "imdbId": "tt1790736",
+      "title": "Inception: The Cobol Job",
+      "originalLanguage": "en",
+      "year": 2010,
+      "releaseDate": "2010-12-07",
+      "runtimeMinutes": 15,
+      "genres": [
+        "Animation",
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "tags": [
+        "motion comic"
+      ],
+      "directors": [
+        "Ian Kirby"
+      ],
+      "cast": [],
+      "posterPath": "/sNxqwtyHMNQwKWoFYDqcYTui5Ok.jpg",
+      "backdropPath": "/p8K8Z4yjaslJx5mTsIC5L6LJxQB.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 72,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "synopsisPreview": "Cobb, Arthur and Nash are enlisted by Cobol Engineering.",
+      "source": {
+        "tmdbVoteAverage": 7.246,
+        "tmdbVoteCount": 323
+      }
+    },
+    {
       "id": "intimate-strangers-2018",
       "tmdbId": 548352,
       "imdbId": "tt8986842",
@@ -475581,6 +475794,81 @@
       }
     },
     {
+      "id": "luxo-jr-1986",
+      "tmdbId": 13925,
+      "imdbId": "tt0091455",
+      "title": "Luxo Jr.",
+      "originalLanguage": "en",
+      "year": 1986,
+      "releaseDate": "1986-08-17",
+      "runtimeMinutes": 2,
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "tags": [
+        "ball",
+        "father and child",
+        "short film",
+        "short flims by pixar"
+      ],
+      "directors": [
+        "John Lasseter"
+      ],
+      "cast": [],
+      "posterPath": "/as8xF0wOawngZ1G3qg5gs0VQea3.jpg",
+      "backdropPath": "/eIYhSbmr8MGpEzWRRKDqojOl7Ha.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 70,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/lkKf9DWmR04",
+      "synopsisPreview": "A baby lamp finds a ball to play with and it's all fun and games until the ball bursts. Just when the elder Luxo thinks his kid will settle down for a bit, Luxo Jr. finds a ball ten times bigger.",
+      "source": {
+        "tmdbVoteAverage": 7,
+        "tmdbVoteCount": 694
+      }
+    },
+    {
+      "id": "maggie-simpson-in-the-longest-daycare-2012",
+      "tmdbId": 116440,
+      "imdbId": "tt2175842",
+      "title": "Maggie Simpson in \"The Longest Daycare\"",
+      "originalLanguage": "en",
+      "year": 2012,
+      "releaseDate": "2012-07-03",
+      "runtimeMinutes": 5,
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "tags": [
+        "blue",
+        "daycare",
+        "toddler",
+        "butterfly",
+        "cocoon",
+        "short film"
+      ],
+      "directors": [
+        "David Silverman"
+      ],
+      "cast": [],
+      "posterPath": "/6db4Dzg3GmlQxbUrJCDhcbMvMxN.jpg",
+      "backdropPath": "/cxJsU3BfJ7NkKae5gWqJkmu3aCO.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 70,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/gV-NRwLV2qU",
+      "synopsisPreview": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmate...",
+      "source": {
+        "tmdbVoteAverage": 6.964,
+        "tmdbVoteCount": 399
+      }
+    },
+    {
       "id": "mary-shelley-2017",
       "tmdbId": 332283,
       "imdbId": "tt3906082",
@@ -484870,45 +485158,6 @@
       "source": {
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 37
-      }
-    },
-    {
-      "id": "maggie-simpson-in-the-longest-daycare-2012",
-      "tmdbId": 116440,
-      "imdbId": "tt2175842",
-      "title": "Maggie Simpson in \"The Longest Daycare\"",
-      "originalLanguage": "en",
-      "year": 2012,
-      "releaseDate": "2012-07-03",
-      "runtimeMinutes": 5,
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "tags": [
-        "blue",
-        "daycare",
-        "toddler",
-        "butterfly",
-        "cocoon",
-        "short film"
-      ],
-      "directors": [
-        "David Silverman"
-      ],
-      "cast": [],
-      "posterPath": "/6db4Dzg3GmlQxbUrJCDhcbMvMxN.jpg",
-      "backdropPath": "/cxJsU3BfJ7NkKae5gWqJkmu3aCO.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 70,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/gV-NRwLV2qU",
-      "synopsisPreview": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmate...",
-      "source": {
-        "tmdbVoteAverage": 6.964,
-        "tmdbVoteCount": 399
       }
     },
     {
@@ -558527,6 +558776,45 @@
       }
     },
     {
+      "id": "trainwreck-the-cult-of-american-apparel-2025",
+      "tmdbId": 1484262,
+      "imdbId": "tt36856482",
+      "title": "Trainwreck: The Cult of American Apparel",
+      "originalLanguage": "en",
+      "year": 2025,
+      "releaseDate": "2025-06-30",
+      "runtimeMinutes": 54,
+      "genres": [
+        "Documentary"
+      ],
+      "tags": [
+        "ceo",
+        "clothing store",
+        "clothing factory",
+        "fashion industry",
+        "2000s",
+        "clothing industry",
+        "retail",
+        "allegations"
+      ],
+      "directors": [
+        "Sally Rose Griffiths"
+      ],
+      "cast": [],
+      "posterPath": "/jqDRiwqDsopRZe7xZRYz7KiTkjc.jpg",
+      "backdropPath": "/2vvXkChwXyNyK3s8KRhMoensEwO.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 62,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/jrOY-uESKoo",
+      "synopsisPreview": "Featuring tell-all interviews with insiders and former staff, this exposé traces American Apparel's journey from fashion phenomenon to financial flop.",
+      "source": {
+        "tmdbVoteAverage": 6.211,
+        "tmdbVoteCount": 45
+      }
+    },
+    {
       "id": "transformers-dark-of-the-moon-2011",
       "tmdbId": 38356,
       "imdbId": "tt1399103",
@@ -568033,6 +568321,45 @@
       "source": {
         "tmdbVoteAverage": 6.088,
         "tmdbVoteCount": 198
+      }
+    },
+    {
+      "id": "trust-no-one-the-hunt-for-the-crypto-king-2022",
+      "tmdbId": 946327,
+      "imdbId": "tt15479902",
+      "title": "Trust No One: The Hunt for the Crypto King",
+      "originalLanguage": "en",
+      "year": 2022,
+      "releaseDate": "2022-03-30",
+      "runtimeMinutes": 90,
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "tags": [
+        "donation",
+        "dollar",
+        "money",
+        "criminal",
+        "missing person",
+        "investor",
+        "crypto-currencies"
+      ],
+      "directors": [
+        "Luke Sewell"
+      ],
+      "cast": [],
+      "posterPath": "/2ZzllPVrYmBn28Kc7PZaQ0PrQat.jpg",
+      "backdropPath": "/poL87RE9mtvfiAKas8DHtdqA6nG.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 61,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/vW2BPQ15OSw",
+      "synopsisPreview": "When the young founder of a collapsing cryptocurrency exchange dies unexpectedly, irate investors suspect there's more to his death than meets the eye.",
+      "source": {
+        "tmdbVoteAverage": 6.137,
+        "tmdbVoteCount": 139
       }
     },
     {
@@ -640229,43 +640556,6 @@
       }
     },
     {
-      "id": "lou-2017",
-      "tmdbId": 433471,
-      "imdbId": "tt6267732",
-      "title": "Lou",
-      "originalLanguage": "en",
-      "year": 2017,
-      "releaseDate": "2017-06-16",
-      "runtimeMinutes": 6,
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Animation",
-        "Comedy"
-      ],
-      "tags": [
-        "short film",
-        "3d animation",
-        "short flims by pixar"
-      ],
-      "directors": [
-        "Dave Mullins"
-      ],
-      "cast": [],
-      "posterPath": "/4l9wSwvabTefMJ3TkXnh9evzmVV.jpg",
-      "backdropPath": "/f13RF99zjorGVJnSSsOqyj5dzYh.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 75,
-      "plexFit": "A compact family option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/0iYsBnj2BUk",
-      "synopsisPreview": "A lost-and-found box holds a mysterious and unseen monster within.",
-      "source": {
-        "tmdbVoteAverage": 7.529,
-        "tmdbVoteCount": 444
-      }
-    },
-    {
       "id": "love-and-death-1975",
       "tmdbId": 11686,
       "imdbId": "tt0073312",
@@ -653052,40 +653342,6 @@
       "source": {
         "tmdbVoteAverage": 7.2,
         "tmdbVoteCount": 321
-      }
-    },
-    {
-      "id": "inception-the-cobol-job-2010",
-      "tmdbId": 64956,
-      "imdbId": "tt1790736",
-      "title": "Inception: The Cobol Job",
-      "originalLanguage": "en",
-      "year": 2010,
-      "releaseDate": "2010-12-07",
-      "runtimeMinutes": 15,
-      "genres": [
-        "Animation",
-        "Action",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "tags": [
-        "motion comic"
-      ],
-      "directors": [
-        "Ian Kirby"
-      ],
-      "cast": [],
-      "posterPath": "/sNxqwtyHMNQwKWoFYDqcYTui5Ok.jpg",
-      "backdropPath": "/p8K8Z4yjaslJx5mTsIC5L6LJxQB.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 72,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "synopsisPreview": "Cobb, Arthur and Nash are enlisted by Cobol Engineering.",
-      "source": {
-        "tmdbVoteAverage": 7.246,
-        "tmdbVoteCount": 323
       }
     },
     {
@@ -666193,42 +666449,6 @@
       "source": {
         "tmdbVoteAverage": 7,
         "tmdbVoteCount": 336
-      }
-    },
-    {
-      "id": "luxo-jr-1986",
-      "tmdbId": 13925,
-      "imdbId": "tt0091455",
-      "title": "Luxo Jr.",
-      "originalLanguage": "en",
-      "year": 1986,
-      "releaseDate": "1986-08-17",
-      "runtimeMinutes": 2,
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "tags": [
-        "ball",
-        "father and child",
-        "short film",
-        "short flims by pixar"
-      ],
-      "directors": [
-        "John Lasseter"
-      ],
-      "cast": [],
-      "posterPath": "/as8xF0wOawngZ1G3qg5gs0VQea3.jpg",
-      "backdropPath": "/eIYhSbmr8MGpEzWRRKDqojOl7Ha.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 70,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/lkKf9DWmR04",
-      "synopsisPreview": "A baby lamp finds a ball to play with and it's all fun and games until the ball bursts. Just when the elder Luxo thinks his kid will settle down for a bit, Luxo Jr. finds a ball ten times bigger.",
-      "source": {
-        "tmdbVoteAverage": 7,
-        "tmdbVoteCount": 694
       }
     },
     {
@@ -723050,45 +723270,6 @@
       }
     },
     {
-      "id": "trainwreck-the-cult-of-american-apparel-2025",
-      "tmdbId": 1484262,
-      "imdbId": "tt36856482",
-      "title": "Trainwreck: The Cult of American Apparel",
-      "originalLanguage": "en",
-      "year": 2025,
-      "releaseDate": "2025-06-30",
-      "runtimeMinutes": 54,
-      "genres": [
-        "Documentary"
-      ],
-      "tags": [
-        "ceo",
-        "clothing store",
-        "clothing factory",
-        "fashion industry",
-        "2000s",
-        "clothing industry",
-        "retail",
-        "allegations"
-      ],
-      "directors": [
-        "Sally Rose Griffiths"
-      ],
-      "cast": [],
-      "posterPath": "/jqDRiwqDsopRZe7xZRYz7KiTkjc.jpg",
-      "backdropPath": "/2vvXkChwXyNyK3s8KRhMoensEwO.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 62,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/jrOY-uESKoo",
-      "synopsisPreview": "Featuring tell-all interviews with insiders and former staff, this exposé traces American Apparel's journey from fashion phenomenon to financial flop.",
-      "source": {
-        "tmdbVoteAverage": 6.211,
-        "tmdbVoteCount": 45
-      }
-    },
-    {
       "id": "ufo-2022",
       "tmdbId": 933357,
       "imdbId": "tt14369286",
@@ -730548,45 +730729,6 @@
       "source": {
         "tmdbVoteAverage": 6.125,
         "tmdbVoteCount": 397
-      }
-    },
-    {
-      "id": "trust-no-one-the-hunt-for-the-crypto-king-2022",
-      "tmdbId": 946327,
-      "imdbId": "tt15479902",
-      "title": "Trust No One: The Hunt for the Crypto King",
-      "originalLanguage": "en",
-      "year": 2022,
-      "releaseDate": "2022-03-30",
-      "runtimeMinutes": 90,
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "tags": [
-        "donation",
-        "dollar",
-        "money",
-        "criminal",
-        "missing person",
-        "investor",
-        "crypto-currencies"
-      ],
-      "directors": [
-        "Luke Sewell"
-      ],
-      "cast": [],
-      "posterPath": "/2ZzllPVrYmBn28Kc7PZaQ0PrQat.jpg",
-      "backdropPath": "/poL87RE9mtvfiAKas8DHtdqA6nG.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 61,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/vW2BPQ15OSw",
-      "synopsisPreview": "When the young founder of a collapsing cryptocurrency exchange dies unexpectedly, irate investors suspect there's more to his death than meets the eye.",
-      "source": {
-        "tmdbVoteAverage": 6.137,
-        "tmdbVoteCount": 139
       }
     },
     {
