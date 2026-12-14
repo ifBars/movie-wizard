@@ -1,25 +1,20 @@
 {
-  "generatedAt": "2026-12-13T01:19:01.579Z",
-  "recordCount": 16638,
-  "addedRecordCount": 3,
-  "existingRecordCount": 16635,
+  "generatedAt": "2026-12-14T01:07:32.610Z",
+  "recordCount": 16640,
+  "addedRecordCount": 2,
+  "existingRecordCount": 16638,
   "refreshedRecordCount": 0,
-  "processedCandidateCount": 7,
-  "acceptedRecordCount": 3,
+  "processedCandidateCount": 6,
+  "acceptedRecordCount": 2,
   "rejectedRecordCount": 4,
-  "tmdbRequests": 18,
+  "tmdbRequests": 17,
   "tmdbCacheHits": 0,
-  "tmdbSkippedFresh": 148,
+  "tmdbSkippedFresh": 150,
   "tmdbSkippedRetryCooldown": 0,
   "tmdbFailures": 0,
   "sources": {
     "curatedSeeds": 35,
     "tmdb": true,
     "tmdbDailyExport": false
-  },
-  "backfillLastRun": "2026-12-13T10:39:46.451Z",
-  "backfillUpdated": 100,
-  "backfillFailures": 0,
-  "backfillSkipped": 0,
-  "backfillRemaining": 68
+  }
 }
