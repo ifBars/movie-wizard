@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T01:07:32.610Z",
-  "recordCount": 16640,
+  "generatedAt": "2026-12-15T06:49:37.816Z",
+  "recordCount": 16642,
   "addedRecordCount": 2,
-  "existingRecordCount": 16638,
+  "existingRecordCount": 16640,
   "refreshedRecordCount": 0,
   "processedCandidateCount": 6,
   "acceptedRecordCount": 2,
@@ -16,10 +16,5 @@
     "curatedSeeds": 35,
     "tmdb": true,
     "tmdbDailyExport": false
-  },
-  "backfillLastRun": "2026-12-15T04:11:50.309Z",
-  "backfillUpdated": 100,
-  "backfillFailures": 0,
-  "backfillSkipped": 0,
-  "backfillRemaining": 68
+  }
 }
