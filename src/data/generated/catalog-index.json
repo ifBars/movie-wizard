@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:18:13.672Z",
+  "generatedAt": "2026-12-16T04:25:11.571Z",
   "movies": [
     {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -11476,6 +11476,54 @@
       "source": {
         "tmdbVoteAverage": 7.024,
         "tmdbVoteCount": 21
+      }
+    },
+    {
+      "id": "paper-tiger-2026",
+      "tmdbId": 1381273,
+      "imdbId": "tt34385689",
+      "title": "Paper Tiger",
+      "originalLanguage": "en",
+      "year": 2026,
+      "releaseDate": "2026-11-13",
+      "runtimeMinutes": 115,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "tags": [
+        "new york city",
+        "husband wife relationship",
+        "car crash",
+        "organized crime",
+        "home invasion",
+        "1980s",
+        "brother brother relationship",
+        "independent film"
+      ],
+      "directors": [
+        "James Gray"
+      ],
+      "cast": [
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey",
+        "Roman Engel",
+        "Cindy Katz"
+      ],
+      "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "backdropPath": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "posterTone": "from-cyan-300 via-blue-800 to-black",
+      "popularity": 58,
+      "criticalScore": 70,
+      "plexFit": "A useful crime title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/dUxQ3ltEEwU",
+      "synopsisPreview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering conseq...",
+      "source": {
+        "tmdbVoteAverage": 7,
+        "tmdbVoteCount": 101
       }
     },
     {
@@ -30271,49 +30319,6 @@
       }
     },
     {
-      "id": "flow-2024",
-      "tmdbId": 823219,
-      "imdbId": "tt4772188",
-      "title": "Flow",
-      "originalTitle": "Straume",
-      "originalLanguage": "lv",
-      "year": 2024,
-      "releaseDate": "2024-08-29",
-      "runtimeMinutes": 85,
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "tags": [
-        "ocean",
-        "cat",
-        "boat",
-        "dystopia",
-        "survival",
-        "dog",
-        "ruins",
-        "flood"
-      ],
-      "directors": [
-        "Gints Zilbalodis"
-      ],
-      "cast": [],
-      "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
-      "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
-      "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
-      "popularity": 14,
-      "criticalScore": 80,
-      "plexFit": "A compact adventure option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
-      "synopsisPreview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
-      "source": {
-        "tmdbVoteAverage": 8,
-        "tmdbVoteCount": 3253
-      }
-    },
-    {
       "id": "up-2009",
       "tmdbId": 14160,
       "imdbId": "tt1049413",
@@ -36188,6 +36193,49 @@
       "source": {
         "tmdbVoteAverage": 8,
         "tmdbVoteCount": 17113
+      }
+    },
+    {
+      "id": "flow-2024",
+      "tmdbId": 823219,
+      "imdbId": "tt4772188",
+      "title": "Flow",
+      "originalTitle": "Straume",
+      "originalLanguage": "lv",
+      "year": 2024,
+      "releaseDate": "2024-08-29",
+      "runtimeMinutes": 85,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "tags": [
+        "ocean",
+        "cat",
+        "boat",
+        "dystopia",
+        "survival",
+        "dog",
+        "ruins",
+        "flood"
+      ],
+      "directors": [
+        "Gints Zilbalodis"
+      ],
+      "cast": [],
+      "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
+      "popularity": 14,
+      "criticalScore": 80,
+      "plexFit": "A compact adventure option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
+      "synopsisPreview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+      "source": {
+        "tmdbVoteAverage": 8,
+        "tmdbVoteCount": 3253
       }
     },
     {
@@ -426963,42 +427011,6 @@
       }
     },
     {
-      "id": "blush-2021",
-      "tmdbId": 818350,
-      "imdbId": "tt14460998",
-      "title": "Blush",
-      "originalLanguage": "en",
-      "year": 2021,
-      "releaseDate": "2021-06-13",
-      "runtimeMinutes": 11,
-      "genres": [
-        "Animation",
-        "Romance",
-        "Science Fiction",
-        "Family",
-        "Fantasy"
-      ],
-      "tags": [
-        "based on a true story"
-      ],
-      "directors": [
-        "Joseph Mateo"
-      ],
-      "cast": [],
-      "posterPath": "/vbQ5CVld2AjH8DEo0L8Wz8ag3Xy.jpg",
-      "backdropPath": "/8iGYeG3Co5LROEx0Uf8NhH1xCTg.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 1,
-      "criticalScore": 78,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/sTz__zyOhds",
-      "synopsisPreview": "When a horticulturalist-astronaut crashes onto a desolate planet, he encounters an ethereal visitor and discovers the joy of building a new life—realizing the universe has delivered something astonishing.",
-      "source": {
-        "tmdbVoteAverage": 7.784,
-        "tmdbVoteCount": 192
-      }
-    },
-    {
       "id": "close-to-the-horizon-2019",
       "tmdbId": 594634,
       "imdbId": "tt9179974",
@@ -528763,6 +528775,46 @@
       "source": {
         "tmdbVoteAverage": 6.5,
         "tmdbVoteCount": 474
+      }
+    },
+    {
+      "id": "the-holy-grill-2026",
+      "tmdbId": 1427838,
+      "imdbId": "tt36586751",
+      "title": "The Holy Grill",
+      "originalTitle": "Extrawurst",
+      "originalLanguage": "de",
+      "year": 2026,
+      "releaseDate": "2026-01-15",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "tags": [
+        "based on play or musical"
+      ],
+      "directors": [
+        "Marcus H. Rosenmüller"
+      ],
+      "cast": [
+        "Hape Kerkeling",
+        "Christoph Maria Herbst",
+        "Fahri Yardım",
+        "Anja Knauer",
+        "Friedrich Mücke",
+        "Gaby Dohm"
+      ],
+      "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
+      "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
+      "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 65,
+      "plexFit": "A useful comedy title for broadening the local catalog.",
+      "synopsisPreview": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion qui...",
+      "source": {
+        "tmdbVoteAverage": 6.5,
+        "tmdbVoteCount": 92
       }
     },
     {
@@ -631553,6 +631605,42 @@
       }
     },
     {
+      "id": "blush-2021",
+      "tmdbId": 818350,
+      "imdbId": "tt14460998",
+      "title": "Blush",
+      "originalLanguage": "en",
+      "year": 2021,
+      "releaseDate": "2021-06-13",
+      "runtimeMinutes": 11,
+      "genres": [
+        "Animation",
+        "Romance",
+        "Science Fiction",
+        "Family",
+        "Fantasy"
+      ],
+      "tags": [
+        "based on a true story"
+      ],
+      "directors": [
+        "Joseph Mateo"
+      ],
+      "cast": [],
+      "posterPath": "/vbQ5CVld2AjH8DEo0L8Wz8ag3Xy.jpg",
+      "backdropPath": "/8iGYeG3Co5LROEx0Uf8NhH1xCTg.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 1,
+      "criticalScore": 78,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/sTz__zyOhds",
+      "synopsisPreview": "When a horticulturalist-astronaut crashes onto a desolate planet, he encounters an ethereal visitor and discovers the joy of building a new life—realizing the universe has delivered something astonishing.",
+      "source": {
+        "tmdbVoteAverage": 7.784,
+        "tmdbVoteCount": 192
+      }
+    },
+    {
       "id": "champion-2018",
       "tmdbId": 568021,
       "imdbId": "tt9124428",
@@ -703593,46 +703681,6 @@
       "source": {
         "tmdbVoteAverage": 6.452,
         "tmdbVoteCount": 63
-      }
-    },
-    {
-      "id": "the-holy-grill-2026",
-      "tmdbId": 1427838,
-      "imdbId": "tt36586751",
-      "title": "The Holy Grill",
-      "originalTitle": "Extrawurst",
-      "originalLanguage": "de",
-      "year": 2026,
-      "releaseDate": "2026-01-15",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "tags": [
-        "based on play or musical"
-      ],
-      "directors": [
-        "Marcus H. Rosenmüller"
-      ],
-      "cast": [
-        "Hape Kerkeling",
-        "Christoph Maria Herbst",
-        "Fahri Yardım",
-        "Anja Knauer",
-        "Friedrich Mücke",
-        "Gaby Dohm"
-      ],
-      "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
-      "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
-      "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 65,
-      "plexFit": "A useful comedy title for broadening the local catalog.",
-      "synopsisPreview": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion qui...",
-      "source": {
-        "tmdbVoteAverage": 6.5,
-        "tmdbVoteCount": 92
       }
     },
     {
