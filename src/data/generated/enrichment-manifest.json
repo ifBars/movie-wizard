@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceFingerprint": "tmdb-v3:movie-details:credits,crew,external_ids,keywords,videos",
-  "generatedAt": "2026-12-17T15:53:31.681Z",
+  "generatedAt": "2026-12-19T15:04:11.585Z",
   "tmdbIds": {
     "2": {
       "recordId": "ariel-1988",
@@ -11531,7 +11531,7 @@
     },
     "8619": {
       "recordId": "master-and-commander-the-far-side-of-the-world-2003",
-      "lastFetchedAt": "2026-12-17T15:53:31.063Z",
+      "lastFetchedAt": "2026-12-19T15:04:10.210Z",
       "sourceFingerprint": "tmdb-v3:movie-details:credits,crew,external_ids,keywords,videos",
       "status": "ok"
     },
@@ -78179,7 +78179,7 @@
     },
     "661374": {
       "recordId": "glass-onion-a-knives-out-mystery-2022",
-      "lastFetchedAt": "2026-12-17T15:53:31.319Z",
+      "lastFetchedAt": "2026-12-19T15:04:10.736Z",
       "sourceFingerprint": "tmdb-v3:movie-details:credits,crew,external_ids,keywords,videos",
       "status": "ok"
     },
@@ -86910,6 +86910,12 @@
     "939899": {
       "recordId": "staring-at-strangers-2022",
       "lastFetchedAt": "2026-08-05T10:15:03.936Z",
+      "sourceFingerprint": "tmdb-v3:movie-details:credits,crew,external_ids,keywords,videos",
+      "status": "ok"
+    },
+    "940009": {
+      "recordId": "ray-gunn-2026",
+      "lastFetchedAt": "2026-12-19T15:04:11.421Z",
       "sourceFingerprint": "tmdb-v3:movie-details:credits,crew,external_ids,keywords,videos",
       "status": "ok"
     },

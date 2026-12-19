@@ -10856,6 +10856,98 @@
     }
   },
   {
+    "id": "ray-gunn-2026",
+    "tmdbId": 940009,
+    "imdbId": "tt18270542",
+    "title": "Ray Gunn",
+    "originalLanguage": "en",
+    "year": 2026,
+    "releaseDate": "2026-12-02",
+    "runtimeMinutes": 120,
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Crime",
+      "Mystery"
+    ],
+    "tags": [
+      "infidelity",
+      "flying car",
+      "laser gun",
+      "pop star",
+      "photographer",
+      "detective",
+      "dystopia",
+      "hologram"
+    ],
+    "directors": [
+      "Brad Bird"
+    ],
+    "cast": [
+      "Sam Rockwell",
+      "Scarlett Johansson",
+      "Tom Waits",
+      "Bobby Cannavale",
+      "Alan Tudyk",
+      "Matt Berry"
+    ],
+    "crew": [
+      {
+        "name": "Brad Bird",
+        "job": "Director"
+      },
+      {
+        "name": "Brad Bird",
+        "job": "Screenplay"
+      },
+      {
+        "name": "Brad Bird",
+        "job": "Producer"
+      },
+      {
+        "name": "Matthew Robbins",
+        "job": "Screenplay"
+      },
+      {
+        "name": "John Lasseter",
+        "job": "Producer"
+      },
+      {
+        "name": "Lisa Beroud",
+        "job": "Producer"
+      },
+      {
+        "name": "David Ellison",
+        "job": "Producer"
+      },
+      {
+        "name": "Dana Goldberg",
+        "job": "Producer"
+      },
+      {
+        "name": "Connie Nartonis Thompson",
+        "job": "Producer"
+      },
+      {
+        "name": "Michael Giacchino",
+        "job": "Original Music Composer"
+      }
+    ],
+    "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "backdropPath": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 89,
+    "criticalScore": 79,
+    "plexFit": "A useful animation title for broadening the local catalog.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/oAmCTknTA6I",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T15:04:11.421Z",
+      "tmdbVoteAverage": 7.9,
+      "tmdbVoteCount": 56
+    }
+  },
+  {
     "id": "never-after-dark-2026",
     "tmdbId": 1629051,
     "imdbId": "tt38589433",
@@ -62061,92 +62153,6 @@
     }
   },
   {
-    "id": "flow-2024",
-    "tmdbId": 823219,
-    "imdbId": "tt4772188",
-    "title": "Flow",
-    "originalTitle": "Straume",
-    "originalLanguage": "lv",
-    "year": 2024,
-    "releaseDate": "2024-08-29",
-    "runtimeMinutes": 85,
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Family",
-      "Fantasy"
-    ],
-    "tags": [
-      "ocean",
-      "cat",
-      "boat",
-      "dystopia",
-      "survival",
-      "dog",
-      "ruins",
-      "flood"
-    ],
-    "directors": [
-      "Gints Zilbalodis"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Director"
-      },
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Producer"
-      },
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Editor"
-      },
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Gints Zilbalodis",
-        "job": "Screenplay"
-      },
-      {
-        "name": "Matīss Kaža",
-        "job": "Screenplay"
-      },
-      {
-        "name": "Ron Dyens",
-        "job": "Producer"
-      },
-      {
-        "name": "Matīss Kaža",
-        "job": "Producer"
-      },
-      {
-        "name": "Gregory Zalcman",
-        "job": "Producer"
-      }
-    ],
-    "synopsis": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
-    "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
-    "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
-    "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
-    "popularity": 13,
-    "criticalScore": 80,
-    "plexFit": "A compact adventure option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:13.968Z",
-      "tmdbVoteAverage": 8.045,
-      "tmdbVoteCount": 3261
-    }
-  },
-  {
     "id": "no-country-for-old-men-2007",
     "tmdbId": 6977,
     "imdbId": "tt0477348",
@@ -67383,6 +67389,92 @@
       "tmdbUpdatedAt": "2026-06-05T16:46:29.148Z",
       "tmdbVoteAverage": 8.008,
       "tmdbVoteCount": 3324
+    }
+  },
+  {
+    "id": "flow-2024",
+    "tmdbId": 823219,
+    "imdbId": "tt4772188",
+    "title": "Flow",
+    "originalTitle": "Straume",
+    "originalLanguage": "lv",
+    "year": 2024,
+    "releaseDate": "2024-08-29",
+    "runtimeMinutes": 85,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "tags": [
+      "ocean",
+      "cat",
+      "boat",
+      "dystopia",
+      "survival",
+      "dog",
+      "ruins",
+      "flood"
+    ],
+    "directors": [
+      "Gints Zilbalodis"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Director"
+      },
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Producer"
+      },
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Editor"
+      },
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Gints Zilbalodis",
+        "job": "Screenplay"
+      },
+      {
+        "name": "Matīss Kaža",
+        "job": "Screenplay"
+      },
+      {
+        "name": "Ron Dyens",
+        "job": "Producer"
+      },
+      {
+        "name": "Matīss Kaža",
+        "job": "Producer"
+      },
+      {
+        "name": "Gregory Zalcman",
+        "job": "Producer"
+      }
+    ],
+    "synopsis": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+    "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+    "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+    "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
+    "popularity": 13,
+    "criticalScore": 80,
+    "plexFit": "A compact adventure option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:13.968Z",
+      "tmdbVoteAverage": 8.045,
+      "tmdbVoteCount": 3261
     }
   },
   {
@@ -209212,6 +209304,50 @@
     }
   },
   {
+    "id": "new-golden-lotus-i-1996",
+    "tmdbId": 492101,
+    "imdbId": "tt3045918",
+    "title": "New Golden Lotus  I",
+    "originalTitle": "新金瓶梅 第一集",
+    "originalLanguage": "cn",
+    "year": 1996,
+    "releaseDate": "1996-03-08",
+    "runtimeMinutes": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tags": [],
+    "directors": [
+      "Tam Yui-Ming"
+    ],
+    "cast": [
+      "Pal Sinn Lap-Man",
+      "Asami Kanno",
+      "Choi Mei-yau",
+      "Eddie Koo Koon Chung",
+      "Tseng Ya-chun"
+    ],
+    "crew": [
+      {
+        "name": "Tam Yui-Ming",
+        "job": "Director"
+      }
+    ],
+    "synopsis": "No synopsis is available yet.",
+    "posterPath": "/54zOGJOTt0YMqp3cAqBnF6slN39.jpg",
+    "backdropPath": "/9R0D4i23Sr16d44D5hmwRGDW08W.jpg",
+    "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+    "popularity": 6,
+    "criticalScore": 65,
+    "plexFit": "A useful drama title for broadening the local catalog.",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:13.982Z",
+      "tmdbVoteAverage": 6.545,
+      "tmdbVoteCount": 11
+    }
+  },
+  {
     "id": "operation-fortune-ruse-de-guerre-2023",
     "tmdbId": 739405,
     "imdbId": "tt7985704",
@@ -228235,59 +228371,6 @@
     }
   },
   {
-    "id": "human-2015",
-    "tmdbId": 359364,
-    "imdbId": "tt3327994",
-    "title": "Human",
-    "originalLanguage": "fr",
-    "year": 2015,
-    "releaseDate": "2015-09-12",
-    "runtimeMinutes": 191,
-    "genres": [
-      "Documentary"
-    ],
-    "tags": [
-      "society",
-      "culture",
-      "humanity"
-    ],
-    "directors": [
-      "Yann Arthus-Bertrand"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Yann Arthus-Bertrand",
-        "job": "Director"
-      },
-      {
-        "name": "Daniel Meyer",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Anne-Marie Sangla",
-        "job": "Editor"
-      },
-      {
-        "name": "Françoise Bernard",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "A collection of stories about and images of our world, offering an immersion to the core of what it means to be human. Through these stories full of love and happiness, as well as hatred and violence, it brings us face to face with the Other, making us reflect on our lives. From stories of everyday experiences to accounts of the most unbelievable lives, these poignant encounters share a rare sincerity and underline who we are – our darker side, but also what is most noble in us, and what is universal. Our Earth is shown at its most sublime through never-before-seen aerial images accompanied by soaring music, resulting in an ode to the beauty of the world, providing a moment to draw breath and for introspection. This film is a politically engaged work which allows us to embrace the human condition and to reflect on the meaning of our existence.",
-    "posterPath": "/l02W63OGQKYugJrs3Uw8nA9gii4.jpg",
-    "backdropPath": "/c0gtBfDyOrba9e5wnFjrxn8rxQr.jpg",
-    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-    "popularity": 4,
-    "criticalScore": 84,
-    "plexFit": "A useful documentary title for broadening the local catalog.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/0-Retnj3TsA",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:14.017Z",
-      "tmdbVoteAverage": 8.4,
-      "tmdbVoteCount": 321
-    }
-  },
-  {
     "id": "impossible-things-2021",
     "tmdbId": 667257,
     "imdbId": "tt10032342",
@@ -228788,45 +228871,6 @@
       "tmdbUpdatedAt": "2026-06-08T17:03:00.441Z",
       "tmdbVoteAverage": 8.326,
       "tmdbVoteCount": 505
-    }
-  },
-  {
-    "id": "squid-game-making-season-2-2025",
-    "tmdbId": 1412113,
-    "imdbId": "tt37546146",
-    "title": "Squid Game: Making Season 2",
-    "originalTitle": "오징어 게임: 시즌2 제작 이야기",
-    "originalLanguage": "ko",
-    "year": 2025,
-    "releaseDate": "2025-01-02",
-    "runtimeMinutes": 28,
-    "genres": [
-      "Documentary"
-    ],
-    "tags": [
-      "making of"
-    ],
-    "directors": [],
-    "cast": [
-      "Hwang Dong-hyuk",
-      "Lee Jung-jae",
-      "Lee Byung-hun",
-      "Chae Kyoung-sun",
-      "Kim Ji-yong",
-      "Gong Yoo"
-    ],
-    "crew": [],
-    "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
-    "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
-    "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
-    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-    "popularity": 4,
-    "criticalScore": 83,
-    "plexFit": "A compact documentary option for easier weeknight discovery.",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:14.029Z",
-      "tmdbVoteAverage": 8.311,
-      "tmdbVoteCount": 465
     }
   },
   {
@@ -273719,50 +273763,6 @@
     }
   },
   {
-    "id": "new-golden-lotus-i-1996",
-    "tmdbId": 492101,
-    "imdbId": "tt3045918",
-    "title": "New Golden Lotus  I",
-    "originalTitle": "新金瓶梅 第一集",
-    "originalLanguage": "cn",
-    "year": 1996,
-    "releaseDate": "1996-03-08",
-    "runtimeMinutes": 0,
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "tags": [],
-    "directors": [
-      "Tam Yui-Ming"
-    ],
-    "cast": [
-      "Pal Sinn Lap-Man",
-      "Asami Kanno",
-      "Choi Mei-yau",
-      "Eddie Koo Koon Chung",
-      "Tseng Ya-chun"
-    ],
-    "crew": [
-      {
-        "name": "Tam Yui-Ming",
-        "job": "Director"
-      }
-    ],
-    "synopsis": "No synopsis is available yet.",
-    "posterPath": "/54zOGJOTt0YMqp3cAqBnF6slN39.jpg",
-    "backdropPath": "/9R0D4i23Sr16d44D5hmwRGDW08W.jpg",
-    "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-    "popularity": 6,
-    "criticalScore": 65,
-    "plexFit": "A useful drama title for broadening the local catalog.",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:13.982Z",
-      "tmdbVoteAverage": 6.545,
-      "tmdbVoteCount": 11
-    }
-  },
-  {
     "id": "next-friday-2000",
     "tmdbId": 10471,
     "imdbId": "tt0195945",
@@ -309648,6 +309648,59 @@
     }
   },
   {
+    "id": "human-2015",
+    "tmdbId": 359364,
+    "imdbId": "tt3327994",
+    "title": "Human",
+    "originalLanguage": "fr",
+    "year": 2015,
+    "releaseDate": "2015-09-12",
+    "runtimeMinutes": 191,
+    "genres": [
+      "Documentary"
+    ],
+    "tags": [
+      "society",
+      "culture",
+      "humanity"
+    ],
+    "directors": [
+      "Yann Arthus-Bertrand"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Yann Arthus-Bertrand",
+        "job": "Director"
+      },
+      {
+        "name": "Daniel Meyer",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Anne-Marie Sangla",
+        "job": "Editor"
+      },
+      {
+        "name": "Françoise Bernard",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "A collection of stories about and images of our world, offering an immersion to the core of what it means to be human. Through these stories full of love and happiness, as well as hatred and violence, it brings us face to face with the Other, making us reflect on our lives. From stories of everyday experiences to accounts of the most unbelievable lives, these poignant encounters share a rare sincerity and underline who we are – our darker side, but also what is most noble in us, and what is universal. Our Earth is shown at its most sublime through never-before-seen aerial images accompanied by soaring music, resulting in an ode to the beauty of the world, providing a moment to draw breath and for introspection. This film is a politically engaged work which allows us to embrace the human condition and to reflect on the meaning of our existence.",
+    "posterPath": "/l02W63OGQKYugJrs3Uw8nA9gii4.jpg",
+    "backdropPath": "/c0gtBfDyOrba9e5wnFjrxn8rxQr.jpg",
+    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+    "popularity": 4,
+    "criticalScore": 84,
+    "plexFit": "A useful documentary title for broadening the local catalog.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/0-Retnj3TsA",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:14.017Z",
+      "tmdbVoteAverage": 8.4,
+      "tmdbVoteCount": 321
+    }
+  },
+  {
     "id": "wild-london-2026",
     "tmdbId": 1604628,
     "imdbId": "tt39298503",
@@ -310090,6 +310143,45 @@
       "tmdbUpdatedAt": "2026-06-09T09:03:14.381Z",
       "tmdbVoteAverage": 8.262,
       "tmdbVoteCount": 565
+    }
+  },
+  {
+    "id": "squid-game-making-season-2-2025",
+    "tmdbId": 1412113,
+    "imdbId": "tt37546146",
+    "title": "Squid Game: Making Season 2",
+    "originalTitle": "오징어 게임: 시즌2 제작 이야기",
+    "originalLanguage": "ko",
+    "year": 2025,
+    "releaseDate": "2025-01-02",
+    "runtimeMinutes": 28,
+    "genres": [
+      "Documentary"
+    ],
+    "tags": [
+      "making of"
+    ],
+    "directors": [],
+    "cast": [
+      "Hwang Dong-hyuk",
+      "Lee Jung-jae",
+      "Lee Byung-hun",
+      "Chae Kyoung-sun",
+      "Kim Ji-yong",
+      "Gong Yoo"
+    ],
+    "crew": [],
+    "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
+    "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
+    "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
+    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+    "popularity": 4,
+    "criticalScore": 83,
+    "plexFit": "A compact documentary option for easier weeknight discovery.",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:14.029Z",
+      "tmdbVoteAverage": 8.311,
+      "tmdbVoteCount": 465
     }
   },
   {
@@ -460301,77 +460393,6 @@
       "tmdbUpdatedAt": "2026-06-09T09:03:15.405Z",
       "tmdbVoteAverage": 8.1,
       "tmdbVoteCount": 2407
-    }
-  },
-  {
-    "id": "piper-2016",
-    "tmdbId": 399106,
-    "imdbId": "tt5613056",
-    "title": "Piper",
-    "originalLanguage": "en",
-    "year": 2016,
-    "releaseDate": "2016-06-16",
-    "runtimeMinutes": 6,
-    "genres": [
-      "Family",
-      "Animation"
-    ],
-    "tags": [
-      "fear",
-      "anxious",
-      "playful",
-      "short film",
-      "assertive",
-      "shorebird",
-      "fledgling",
-      "3d animation"
-    ],
-    "directors": [
-      "Alan Barillaro"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Alan Barillaro",
-        "job": "Director"
-      },
-      {
-        "name": "Alan Barillaro",
-        "job": "Writer"
-      },
-      {
-        "name": "Marc Sondheimer",
-        "job": "Producer"
-      },
-      {
-        "name": "Adrian Belew",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Derek Williams",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Erik Smitt",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Sarah K. Reimers",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
-    "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
-    "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
-    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-    "popularity": 2,
-    "criticalScore": 81,
-    "plexFit": "A compact family option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:14.129Z",
-      "tmdbVoteAverage": 8.124,
-      "tmdbVoteCount": 1807
     }
   },
   {
@@ -721314,6 +721335,77 @@
     }
   },
   {
+    "id": "piper-2016",
+    "tmdbId": 399106,
+    "imdbId": "tt5613056",
+    "title": "Piper",
+    "originalLanguage": "en",
+    "year": 2016,
+    "releaseDate": "2016-06-16",
+    "runtimeMinutes": 6,
+    "genres": [
+      "Family",
+      "Animation"
+    ],
+    "tags": [
+      "fear",
+      "anxious",
+      "playful",
+      "short film",
+      "assertive",
+      "shorebird",
+      "fledgling",
+      "3d animation"
+    ],
+    "directors": [
+      "Alan Barillaro"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Alan Barillaro",
+        "job": "Director"
+      },
+      {
+        "name": "Alan Barillaro",
+        "job": "Writer"
+      },
+      {
+        "name": "Marc Sondheimer",
+        "job": "Producer"
+      },
+      {
+        "name": "Adrian Belew",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Derek Williams",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Erik Smitt",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Sarah K. Reimers",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
+    "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
+    "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 2,
+    "criticalScore": 81,
+    "plexFit": "A compact family option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:14.129Z",
+      "tmdbVoteAverage": 8.124,
+      "tmdbVoteCount": 1807
+    }
+  },
+  {
     "id": "prayers-for-bobby-2009",
     "tmdbId": 21634,
     "imdbId": "tt1073510",
@@ -732023,70 +732115,6 @@
       "tmdbUpdatedAt": "2026-06-13T16:27:08.901Z",
       "tmdbVoteAverage": 7.76,
       "tmdbVoteCount": 323
-    }
-  },
-  {
-    "id": "us-again-2021",
-    "tmdbId": 779047,
-    "imdbId": "tt14062858",
-    "title": "Us Again",
-    "originalLanguage": "en",
-    "year": 2021,
-    "releaseDate": "2021-03-03",
-    "runtimeMinutes": 7,
-    "genres": [
-      "Animation",
-      "Drama",
-      "Family",
-      "Romance"
-    ],
-    "tags": [
-      "new york city",
-      "dancing",
-      "rain",
-      "musical",
-      "lovers",
-      "elderly couple",
-      "short film"
-    ],
-    "directors": [
-      "Zach Parrish"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Zach Parrish",
-        "job": "Writer"
-      },
-      {
-        "name": "Zach Parrish",
-        "job": "Director"
-      },
-      {
-        "name": "Bradford Simonsen",
-        "job": "Producer"
-      },
-      {
-        "name": "Pinar Toprak",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Jesse Averna",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "In a vibrant city pulsating with rhythm and movement, an elderly man and his young-at-heart wife rekindle their youthful passion for life and each other on one magical night.",
-    "posterPath": "/zKnenwvQB6xA4mxc8zxL2S8qVbR.jpg",
-    "backdropPath": "/9B4hHMsnjxo8NnTcKIfg3cjJzMi.jpg",
-    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-    "popularity": 1,
-    "criticalScore": 78,
-    "plexFit": "A compact animation option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/0ylr70WNAe8",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:15.447Z",
-      "tmdbVoteAverage": 7.795,
-      "tmdbVoteCount": 361
     }
   },
   {
@@ -782482,80 +782510,6 @@
     }
   },
   {
-    "id": "one-man-band-2005",
-    "tmdbId": 13933,
-    "imdbId": "tt0479113",
-    "title": "One Man Band",
-    "originalLanguage": "en",
-    "year": 2005,
-    "releaseDate": "2005-06-21",
-    "runtimeMinutes": 5,
-    "genres": [
-      "Animation",
-      "Family",
-      "Music",
-      "Comedy"
-    ],
-    "tags": [
-      "fountain",
-      "rivalry",
-      "coin",
-      "bag of money",
-      "little girl",
-      "aftercreditsstinger",
-      "one man band",
-      "street musician"
-    ],
-    "directors": [
-      "Mark Andrews",
-      "Andrew Jimenez"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Mark Andrews",
-        "job": "Director"
-      },
-      {
-        "name": "Andrew Jimenez",
-        "job": "Director"
-      },
-      {
-        "name": "Andrew Jimenez",
-        "job": "Writer"
-      },
-      {
-        "name": "Mark Andrews",
-        "job": "Writer"
-      },
-      {
-        "name": "Osnat Shurer",
-        "job": "Producer"
-      },
-      {
-        "name": "Michael Giacchino",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Steve Bloom",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "With one coin to make a wish at the piazza fountain, a peasant girl encounters two competing street performers who'd prefer the coin find its way into their tip jars. The little girl, Tippy, is caught in the middle as a musical duel ensues between the one-man-bands.",
-    "posterPath": "/zF0YT9g3fmjLB6kQrjmpWNqpoe4.jpg",
-    "backdropPath": "/mYbnwRWnKiL44Yoyv9YJublvpB.jpg",
-    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-    "popularity": 1,
-    "criticalScore": 72,
-    "plexFit": "A compact animation option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/8A7Pe8oGhq8",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:14.270Z",
-      "tmdbVoteAverage": 7.241,
-      "tmdbVoteCount": 637
-    }
-  },
-  {
     "id": "one-million-yen-girl-2008",
     "tmdbId": 69454,
     "imdbId": "tt1077094",
@@ -810214,6 +810168,63 @@
     }
   },
   {
+    "id": "knick-knack-1989",
+    "tmdbId": 13928,
+    "imdbId": "tt0097674",
+    "title": "Knick Knack",
+    "originalLanguage": "en",
+    "year": 1989,
+    "releaseDate": "1989-11-23",
+    "runtimeMinutes": 4,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "tags": [
+      "escape",
+      "snowman",
+      "snowglobes",
+      "short film",
+      "short flims by pixar"
+    ],
+    "directors": [
+      "John Lasseter"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "John Lasseter",
+        "job": "Producer"
+      },
+      {
+        "name": "John Lasseter",
+        "job": "Writer"
+      },
+      {
+        "name": "John Lasseter",
+        "job": "Director"
+      },
+      {
+        "name": "Bobby McFerrin",
+        "job": "Original Music Composer"
+      }
+    ],
+    "synopsis": "Life on a shelf as a snowman trapped in a snow-globe blizzard can become wearing, especially when you're surrounded by knickknacks from sunnier locales. When the jaded snowman finally breaks free of his glass house, his vacation plans are cut short.",
+    "posterPath": "/uRsPF4LCdKLqwG0Gg2GASMgbZgY.jpg",
+    "backdropPath": "/yTnQmpV4Ct0vy0WBUPsHvNIBWWq.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 2,
+    "criticalScore": 70,
+    "plexFit": "A compact animation option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/9uhM_SUhdaw",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:16.284Z",
+      "tmdbVoteAverage": 7,
+      "tmdbVoteCount": 646
+    }
+  },
+  {
     "id": "kung-fu-panda-holiday-2010",
     "tmdbId": 50393,
     "imdbId": "tt1702433",
@@ -825256,6 +825267,69 @@
       "tmdbUpdatedAt": "2026-06-14T10:31:10.632Z",
       "tmdbVoteAverage": 6.892,
       "tmdbVoteCount": 1128
+    }
+  },
+  {
+    "id": "heroin-e-2017",
+    "tmdbId": 475345,
+    "imdbId": "tt7389366",
+    "title": "Heroin(e)",
+    "originalLanguage": "en",
+    "year": 2017,
+    "releaseDate": "2017-09-03",
+    "runtimeMinutes": 39,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "tags": [
+      "heroin",
+      "drug addiction",
+      "drugs",
+      "heroine"
+    ],
+    "directors": [
+      "Elaine McMillion Sheldon"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Elaine McMillion Sheldon",
+        "job": "Director"
+      },
+      {
+        "name": "Elaine McMillion Sheldon",
+        "job": "Producer"
+      },
+      {
+        "name": "Curren Sheldon",
+        "job": "Producer"
+      },
+      {
+        "name": "Daniel Hart",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Curren Sheldon",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Kristen Nutile",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic.",
+    "posterPath": "/rweSROB7BEo8cI1EHcoTKBNw5m9.jpg",
+    "backdropPath": "/s7yzWPek3OVUVUSuuhGWV1bknxI.jpg",
+    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+    "popularity": 2,
+    "criticalScore": 69,
+    "plexFit": "A compact documentary option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/khSO7qEKbvo",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:14.864Z",
+      "tmdbVoteAverage": 6.876,
+      "tmdbVoteCount": 133
     }
   },
   {
@@ -901012,85 +901086,6 @@
     }
   },
   {
-    "id": "the-holy-grill-2026",
-    "tmdbId": 1427838,
-    "imdbId": "tt36586751",
-    "title": "The Holy Grill",
-    "originalTitle": "Extrawurst",
-    "originalLanguage": "de",
-    "year": 2026,
-    "releaseDate": "2026-01-15",
-    "runtimeMinutes": 0,
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "tags": [
-      "based on play or musical"
-    ],
-    "directors": [
-      "Marcus H. Rosenmüller"
-    ],
-    "cast": [
-      "Hape Kerkeling",
-      "Christoph Maria Herbst",
-      "Fahri Yardım",
-      "Anja Knauer",
-      "Friedrich Mücke",
-      "Gaby Dohm"
-    ],
-    "crew": [
-      {
-        "name": "Marcus H. Rosenmüller",
-        "job": "Director"
-      },
-      {
-        "name": "Dietmar Jacobs",
-        "job": "Writer"
-      },
-      {
-        "name": "Moritz Netenjakob",
-        "job": "Writer"
-      },
-      {
-        "name": "Sandrine Mattes",
-        "job": "Producer"
-      },
-      {
-        "name": "Robert Marciniak",
-        "job": "Producer"
-      },
-      {
-        "name": "Annalena Frieling",
-        "job": "Producer"
-      },
-      {
-        "name": "Gerd Baumann",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Daniel Gottschalk",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Andrea Mertens",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart.",
-    "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
-    "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
-    "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
-    "popularity": 1,
-    "criticalScore": 65,
-    "plexFit": "A useful comedy title for broadening the local catalog.",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:15.461Z",
-      "tmdbVoteAverage": 6.473,
-      "tmdbVoteCount": 92
-    }
-  },
-  {
     "id": "the-house-by-the-sea-2017",
     "tmdbId": 468207,
     "imdbId": "tt7219324",
@@ -965274,63 +965269,6 @@
       "tmdbUpdatedAt": "2026-06-14T00:28:50.819Z",
       "tmdbVoteAverage": 6.143,
       "tmdbVoteCount": 21
-    }
-  },
-  {
-    "id": "red-s-dream-1987",
-    "tmdbId": 13926,
-    "imdbId": "tt0093832",
-    "title": "Red's Dream",
-    "originalLanguage": "en",
-    "year": 1987,
-    "releaseDate": "1987-07-10",
-    "runtimeMinutes": 4,
-    "genres": [
-      "Animation",
-      "Family"
-    ],
-    "tags": [
-      "circus",
-      "clown",
-      "unicycling",
-      "short film",
-      "unicycle",
-      "short flims by pixar"
-    ],
-    "directors": [
-      "John Lasseter"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "John Lasseter",
-        "job": "Writer"
-      },
-      {
-        "name": "John Lasseter",
-        "job": "Director"
-      },
-      {
-        "name": "John Lasseter",
-        "job": "Producer"
-      },
-      {
-        "name": "David Slusser",
-        "job": "Original Music Composer"
-      }
-    ],
-    "synopsis": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the sound of rainfall, as reality rushes back. Red must resign himself to sitting in the corner and await his fate.",
-    "posterPath": "/ebPNnYqoEYntnrGdwtmppvBRHpu.jpg",
-    "backdropPath": "/dxNJOGKmFRkTw9PATxvKhjlIHuP.jpg",
-    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-    "popularity": 1,
-    "criticalScore": 61,
-    "plexFit": "A compact animation option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/M80lX3Gl5Dw",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:15.485Z",
-      "tmdbVoteAverage": 6.117,
-      "tmdbVoteCount": 380
     }
   },
   {
@@ -1085422,6 +1085360,70 @@
     }
   },
   {
+    "id": "us-again-2021",
+    "tmdbId": 779047,
+    "imdbId": "tt14062858",
+    "title": "Us Again",
+    "originalLanguage": "en",
+    "year": 2021,
+    "releaseDate": "2021-03-03",
+    "runtimeMinutes": 7,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family",
+      "Romance"
+    ],
+    "tags": [
+      "new york city",
+      "dancing",
+      "rain",
+      "musical",
+      "lovers",
+      "elderly couple",
+      "short film"
+    ],
+    "directors": [
+      "Zach Parrish"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Zach Parrish",
+        "job": "Writer"
+      },
+      {
+        "name": "Zach Parrish",
+        "job": "Director"
+      },
+      {
+        "name": "Bradford Simonsen",
+        "job": "Producer"
+      },
+      {
+        "name": "Pinar Toprak",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Jesse Averna",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "In a vibrant city pulsating with rhythm and movement, an elderly man and his young-at-heart wife rekindle their youthful passion for life and each other on one magical night.",
+    "posterPath": "/zKnenwvQB6xA4mxc8zxL2S8qVbR.jpg",
+    "backdropPath": "/9B4hHMsnjxo8NnTcKIfg3cjJzMi.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 1,
+    "criticalScore": 78,
+    "plexFit": "A compact animation option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/0ylr70WNAe8",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:15.447Z",
+      "tmdbVoteAverage": 7.795,
+      "tmdbVoteCount": 361
+    }
+  },
+  {
     "id": "werckmeister-harmonies-2001",
     "tmdbId": 23160,
     "imdbId": "tt0249241",
@@ -1121413,6 +1121415,80 @@
     }
   },
   {
+    "id": "one-man-band-2005",
+    "tmdbId": 13933,
+    "imdbId": "tt0479113",
+    "title": "One Man Band",
+    "originalLanguage": "en",
+    "year": 2005,
+    "releaseDate": "2005-06-21",
+    "runtimeMinutes": 5,
+    "genres": [
+      "Animation",
+      "Family",
+      "Music",
+      "Comedy"
+    ],
+    "tags": [
+      "fountain",
+      "rivalry",
+      "coin",
+      "bag of money",
+      "little girl",
+      "aftercreditsstinger",
+      "one man band",
+      "street musician"
+    ],
+    "directors": [
+      "Mark Andrews",
+      "Andrew Jimenez"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Mark Andrews",
+        "job": "Director"
+      },
+      {
+        "name": "Andrew Jimenez",
+        "job": "Director"
+      },
+      {
+        "name": "Andrew Jimenez",
+        "job": "Writer"
+      },
+      {
+        "name": "Mark Andrews",
+        "job": "Writer"
+      },
+      {
+        "name": "Osnat Shurer",
+        "job": "Producer"
+      },
+      {
+        "name": "Michael Giacchino",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Steve Bloom",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "With one coin to make a wish at the piazza fountain, a peasant girl encounters two competing street performers who'd prefer the coin find its way into their tip jars. The little girl, Tippy, is caught in the middle as a musical duel ensues between the one-man-bands.",
+    "posterPath": "/zF0YT9g3fmjLB6kQrjmpWNqpoe4.jpg",
+    "backdropPath": "/mYbnwRWnKiL44Yoyv9YJublvpB.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 1,
+    "criticalScore": 72,
+    "plexFit": "A compact animation option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/8A7Pe8oGhq8",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:14.270Z",
+      "tmdbVoteAverage": 7.241,
+      "tmdbVoteCount": 637
+    }
+  },
+  {
     "id": "ovosodo-1997",
     "tmdbId": 48254,
     "imdbId": "tt0122648",
@@ -1141248,63 +1141324,6 @@
     }
   },
   {
-    "id": "knick-knack-1989",
-    "tmdbId": 13928,
-    "imdbId": "tt0097674",
-    "title": "Knick Knack",
-    "originalLanguage": "en",
-    "year": 1989,
-    "releaseDate": "1989-11-23",
-    "runtimeMinutes": 4,
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Family"
-    ],
-    "tags": [
-      "escape",
-      "snowman",
-      "snowglobes",
-      "short film",
-      "short flims by pixar"
-    ],
-    "directors": [
-      "John Lasseter"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "John Lasseter",
-        "job": "Producer"
-      },
-      {
-        "name": "John Lasseter",
-        "job": "Writer"
-      },
-      {
-        "name": "John Lasseter",
-        "job": "Director"
-      },
-      {
-        "name": "Bobby McFerrin",
-        "job": "Original Music Composer"
-      }
-    ],
-    "synopsis": "Life on a shelf as a snowman trapped in a snow-globe blizzard can become wearing, especially when you're surrounded by knickknacks from sunnier locales. When the jaded snowman finally breaks free of his glass house, his vacation plans are cut short.",
-    "posterPath": "/uRsPF4LCdKLqwG0Gg2GASMgbZgY.jpg",
-    "backdropPath": "/yTnQmpV4Ct0vy0WBUPsHvNIBWWq.jpg",
-    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-    "popularity": 2,
-    "criticalScore": 70,
-    "plexFit": "A compact animation option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/9uhM_SUhdaw",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:16.284Z",
-      "tmdbVoteAverage": 7,
-      "tmdbVoteCount": 646
-    }
-  },
-  {
     "id": "knox-goes-away-2024",
     "tmdbId": 972614,
     "imdbId": "tt20115766",
@@ -1152768,69 +1152787,6 @@
       "tmdbUpdatedAt": "2026-06-24T10:28:46.082Z",
       "tmdbVoteAverage": 6.9,
       "tmdbVoteCount": 351
-    }
-  },
-  {
-    "id": "heroin-e-2017",
-    "tmdbId": 475345,
-    "imdbId": "tt7389366",
-    "title": "Heroin(e)",
-    "originalLanguage": "en",
-    "year": 2017,
-    "releaseDate": "2017-09-03",
-    "runtimeMinutes": 39,
-    "genres": [
-      "Documentary",
-      "Crime"
-    ],
-    "tags": [
-      "heroin",
-      "drug addiction",
-      "drugs",
-      "heroine"
-    ],
-    "directors": [
-      "Elaine McMillion Sheldon"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Elaine McMillion Sheldon",
-        "job": "Director"
-      },
-      {
-        "name": "Elaine McMillion Sheldon",
-        "job": "Producer"
-      },
-      {
-        "name": "Curren Sheldon",
-        "job": "Producer"
-      },
-      {
-        "name": "Daniel Hart",
-        "job": "Original Music Composer"
-      },
-      {
-        "name": "Curren Sheldon",
-        "job": "Director of Photography"
-      },
-      {
-        "name": "Kristen Nutile",
-        "job": "Editor"
-      }
-    ],
-    "synopsis": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic.",
-    "posterPath": "/rweSROB7BEo8cI1EHcoTKBNw5m9.jpg",
-    "backdropPath": "/s7yzWPek3OVUVUSuuhGWV1bknxI.jpg",
-    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-    "popularity": 2,
-    "criticalScore": 69,
-    "plexFit": "A compact documentary option for easier weeknight discovery.",
-    "trailerUrl": "https://www.youtube-nocookie.com/embed/khSO7qEKbvo",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:14.864Z",
-      "tmdbVoteAverage": 6.876,
-      "tmdbVoteCount": 133
     }
   },
   {
@@ -1202567,6 +1202523,56 @@
     }
   },
   {
+    "id": "murder-by-the-coast-2021",
+    "tmdbId": 830645,
+    "imdbId": "tt13323092",
+    "title": "Murder by the Coast",
+    "originalTitle": "El caso Wanninkhof - Carabantes",
+    "originalLanguage": "es",
+    "year": 2021,
+    "releaseDate": "2021-06-23",
+    "runtimeMinutes": 88,
+    "genres": [
+      "Documentary",
+      "Crime",
+      "History",
+      "Mystery"
+    ],
+    "tags": [
+      "murder",
+      "serial killer",
+      "true crime",
+      "1990s",
+      "wrongly accused"
+    ],
+    "directors": [
+      "Tània Balló"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "Tània Balló",
+        "job": "Director"
+      },
+      {
+        "name": "Tània Balló",
+        "job": "Writer"
+      }
+    ],
+    "synopsis": "In 1999, teen Rocío Wanninkhof is murdered. Her mother's ex-partner, Dolores Vázquez, is suspected. Did she do it? A second victim reveals the truth.",
+    "posterPath": "/5P9aiu9zOIC8YAx9Tj3YKZbwtmT.jpg",
+    "backdropPath": "/xVfNU7lGZQxZp8zRPNV5IY05klo.jpg",
+    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+    "popularity": 1,
+    "criticalScore": 65,
+    "plexFit": "A compact documentary option for easier weeknight discovery.",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:17.739Z",
+      "tmdbVoteAverage": 6.457,
+      "tmdbVoteCount": 58
+    }
+  },
+  {
     "id": "murder-mubarak-2024",
     "tmdbId": 1051023,
     "imdbId": "tt27028399",
@@ -1206177,6 +1206183,85 @@
       "tmdbUpdatedAt": "2026-07-22T10:09:30.512Z",
       "tmdbVoteAverage": 6.452,
       "tmdbVoteCount": 63
+    }
+  },
+  {
+    "id": "the-holy-grill-2026",
+    "tmdbId": 1427838,
+    "imdbId": "tt36586751",
+    "title": "The Holy Grill",
+    "originalTitle": "Extrawurst",
+    "originalLanguage": "de",
+    "year": 2026,
+    "releaseDate": "2026-01-15",
+    "runtimeMinutes": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tags": [
+      "based on play or musical"
+    ],
+    "directors": [
+      "Marcus H. Rosenmüller"
+    ],
+    "cast": [
+      "Hape Kerkeling",
+      "Christoph Maria Herbst",
+      "Fahri Yardım",
+      "Anja Knauer",
+      "Friedrich Mücke",
+      "Gaby Dohm"
+    ],
+    "crew": [
+      {
+        "name": "Marcus H. Rosenmüller",
+        "job": "Director"
+      },
+      {
+        "name": "Dietmar Jacobs",
+        "job": "Writer"
+      },
+      {
+        "name": "Moritz Netenjakob",
+        "job": "Writer"
+      },
+      {
+        "name": "Sandrine Mattes",
+        "job": "Producer"
+      },
+      {
+        "name": "Robert Marciniak",
+        "job": "Producer"
+      },
+      {
+        "name": "Annalena Frieling",
+        "job": "Producer"
+      },
+      {
+        "name": "Gerd Baumann",
+        "job": "Original Music Composer"
+      },
+      {
+        "name": "Daniel Gottschalk",
+        "job": "Director of Photography"
+      },
+      {
+        "name": "Andrea Mertens",
+        "job": "Editor"
+      }
+    ],
+    "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart.",
+    "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
+    "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
+    "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
+    "popularity": 1,
+    "criticalScore": 65,
+    "plexFit": "A useful comedy title for broadening the local catalog.",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:15.461Z",
+      "tmdbVoteAverage": 6.473,
+      "tmdbVoteCount": 92
     }
   },
   {
@@ -1215242,56 +1215327,6 @@
       "tmdbUpdatedAt": "2026-06-14T00:28:48.781Z",
       "tmdbVoteAverage": 6.446,
       "tmdbVoteCount": 111
-    }
-  },
-  {
-    "id": "murder-by-the-coast-2021",
-    "tmdbId": 830645,
-    "imdbId": "tt13323092",
-    "title": "Murder by the Coast",
-    "originalTitle": "El caso Wanninkhof - Carabantes",
-    "originalLanguage": "es",
-    "year": 2021,
-    "releaseDate": "2021-06-23",
-    "runtimeMinutes": 88,
-    "genres": [
-      "Documentary",
-      "Crime",
-      "History",
-      "Mystery"
-    ],
-    "tags": [
-      "murder",
-      "serial killer",
-      "true crime",
-      "1990s",
-      "wrongly accused"
-    ],
-    "directors": [
-      "Tània Balló"
-    ],
-    "cast": [],
-    "crew": [
-      {
-        "name": "Tània Balló",
-        "job": "Director"
-      },
-      {
-        "name": "Tània Balló",
-        "job": "Writer"
-      }
-    ],
-    "synopsis": "In 1999, teen Rocío Wanninkhof is murdered. Her mother's ex-partner, Dolores Vázquez, is suspected. Did she do it? A second victim reveals the truth.",
-    "posterPath": "/5P9aiu9zOIC8YAx9Tj3YKZbwtmT.jpg",
-    "backdropPath": "/xVfNU7lGZQxZp8zRPNV5IY05klo.jpg",
-    "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-    "popularity": 1,
-    "criticalScore": 65,
-    "plexFit": "A compact documentary option for easier weeknight discovery.",
-    "source": {
-      "tmdbUpdatedAt": "2026-12-19T13:41:17.739Z",
-      "tmdbVoteAverage": 6.457,
-      "tmdbVoteCount": 58
     }
   },
   {
@@ -1249629,6 +1249664,63 @@
       "tmdbUpdatedAt": "2026-07-17T10:05:21.150Z",
       "tmdbVoteAverage": 6.132,
       "tmdbVoteCount": 342
+    }
+  },
+  {
+    "id": "red-s-dream-1987",
+    "tmdbId": 13926,
+    "imdbId": "tt0093832",
+    "title": "Red's Dream",
+    "originalLanguage": "en",
+    "year": 1987,
+    "releaseDate": "1987-07-10",
+    "runtimeMinutes": 4,
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "tags": [
+      "circus",
+      "clown",
+      "unicycling",
+      "short film",
+      "unicycle",
+      "short flims by pixar"
+    ],
+    "directors": [
+      "John Lasseter"
+    ],
+    "cast": [],
+    "crew": [
+      {
+        "name": "John Lasseter",
+        "job": "Writer"
+      },
+      {
+        "name": "John Lasseter",
+        "job": "Director"
+      },
+      {
+        "name": "John Lasseter",
+        "job": "Producer"
+      },
+      {
+        "name": "David Slusser",
+        "job": "Original Music Composer"
+      }
+    ],
+    "synopsis": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the sound of rainfall, as reality rushes back. Red must resign himself to sitting in the corner and await his fate.",
+    "posterPath": "/ebPNnYqoEYntnrGdwtmppvBRHpu.jpg",
+    "backdropPath": "/dxNJOGKmFRkTw9PATxvKhjlIHuP.jpg",
+    "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+    "popularity": 1,
+    "criticalScore": 61,
+    "plexFit": "A compact animation option for easier weeknight discovery.",
+    "trailerUrl": "https://www.youtube-nocookie.com/embed/M80lX3Gl5Dw",
+    "source": {
+      "tmdbUpdatedAt": "2026-12-19T13:41:15.485Z",
+      "tmdbVoteAverage": 6.117,
+      "tmdbVoteCount": 380
     }
   },
   {
