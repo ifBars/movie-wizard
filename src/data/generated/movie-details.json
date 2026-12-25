@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T15:19:00.847Z",
+  "generatedAt": "2026-12-25T16:41:55.096Z",
   "movies": {
     "avatar-aang-the-last-airbender-2026": {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -2591,6 +2591,57 @@
         "tmdbVoteCount": 115
       },
       "synopsis": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past."
+    },
+    "king-2026": {
+      "id": "king-2026",
+      "crew": [
+        {
+          "name": "Siddharth Anand",
+          "job": "Director"
+        },
+        {
+          "name": "Siddharth Anand",
+          "job": "Producer"
+        },
+        {
+          "name": "Siddharth Anand",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Sujoy Ghosh",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Sagar Pandya",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Suresh Nair",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Gauri Khan",
+          "job": "Producer"
+        },
+        {
+          "name": "Mamta Anand",
+          "job": "Producer"
+        },
+        {
+          "name": "Sachin Sanghvi",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Jigar Saraiya",
+          "job": "Original Music Composer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T16:41:54.622Z",
+        "tmdbVoteAverage": 6.95,
+        "tmdbVoteCount": 10
+      },
+      "synopsis": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments."
     },
     "operation-kabul-2025": {
       "id": "operation-kabul-2025",
@@ -12461,6 +12512,57 @@
         "tmdbVoteCount": 1872
       },
       "synopsis": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine."
+    },
+    "werwulf-2026": {
+      "id": "werwulf-2026",
+      "crew": [
+        {
+          "name": "Robert Eggers",
+          "job": "Writer"
+        },
+        {
+          "name": "Robert Eggers",
+          "job": "Director"
+        },
+        {
+          "name": "Robert Eggers",
+          "job": "Producer"
+        },
+        {
+          "name": "Sjón",
+          "job": "Writer"
+        },
+        {
+          "name": "Sjón",
+          "job": "Producer"
+        },
+        {
+          "name": "Tim Bevan",
+          "job": "Producer"
+        },
+        {
+          "name": "Eric Fellner",
+          "job": "Producer"
+        },
+        {
+          "name": "Garrett Bird",
+          "job": "Producer"
+        },
+        {
+          "name": "Robin Carolan",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Jarin Blaschke",
+          "job": "Director of Photography"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T16:41:54.647Z",
+        "tmdbVoteAverage": 7.364,
+        "tmdbVoteCount": 11
+      },
+      "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
     },
     "violent-night-2-2026": {
       "id": "violent-night-2-2026",
@@ -30143,6 +30245,57 @@
       },
       "synopsis": "In 1970s London amidst the punk rock revolution, a young grifter named Estella is determined to make a name for herself with her designs. She befriends a pair of young thieves who appreciate her appetite for mischief, and together they are able to build a life for themselves on the London streets. One day, Estella’s flair for fashion catches the eye of the Baroness von Hellman, a fashion legend who is devastatingly chic and terrifyingly haute. But their relationship sets in motion a course of events and revelations that will cause Estella to embrace her wicked side and become the raucous, fashionable and revenge-bent Cruella."
     },
+    "flow-2024": {
+      "id": "flow-2024",
+      "crew": [
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Director"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Producer"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Editor"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Matīss Kaža",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Ron Dyens",
+          "job": "Producer"
+        },
+        {
+          "name": "Matīss Kaža",
+          "job": "Producer"
+        },
+        {
+          "name": "Gregory Zalcman",
+          "job": "Producer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.056Z",
+        "tmdbVoteAverage": 8.042,
+        "tmdbVoteCount": 3277
+      },
+      "synopsis": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together."
+    },
     "rocky-s-cat-astrophe-2026": {
       "id": "rocky-s-cat-astrophe-2026",
       "crew": [
@@ -33216,57 +33369,6 @@
         "tmdbVoteCount": 17113
       },
       "synopsis": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit."
-    },
-    "flow-2024": {
-      "id": "flow-2024",
-      "crew": [
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Director"
-        },
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Producer"
-        },
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Editor"
-        },
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Gints Zilbalodis",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Matīss Kaža",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Ron Dyens",
-          "job": "Producer"
-        },
-        {
-          "name": "Matīss Kaža",
-          "job": "Producer"
-        },
-        {
-          "name": "Gregory Zalcman",
-          "job": "Producer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.056Z",
-        "tmdbVoteAverage": 8.042,
-        "tmdbVoteCount": 3277
-      },
-      "synopsis": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together."
     },
     "no-country-for-old-men-2007": {
       "id": "no-country-for-old-men-2007",
@@ -74728,6 +74830,21 @@
       },
       "synopsis": "Bolt is the star of the biggest show in Hollywood. The only problem is, he thinks it's real. After he's accidentally shipped to New York City and separated from Penny, his beloved co-star and owner, Bolt must harness all his \"super powers\" to find a way home."
     },
+    "new-golden-lotus-i-1996": {
+      "id": "new-golden-lotus-i-1996",
+      "crew": [
+        {
+          "name": "Tam Yui-Ming",
+          "job": "Director"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.151Z",
+        "tmdbVoteAverage": 6.545,
+        "tmdbVoteCount": 11
+      },
+      "synopsis": "No synopsis is available yet."
+    },
     "robots-2005": {
       "id": "robots-2005",
       "crew": [
@@ -89775,21 +89892,6 @@
       },
       "synopsis": "Agents J and K are back...in time. J has seen some inexplicable things in his 15 years with the Men in Black, but nothing, not even aliens, perplexes him as much as his wry, reticent partner. But when K's life and the fate of the planet are put at stake, Agent J will have to travel back in time to put things right. J discovers that there are secrets to the universe that K never told him - secrets that will reveal themselves as he teams up with the young Agent K to save his partner, the agency, and the future of humankind."
     },
-    "new-golden-lotus-i-1996": {
-      "id": "new-golden-lotus-i-1996",
-      "crew": [
-        {
-          "name": "Tam Yui-Ming",
-          "job": "Director"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.151Z",
-        "tmdbVoteAverage": 6.545,
-        "tmdbVoteCount": 11
-      },
-      "synopsis": "No synopsis is available yet."
-    },
     "panda-plan-2-the-magical-tribe-2026": {
       "id": "panda-plan-2-the-magical-tribe-2026",
       "crew": [
@@ -99003,6 +99105,29 @@
         "tmdbVoteCount": 54
       },
       "synopsis": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
+    },
+    "renegade-immortal-battle-of-the-immortal-slayer-2026": {
+      "id": "renegade-immortal-battle-of-the-immortal-slayer-2026",
+      "crew": [
+        {
+          "name": "TouXiong Shi",
+          "job": "Director"
+        },
+        {
+          "name": "Ma Hua",
+          "job": "Writer"
+        },
+        {
+          "name": "Ziyue Wang",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.238Z",
+        "tmdbVoteAverage": 7.633,
+        "tmdbVoteCount": 15
+      },
+      "synopsis": "Trapped in a fatal pursuit within the Celestial Realm of Thunder, Wang Lin faces his ultimate crisis. Watch the underdog defy the odds, flip the script in a world-shaking counterattack, and achieve the ultimate, magnificent feat: SLAYING A CELESTIAL."
     },
     "spies-in-disguise-2019": {
       "id": "spies-in-disguise-2019",
@@ -121898,16 +122023,6 @@
         "tmdbVoteCount": 505
       },
       "synopsis": "In a Mexican border town plagued by neglect, corruption, and violence, a frustrated teacher tries an unorthodox new method to break through his students’ apathy and unlock their curiosity, their potential... and perhaps even their genius."
-    },
-    "squid-game-making-season-2-2025": {
-      "id": "squid-game-making-season-2-2025",
-      "crew": [],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.318Z",
-        "tmdbVoteAverage": 8.292,
-        "tmdbVoteCount": 467
-      },
-      "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life."
     },
     "the-silence-of-the-lambs-1991": {
       "id": "the-silence-of-the-lambs-1991",
@@ -165173,6 +165288,16 @@
       },
       "synopsis": "Filmmaker Alain Resnais documents the atrocities behind the walls of Hitler's concentration camps."
     },
+    "squid-game-making-season-2-2025": {
+      "id": "squid-game-making-season-2-2025",
+      "crew": [],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.318Z",
+        "tmdbVoteAverage": 8.292,
+        "tmdbVoteCount": 467
+      },
+      "synopsis": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life."
+    },
     "we-all-loved-each-other-so-much-1974": {
       "id": "we-all-loved-each-other-so-much-1974",
       "crew": [
@@ -165829,6 +165954,49 @@
         "tmdbVoteCount": 50
       },
       "synopsis": "Ichika is a high school musician who can enter a mysterious place called “SEKAI,” where she and her friends express their innermost emotions through music alongside Hatsune Miku. One day after giving a live performance, Ichika meets a new Miku that she has never seen before. No matter how hard this new Miku tries to sing, she struggles connecting with the hearts of her listeners. Miku must rely on the help of others to find a way to sing again."
+    },
+    "evangelion-30th-anniversary-special-screening-2026": {
+      "id": "evangelion-30th-anniversary-special-screening-2026",
+      "crew": [
+        {
+          "name": "Naoyuki Asano",
+          "job": "Director"
+        },
+        {
+          "name": "Naoyuki Asano",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Hideaki Anno",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Kazuya Tsurumaki",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Ikki Todoroki",
+          "job": "Screenplay"
+        },
+        {
+          "name": "Shiro Sagisu",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Nanae Hirabayashi",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Emi Tsujita",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:53.083Z",
+        "tmdbVoteAverage": 8.063,
+        "tmdbVoteCount": 16
+      },
+      "synopsis": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her original counterpart make some wishes come true."
     },
     "green-snake-2021": {
       "id": "green-snake-2021",
@@ -171849,29 +172017,6 @@
         "tmdbVoteCount": 41
       },
       "synopsis": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm."
-    },
-    "renegade-immortal-battle-of-the-immortal-slayer-2026": {
-      "id": "renegade-immortal-battle-of-the-immortal-slayer-2026",
-      "crew": [
-        {
-          "name": "TouXiong Shi",
-          "job": "Director"
-        },
-        {
-          "name": "Ma Hua",
-          "job": "Writer"
-        },
-        {
-          "name": "Ziyue Wang",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.238Z",
-        "tmdbVoteAverage": 7.633,
-        "tmdbVoteCount": 15
-      },
-      "synopsis": "Trapped in a fatal pursuit within the Celestial Realm of Thunder, Wang Lin faces his ultimate crisis. Watch the underdog defy the odds, flip the script in a world-shaking counterattack, and achieve the ultimate, magnificent feat: SLAYING A CELESTIAL."
     },
     "seven-pounds-2008": {
       "id": "seven-pounds-2008",
@@ -244512,6 +244657,45 @@
       },
       "synopsis": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never receiving any answer."
     },
+    "piper-2016": {
+      "id": "piper-2016",
+      "crew": [
+        {
+          "name": "Alan Barillaro",
+          "job": "Director"
+        },
+        {
+          "name": "Alan Barillaro",
+          "job": "Writer"
+        },
+        {
+          "name": "Marc Sondheimer",
+          "job": "Producer"
+        },
+        {
+          "name": "Adrian Belew",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Derek Williams",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Erik Smitt",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Sarah K. Reimers",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.658Z",
+        "tmdbVoteAverage": 8.126,
+        "tmdbVoteCount": 1810
+      },
+      "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive."
+    },
     "samsara-2011": {
       "id": "samsara-2011",
       "crew": [
@@ -254857,6 +255041,41 @@
         "tmdbVoteCount": 156
       },
       "synopsis": "In their last year of high school, two girls in the brass band club perform a song inspired by a fairy tale that parallels their friendship."
+    },
+    "lou-2017": {
+      "id": "lou-2017",
+      "crew": [
+        {
+          "name": "Dave Mullins",
+          "job": "Director"
+        },
+        {
+          "name": "Dave Mullins",
+          "job": "Writer"
+        },
+        {
+          "name": "Dana Murray",
+          "job": "Producer"
+        },
+        {
+          "name": "Christophe Beck",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Adam Habib",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Anthony J. Greenberg",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.990Z",
+        "tmdbVoteAverage": 7.53,
+        "tmdbVoteCount": 445
+      },
+      "synopsis": "A lost-and-found box holds a mysterious and unseen monster within."
     },
     "mcfarland-usa-2015": {
       "id": "mcfarland-usa-2015",
@@ -283632,6 +283851,41 @@
         "tmdbVoteCount": 119
       },
       "synopsis": "Sing finds Michael \"Dagger\" Chan in order to become Ko Chun's next disciple, but the two must put aside their differences when they discover that a gang boss is bent on ruining the God of Gamblers' name."
+    },
+    "heroin-e-2017": {
+      "id": "heroin-e-2017",
+      "crew": [
+        {
+          "name": "Elaine McMillion Sheldon",
+          "job": "Director"
+        },
+        {
+          "name": "Elaine McMillion Sheldon",
+          "job": "Producer"
+        },
+        {
+          "name": "Curren Sheldon",
+          "job": "Producer"
+        },
+        {
+          "name": "Daniel Hart",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Curren Sheldon",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Kristen Nutile",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.735Z",
+        "tmdbVoteAverage": 6.876,
+        "tmdbVoteCount": 133
+      },
+      "synopsis": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic."
     },
     "hidalgo-2004": {
       "id": "hidalgo-2004",
@@ -331308,6 +331562,53 @@
       },
       "synopsis": "When maladjusted orphan Jesse vandalizes a theme park, he is placed with foster parents and must work at the park to make amends. There he meets Willy, a young Orca whale who has been separated from his family. Sensing kinship, they form a bond and, with the help of kindly whale trainer Rae Lindley, develop a routine of tricks. However, greedy park owner Dial soon catches wind of the duo and makes plans to profit from them."
     },
+    "gatao-big-brothers-2025": {
+      "id": "gatao-big-brothers-2025",
+      "crew": [
+        {
+          "name": "Chiang Jui-chih",
+          "job": "Director"
+        },
+        {
+          "name": "Yao Hung-i",
+          "job": "Director"
+        },
+        {
+          "name": "Yao Hung-i",
+          "job": "Editor"
+        },
+        {
+          "name": "Yao Hung-i",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Red Chang",
+          "job": "Writer"
+        },
+        {
+          "name": "Joyce Liu",
+          "job": "Writer"
+        },
+        {
+          "name": "Chiang Hsi-wen",
+          "job": "Writer"
+        },
+        {
+          "name": "Shih Cheng-yu",
+          "job": "Writer"
+        },
+        {
+          "name": "Ho Jiun-huei",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.816Z",
+        "tmdbVoteAverage": 6.2,
+        "tmdbVoteCount": 13
+      },
+      "synopsis": "Michael and his right-hand man Scorpion, who find themselves embroiled in their father Ko's turf war against rival gangs in Taipei, setting off a conflict between old and new generations of gangsters. The film is the latest installment in the Gatao franchise, following the narrative of a young successor trying to expand his power while navigating the volatile underworld."
+    },
     "gold-2022": {
       "id": "gold-2022",
       "crew": [
@@ -345304,6 +345605,29 @@
         "tmdbVoteCount": 1063
       },
       "synopsis": "Earl Montgomery, a bombastic police academy reject, and Hank Rafferty, a disgraced, mild-mannered cop, can't seem to escape each other. They met on opposite sides of the law during a routine traffic stop that escalated out of control; now as lowly security guards they're thrown together to bust a smuggling operation."
+    },
+    "new-golden-lotus-iii-1996": {
+      "id": "new-golden-lotus-iii-1996",
+      "crew": [
+        {
+          "name": "Tam Yui-Ming",
+          "job": "Director"
+        },
+        {
+          "name": "Leung Lap-Yan",
+          "job": "Writer"
+        },
+        {
+          "name": "Lu Mu-Chuan",
+          "job": "Producer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:52.911Z",
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 14
+      },
+      "synopsis": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concubines, Simon has affairs with anything that movies, poisons Chinny's husband, and imprisons her brother-in-law. It soon becomes apparent that this is Simon's M.O. when he steals another man's wife and kills him as well"
     },
     "night-shift-1982": {
       "id": "night-shift-1982",
@@ -382061,49 +382385,6 @@
       },
       "synopsis": "In 2013, something terrible is awakening in London's National Gallery; in 1562, a murderous plot is afoot in Elizabethan England; and somewhere in space an ancient battle reaches its devastating conclusion. All of reality is at stake as the Doctor's own dangerous past comes back to haunt him."
     },
-    "evangelion-30th-anniversary-special-screening-2026": {
-      "id": "evangelion-30th-anniversary-special-screening-2026",
-      "crew": [
-        {
-          "name": "Naoyuki Asano",
-          "job": "Director"
-        },
-        {
-          "name": "Naoyuki Asano",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Hideaki Anno",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Kazuya Tsurumaki",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Ikki Todoroki",
-          "job": "Screenplay"
-        },
-        {
-          "name": "Shiro Sagisu",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Nanae Hirabayashi",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Emi Tsujita",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:53.083Z",
-        "tmdbVoteAverage": 8.063,
-        "tmdbVoteCount": 16
-      },
-      "synopsis": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her original counterpart make some wishes come true."
-    },
     "gintama-the-very-final-2021": {
       "id": "gintama-the-very-final-2021",
       "crew": [
@@ -382546,41 +382827,6 @@
       },
       "synopsis": "In a chaotic 19th-century Paris teeming with aristocrats, thieves, psychics, and courtesans, theater mime Baptiste is in love with the mysterious actress Garance. But Garance, in turn, is loved by three other men: pretentious actor Frederick, conniving thief Lacenaire, and Count Edouard of Montray."
     },
-    "far-from-the-tree-2021": {
-      "id": "far-from-the-tree-2021",
-      "crew": [
-        {
-          "name": "Natalie Nourigat",
-          "job": "Director"
-        },
-        {
-          "name": "Natalie Nourigat",
-          "job": "Writer"
-        },
-        {
-          "name": "Ruth Strother",
-          "job": "Producer"
-        },
-        {
-          "name": "Nami Melumad",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Fabienne Rawley",
-          "job": "Editor"
-        },
-        {
-          "name": "Jeff Draheim",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.395Z",
-        "tmdbVoteAverage": 8.085,
-        "tmdbVoteCount": 400
-      },
-      "synopsis": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe."
-    },
     "my-friends-1975": {
       "id": "my-friends-1975",
       "crew": [
@@ -382631,45 +382877,6 @@
         "tmdbVoteCount": 747
       },
       "synopsis": "Four inseparable friends try to face their midlife crisis with daytrips and pranks at the expense of their families and the people around them."
-    },
-    "piper-2016": {
-      "id": "piper-2016",
-      "crew": [
-        {
-          "name": "Alan Barillaro",
-          "job": "Director"
-        },
-        {
-          "name": "Alan Barillaro",
-          "job": "Writer"
-        },
-        {
-          "name": "Marc Sondheimer",
-          "job": "Producer"
-        },
-        {
-          "name": "Adrian Belew",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Derek Williams",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Erik Smitt",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Sarah K. Reimers",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.658Z",
-        "tmdbVoteAverage": 8.126,
-        "tmdbVoteCount": 1810
-      },
-      "synopsis": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive."
     },
     "prayers-for-bobby-2009": {
       "id": "prayers-for-bobby-2009",
@@ -383010,6 +383217,37 @@
         "tmdbVoteCount": 179
       },
       "synopsis": "In 1987 Korea under an oppressive military regime, the unlawful interrogation and death of a college student ignite ordinary citizens to fight for the truth and bring about justice."
+    },
+    "a-portrait-of-jianghu-the-legend-2023": {
+      "id": "a-portrait-of-jianghu-the-legend-2023",
+      "crew": [
+        {
+          "name": "Weijie Ren",
+          "job": "Director"
+        },
+        {
+          "name": "Feilong Zhou",
+          "job": "Director"
+        },
+        {
+          "name": "Weijie Ren",
+          "job": "Editor"
+        },
+        {
+          "name": "连洁",
+          "job": "Writer"
+        },
+        {
+          "name": "李皖青",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.916Z",
+        "tmdbVoteAverage": 8,
+        "tmdbVoteCount": 15
+      },
+      "synopsis": "No synopsis is available yet."
     },
     "autumn-sonata-1978": {
       "id": "autumn-sonata-1978",
@@ -429149,6 +429387,57 @@
       },
       "synopsis": "A baby lamp finds a ball to play with and it's all fun and games until the ball bursts. Just when the elder Luxo thinks his kid will settle down for a bit, Luxo Jr. finds a ball ten times bigger."
     },
+    "maggie-simpson-in-the-longest-daycare-2012": {
+      "id": "maggie-simpson-in-the-longest-daycare-2012",
+      "crew": [
+        {
+          "name": "David Silverman",
+          "job": "Director"
+        },
+        {
+          "name": "David Mirkin",
+          "job": "Writer"
+        },
+        {
+          "name": "Michael Price",
+          "job": "Writer"
+        },
+        {
+          "name": "Joel H. Cohen",
+          "job": "Writer"
+        },
+        {
+          "name": "Matt Groening",
+          "job": "Writer"
+        },
+        {
+          "name": "James L. Brooks",
+          "job": "Writer"
+        },
+        {
+          "name": "Al Jean",
+          "job": "Writer"
+        },
+        {
+          "name": "Al Jean",
+          "job": "Producer"
+        },
+        {
+          "name": "Matt Groening",
+          "job": "Producer"
+        },
+        {
+          "name": "James L. Brooks",
+          "job": "Producer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:53.984Z",
+        "tmdbVoteAverage": 6.961,
+        "tmdbVoteCount": 401
+      },
+      "synopsis": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmates. But when a lonely caterpillar befriends her, she makes it her mission to save it from a ruthless butterfly smashing toddler."
+    },
     "mary-shelley-2017": {
       "id": "mary-shelley-2017",
       "crew": [
@@ -436785,41 +437074,6 @@
         "tmdbVoteCount": 1128
       },
       "synopsis": "A hard-nosed, hard-living Marine gunnery sergeant clashes with his superiors and his ex-wife as he takes command of a spoiled recon platoon with a bad attitude."
-    },
-    "heroin-e-2017": {
-      "id": "heroin-e-2017",
-      "crew": [
-        {
-          "name": "Elaine McMillion Sheldon",
-          "job": "Director"
-        },
-        {
-          "name": "Elaine McMillion Sheldon",
-          "job": "Producer"
-        },
-        {
-          "name": "Curren Sheldon",
-          "job": "Producer"
-        },
-        {
-          "name": "Daniel Hart",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Curren Sheldon",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Kristen Nutile",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.735Z",
-        "tmdbVoteAverage": 6.876,
-        "tmdbVoteCount": 133
-      },
-      "synopsis": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic."
     },
     "how-to-be-a-latin-lover-2017": {
       "id": "how-to-be-a-latin-lover-2017",
@@ -451147,6 +451401,25 @@
         "tmdbVoteCount": 224
       },
       "synopsis": "As one of the youngest Planned Parenthood clinic directors in the nation, Abby Johnson was involved in upwards of 22,000 abortions and counseled countless women on their reproductive choices. Her passion surrounding a woman's right to choose led her to become a spokesperson for Planned Parenthood, fighting to enact legislation for the cause she so deeply believed in. Until the day she saw something that changed everything."
+    },
+    "vampire-princess-miyu-1988": {
+      "id": "vampire-princess-miyu-1988",
+      "crew": [
+        {
+          "name": "Toshiki Hirano",
+          "job": "Director"
+        },
+        {
+          "name": "Sho Aikawa",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.059Z",
+        "tmdbVoteAverage": 6.8,
+        "tmdbVoteCount": 14
+      },
+      "synopsis": "Its central characters are a vampire girl named Miyu and her demonic companion Larva. Miyu is the daughter of both a human and a shinma (demon) and as such she was awakened as the guardian whose destiny is to hunt down all stray shinma and send them back to the darkness."
     },
     "wazir-2016": {
       "id": "wazir-2016",
@@ -476815,6 +477088,53 @@
       },
       "synopsis": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play."
     },
+    "the-holy-grill-2026": {
+      "id": "the-holy-grill-2026",
+      "crew": [
+        {
+          "name": "Marcus H. Rosenmüller",
+          "job": "Director"
+        },
+        {
+          "name": "Dietmar Jacobs",
+          "job": "Writer"
+        },
+        {
+          "name": "Moritz Netenjakob",
+          "job": "Writer"
+        },
+        {
+          "name": "Sandrine Mattes",
+          "job": "Producer"
+        },
+        {
+          "name": "Robert Marciniak",
+          "job": "Producer"
+        },
+        {
+          "name": "Annalena Frieling",
+          "job": "Producer"
+        },
+        {
+          "name": "Gerd Baumann",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Daniel Gottschalk",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Andrea Mertens",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:58.384Z",
+        "tmdbVoteAverage": 6.5,
+        "tmdbVoteCount": 94
+      },
+      "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart."
+    },
     "the-house-by-the-sea-2017": {
       "id": "the-house-by-the-sea-2017",
       "crew": [
@@ -479524,6 +479844,16 @@
         "tmdbVoteCount": 596
       },
       "synopsis": "After losing his wife and his memory in a car accident, a single father undergoes an experimental treatment that causes him to question who he really is."
+    },
+    "blood-type-o-watermelon-chest-housekeeper-2021": {
+      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
+      "crew": [],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.146Z",
+        "tmdbVoteAverage": 6.4,
+        "tmdbVoteCount": 17
+      },
+      "synopsis": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the housework. When Jae Hyuk said she seemed to be trying to seduce him, Cheol Min tells the innocent Jae Hyuk how to get around her. Can Jae Hyuk succeed in having sex with a beautiful housekeeper?"
     },
     "brokedown-palace-1999": {
       "id": "brokedown-palace-1999",
@@ -493307,6 +493637,25 @@
       },
       "synopsis": "An unlikely friendship evolves over one wild night in LA between a struggling journalist and actor Hervé Villechaize, the world's most famous gun-toting dwarf, resulting in life-changing consequences for both."
     },
+    "my-father-s-wings-2016": {
+      "id": "my-father-s-wings-2016",
+      "crew": [
+        {
+          "name": "Kıvanç Sezer",
+          "job": "Director"
+        },
+        {
+          "name": "Jörg Gruber",
+          "job": "Director of Photography"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.230Z",
+        "tmdbVoteAverage": 6.25,
+        "tmdbVoteCount": 12
+      },
+      "synopsis": "Set against the backdrop of construction activity promising to fill in the empty spaces of the urban landscape with entirely new neighborhoods, a story unfolds of an aging construction worker who, unlike his peers, has to drop all plans for the future after being diagnosed with a malignant tumor. This self-assured debut contemplates the dignity of the individual within the context of modern Turkish society."
+    },
     "never-back-down-revolt-2021": {
       "id": "never-back-down-revolt-2021",
       "crew": [
@@ -497941,6 +498290,49 @@
       },
       "synopsis": "Four lifelong friends set out on an unforgettable journey to see their hero Tom Brady play in Super Bowl LI and witness one of the greatest comebacks in sports history, discovering that it's never too late to live life to the fullest. Inspired by a true story."
     },
+    "a-2017": {
+      "id": "a-2017",
+      "crew": [
+        {
+          "name": "Mitchell Stafiej",
+          "job": "Director"
+        },
+        {
+          "name": "Mitchell Stafiej",
+          "job": "Producer"
+        },
+        {
+          "name": "Mitchell Stafiej",
+          "job": "Writer"
+        },
+        {
+          "name": "Mitchell Stafiej",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Daniel Dietzel",
+          "job": "Producer"
+        },
+        {
+          "name": "Alex Zhang Hungtai",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Simran Dewan",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Daniel Dietzel",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:59.619Z",
+        "tmdbVoteAverage": 6.205,
+        "tmdbVoteCount": 207
+      },
+      "synopsis": "A young alcoholic ambient musician locks himself in his apartment on a dangerous seven day bender as he attempts to finish his upcoming album."
+    },
     "a-bigger-splash-2015": {
       "id": "a-bigger-splash-2015",
       "crew": [
@@ -500152,53 +500544,6 @@
         "tmdbVoteCount": 300
       },
       "synopsis": "Sportswriter Andy Farmer moves with his schoolteacher wife Elizabeth to the country in order to write a novel in relative seclusion. Of course, seclusion is the last thing the Farmers find in the small, eccentric town, where disaster awaits them at every turn."
-    },
-    "gatao-big-brothers-2025": {
-      "id": "gatao-big-brothers-2025",
-      "crew": [
-        {
-          "name": "Chiang Jui-chih",
-          "job": "Director"
-        },
-        {
-          "name": "Yao Hung-i",
-          "job": "Director"
-        },
-        {
-          "name": "Yao Hung-i",
-          "job": "Editor"
-        },
-        {
-          "name": "Yao Hung-i",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Red Chang",
-          "job": "Writer"
-        },
-        {
-          "name": "Joyce Liu",
-          "job": "Writer"
-        },
-        {
-          "name": "Chiang Hsi-wen",
-          "job": "Writer"
-        },
-        {
-          "name": "Shih Cheng-yu",
-          "job": "Writer"
-        },
-        {
-          "name": "Ho Jiun-huei",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.816Z",
-        "tmdbVoteAverage": 6.2,
-        "tmdbVoteCount": 13
-      },
-      "synopsis": "Michael and his right-hand man Scorpion, who find themselves embroiled in their father Ko's turf war against rival gangs in Taipei, setting off a conflict between old and new generations of gangsters. The film is the latest installment in the Gatao franchise, following the narrative of a young successor trying to expand his power while navigating the volatile underworld."
     },
     "gemma-bovery-2014": {
       "id": "gemma-bovery-2014",
@@ -511271,6 +511616,33 @@
       },
       "synopsis": "CIA agent turned sexual predator Daniel (Ben Ng) uses his wealth and collection of high-tech gadgets to prey on unsuspecting women. After arranging for the prison breakout of notorious rapists \"Rain Killer\" (Ankee Leung) and \"Tuen Mun Rapist\" (Chan Chi-Fai), Daniel invites the men to ravage the two women he has chained in the basement. He next sets his sights on Kwan Shi-han (Suki Kwan), the romance novelist next door; but first preys on her movie star friend, Icy (Yeung Fan). Desperate for a lead, the police consult a semi-reformed deviant known as \"The Human Milk Drinking Doctor\" (Anthony Wong), who used to prey on lactating women and now controls his sexual urges by working as a porno theatre projectionist."
     },
+    "red-s-dream-1987": {
+      "id": "red-s-dream-1987",
+      "crew": [
+        {
+          "name": "John Lasseter",
+          "job": "Writer"
+        },
+        {
+          "name": "John Lasseter",
+          "job": "Director"
+        },
+        {
+          "name": "John Lasseter",
+          "job": "Producer"
+        },
+        {
+          "name": "David Slusser",
+          "job": "Original Music Composer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.316Z",
+        "tmdbVoteAverage": 6.106,
+        "tmdbVoteCount": 381
+      },
+      "synopsis": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the sound of rainfall, as reality rushes back. Red must resign himself to sitting in the corner and await his fate."
+    },
     "restless-2022": {
       "id": "restless-2022",
       "crew": [
@@ -519737,29 +520109,6 @@
       },
       "synopsis": "Vada Sultenfuss has a holiday coming up, and an assignment: to do an essay on someone she admires and has never met. She decides she wants to do an assignment on her mother, but quickly realises she knows very little about her. She manages to get her father to agree to let her go to LA to stay with her Uncle Phil and do some research on her mother."
     },
-    "new-golden-lotus-iii-1996": {
-      "id": "new-golden-lotus-iii-1996",
-      "crew": [
-        {
-          "name": "Tam Yui-Ming",
-          "job": "Director"
-        },
-        {
-          "name": "Leung Lap-Yan",
-          "job": "Writer"
-        },
-        {
-          "name": "Lu Mu-Chuan",
-          "job": "Producer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.911Z",
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 14
-      },
-      "synopsis": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concubines, Simon has affairs with anything that movies, poisons Chinny's husband, and imprisons her brother-in-law. It soon becomes apparent that this is Simon's M.O. when he steals another man's wife and kills him as well"
-    },
     "no-one-lives-2013": {
       "id": "no-one-lives-2013",
       "crew": [
@@ -519845,6 +520194,25 @@
         "tmdbVoteCount": 13
       },
       "synopsis": "After graduating high school, Hiromi moves from the coastal town of Niigata to Tokyo in the hopes of becoming a famous actress. Her dream seemingly comes true as a manager scouts her off the street. He recruits her as a model but it's actually to be a \"nude\" model. It's not exactly what Hiromi was looking for, but she can't turn down the opportunity. As her career dwindles, the manager coerces her to make the jump to AV and Hiromi gains a new identity as Mihiro."
+    },
+    "odela-2-2025": {
+      "id": "odela-2-2025",
+      "crew": [
+        {
+          "name": "Ashok Teja",
+          "job": "Director"
+        },
+        {
+          "name": "Sampath Nandi",
+          "job": "Writer"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:19:00.227Z",
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 15
+      },
+      "synopsis": "A savior, Odela Mallanna Swamy, protects a village from evil forces."
     },
     "open-grave-2013": {
       "id": "open-grave-2013",
@@ -571082,6 +571450,41 @@
       },
       "synopsis": "Orbiting a quiet backwater planet, the massed forces of the universe's deadliest species gather, drawn to a mysterious message that echoes out to the stars. And amongst them, the Doctor. Rescuing Clara from a family Christmas dinner, the Time Lord and his best friend must learn what this enigmatic signal means for his own fate and that of the universe."
     },
+    "far-from-the-tree-2021": {
+      "id": "far-from-the-tree-2021",
+      "crew": [
+        {
+          "name": "Natalie Nourigat",
+          "job": "Director"
+        },
+        {
+          "name": "Natalie Nourigat",
+          "job": "Writer"
+        },
+        {
+          "name": "Ruth Strother",
+          "job": "Producer"
+        },
+        {
+          "name": "Nami Melumad",
+          "job": "Original Music Composer"
+        },
+        {
+          "name": "Fabienne Rawley",
+          "job": "Editor"
+        },
+        {
+          "name": "Jeff Draheim",
+          "job": "Editor"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:54.395Z",
+        "tmdbVoteAverage": 8.085,
+        "tmdbVoteCount": 400
+      },
+      "synopsis": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe."
+    },
     "gabriel-s-rapture-part-ii-2022": {
       "id": "gabriel-s-rapture-part-ii-2022",
       "crew": [
@@ -571399,37 +571802,6 @@
         "tmdbVoteCount": 155
       },
       "synopsis": "A Prohibition-era nightclub crooner has his career is cut short when his throat is slashed by a mob boss."
-    },
-    "a-portrait-of-jianghu-the-legend-2023": {
-      "id": "a-portrait-of-jianghu-the-legend-2023",
-      "crew": [
-        {
-          "name": "Weijie Ren",
-          "job": "Director"
-        },
-        {
-          "name": "Feilong Zhou",
-          "job": "Director"
-        },
-        {
-          "name": "Weijie Ren",
-          "job": "Editor"
-        },
-        {
-          "name": "连洁",
-          "job": "Writer"
-        },
-        {
-          "name": "李皖青",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.916Z",
-        "tmdbVoteAverage": 8,
-        "tmdbVoteCount": 15
-      },
-      "synopsis": "No synopsis is available yet."
     },
     "bingo-the-king-of-the-mornings-2017": {
       "id": "bingo-the-king-of-the-mornings-2017",
@@ -572412,16 +572784,6 @@
         "tmdbVoteCount": 450
       },
       "synopsis": "This fiction-documentary hybrid uses a sensational real-life event—the arrest of a young man on charges that he fraudulently impersonated the well-known filmmaker Mohsen Makhmalbaf—as the basis for a stunning, multilayered investigation into movies, identity, artistic creation, and existence, in which the real people from the case play themselves."
-    },
-    "creating-the-queen-s-gambit-2021": {
-      "id": "creating-the-queen-s-gambit-2021",
-      "crew": [],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:55.150Z",
-        "tmdbVoteAverage": 7.848,
-        "tmdbVoteCount": 145
-      },
-      "synopsis": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life."
     },
     "dersu-uzala-1975": {
       "id": "dersu-uzala-1975",
@@ -573966,6 +574328,16 @@
         "tmdbVoteCount": 90
       },
       "synopsis": "The mid 90’s. Turkey’s political instability, inflation and hopelesness on people were increased. In those years when all hope was lost, people deeply bond with Bold Pilot and Halis Karataş who win every race coming from the last place. People see themselves at the point where this horse and jockey are: at the back. This duo make people to believe that everybody can win. The race ends at the finish line and the first to cross this line are Bold Pilot and Halis riding it."
+    },
+    "creating-the-queen-s-gambit-2021": {
+      "id": "creating-the-queen-s-gambit-2021",
+      "crew": [],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:55.150Z",
+        "tmdbVoteAverage": 7.848,
+        "tmdbVoteCount": 145
+      },
+      "synopsis": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life."
     },
     "day-for-night-1973": {
       "id": "day-for-night-1973",
@@ -575587,6 +575959,45 @@
         "tmdbVoteCount": 985
       },
       "synopsis": "For twenty years, Bruno and Malik have lived in a different world—the world of autistic children and teens. In charge of two separate nonprofit organizations (The Hatch & The Shelter), they train young people from underprivileged areas to be caregivers for extreme cases that have been refused by all other institutions. It’s an exceptional partnership, outside of traditional settings, for some quite extraordinary characters."
+    },
+    "the-storyteller-2024": {
+      "id": "the-storyteller-2024",
+      "crew": [
+        {
+          "name": "Philippe Lefebvre",
+          "job": "Director"
+        },
+        {
+          "name": "François-Henri Désérable",
+          "job": "Writer"
+        },
+        {
+          "name": "Maria Pourchet",
+          "job": "Writer"
+        },
+        {
+          "name": "Médéric Albouy",
+          "job": "Producer"
+        },
+        {
+          "name": "Xavier Rigault",
+          "job": "Producer"
+        },
+        {
+          "name": "Marc-Antoine Robert",
+          "job": "Producer"
+        },
+        {
+          "name": "Aurélien Dubois",
+          "job": "Director of Photography"
+        }
+      ],
+      "source": {
+        "tmdbUpdatedAt": "2026-12-25T15:18:55.657Z",
+        "tmdbVoteAverage": 7.821,
+        "tmdbVoteCount": 14
+      },
+      "synopsis": "No synopsis is available yet."
     },
     "the-working-class-goes-to-heaven-1971": {
       "id": "the-working-class-goes-to-heaven-1971",
@@ -577866,45 +578277,6 @@
         "tmdbVoteCount": 80
       },
       "synopsis": "The 25-year-old love story of a couple is told through the lens of their teenage daughter after she is diagnosed with pulmonary fibrosis."
-    },
-    "the-storyteller-2024": {
-      "id": "the-storyteller-2024",
-      "crew": [
-        {
-          "name": "Philippe Lefebvre",
-          "job": "Director"
-        },
-        {
-          "name": "François-Henri Désérable",
-          "job": "Writer"
-        },
-        {
-          "name": "Maria Pourchet",
-          "job": "Writer"
-        },
-        {
-          "name": "Médéric Albouy",
-          "job": "Producer"
-        },
-        {
-          "name": "Xavier Rigault",
-          "job": "Producer"
-        },
-        {
-          "name": "Marc-Antoine Robert",
-          "job": "Producer"
-        },
-        {
-          "name": "Aurélien Dubois",
-          "job": "Director of Photography"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:55.657Z",
-        "tmdbVoteAverage": 7.821,
-        "tmdbVoteCount": 14
-      },
-      "synopsis": "No synopsis is available yet."
     },
     "unicorn-wars-2022": {
       "id": "unicorn-wars-2022",
@@ -581824,41 +582196,6 @@
         "tmdbVoteCount": 371
       },
       "synopsis": "The surprising and entertaining life of renowned film critic and social commentator Roger Ebert (1942-2013): his early days as a freewheeling bachelor and Pulitzer Prize winner, his famously contentious partnership with Gene Siskel, his life-altering marriage, and his brave and transcendent battle with cancer."
-    },
-    "lou-2017": {
-      "id": "lou-2017",
-      "crew": [
-        {
-          "name": "Dave Mullins",
-          "job": "Director"
-        },
-        {
-          "name": "Dave Mullins",
-          "job": "Writer"
-        },
-        {
-          "name": "Dana Murray",
-          "job": "Producer"
-        },
-        {
-          "name": "Christophe Beck",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Adam Habib",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Anthony J. Greenberg",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:52.990Z",
-        "tmdbVoteAverage": 7.53,
-        "tmdbVoteCount": 445
-      },
-      "synopsis": "A lost-and-found box holds a mysterious and unseen monster within."
     },
     "love-and-death-1975": {
       "id": "love-and-death-1975",
@@ -605568,57 +605905,6 @@
       },
       "synopsis": "A middle-aged playboy becomes fascinated by the daughter of a private detective who has been hired to entrap him with a client's wife."
     },
-    "maggie-simpson-in-the-longest-daycare-2012": {
-      "id": "maggie-simpson-in-the-longest-daycare-2012",
-      "crew": [
-        {
-          "name": "David Silverman",
-          "job": "Director"
-        },
-        {
-          "name": "David Mirkin",
-          "job": "Writer"
-        },
-        {
-          "name": "Michael Price",
-          "job": "Writer"
-        },
-        {
-          "name": "Joel H. Cohen",
-          "job": "Writer"
-        },
-        {
-          "name": "Matt Groening",
-          "job": "Writer"
-        },
-        {
-          "name": "James L. Brooks",
-          "job": "Writer"
-        },
-        {
-          "name": "Al Jean",
-          "job": "Writer"
-        },
-        {
-          "name": "Al Jean",
-          "job": "Producer"
-        },
-        {
-          "name": "Matt Groening",
-          "job": "Producer"
-        },
-        {
-          "name": "James L. Brooks",
-          "job": "Producer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:53.984Z",
-        "tmdbVoteAverage": 6.961,
-        "tmdbVoteCount": 401
-      },
-      "synopsis": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmates. But when a lonely caterpillar befriends her, she makes it her mission to save it from a ruthless butterfly smashing toddler."
-    },
     "malang-2020": {
       "id": "malang-2020",
       "crew": [
@@ -622017,25 +622303,6 @@
         "tmdbVoteCount": 51
       },
       "synopsis": "A moment of impulsiveness turns Gao Zhilei into a \"stay-at-home\" individual, but he never expected his life to take a turn in the opposite direction. A series of changes compel him to take on his responsibilities as the head of the family. When life's burdens hit hard, he must confront himself and start anew."
-    },
-    "vampire-princess-miyu-1988": {
-      "id": "vampire-princess-miyu-1988",
-      "crew": [
-        {
-          "name": "Toshiki Hirano",
-          "job": "Director"
-        },
-        {
-          "name": "Sho Aikawa",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.059Z",
-        "tmdbVoteAverage": 6.8,
-        "tmdbVoteCount": 14
-      },
-      "synopsis": "Its central characters are a vampire girl named Miyu and her demonic companion Larva. Miyu is the daughter of both a human and a shinma (demon) and as such she was awakened as the guardian whose destiny is to hunt down all stray shinma and send them back to the darkness."
     },
     "virus-32-2022": {
       "id": "virus-32-2022",
@@ -639988,53 +640255,6 @@
       },
       "synopsis": "Gabriele Santoro is a Professor of Pianoforte at the Music Conservatory San Pietro a Majella who lives in a working-class area of the city. One morning, while shaving his beard, the postman buzzes at the intercom to tell him he has a package. Gabriele opens the door and, before greeting him, runs to rinse his face. In that short space of time, a ten-year-old child slips into his apartment and hides away. “The maestro” – as he’s called in his neighbourhood – only notices the stowaway late at night. And when he sees him, he recognises the intruder as Ciro, a child who lives with his parents and siblings on the top floor of his building. When asked why he has fled his home, Ciro refuses to speak. Nevertheless, the maestro instinctively decides to hide him in his home, setting Ciro’s enemies a uniquely difficult challenge."
     },
-    "the-holy-grill-2026": {
-      "id": "the-holy-grill-2026",
-      "crew": [
-        {
-          "name": "Marcus H. Rosenmüller",
-          "job": "Director"
-        },
-        {
-          "name": "Dietmar Jacobs",
-          "job": "Writer"
-        },
-        {
-          "name": "Moritz Netenjakob",
-          "job": "Writer"
-        },
-        {
-          "name": "Sandrine Mattes",
-          "job": "Producer"
-        },
-        {
-          "name": "Robert Marciniak",
-          "job": "Producer"
-        },
-        {
-          "name": "Annalena Frieling",
-          "job": "Producer"
-        },
-        {
-          "name": "Gerd Baumann",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Daniel Gottschalk",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Andrea Mertens",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:58.384Z",
-        "tmdbVoteAverage": 6.5,
-        "tmdbVoteCount": 94
-      },
-      "synopsis": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart."
-    },
     "the-immortal-wars-rebirth-2021": {
       "id": "the-immortal-wars-rebirth-2021",
       "crew": [
@@ -642049,16 +642269,6 @@
         "tmdbVoteCount": 572
       },
       "synopsis": "He invents puzzles. He’s committed body and soul to his work and needs silence to be able to concentrate. She is an accomplished pianist and can’t live without music. She must prepare for a competition that could change her life. They are going to be forced to coexist without seeing each other."
-    },
-    "blood-type-o-watermelon-chest-housekeeper-2021": {
-      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
-      "crew": [],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.146Z",
-        "tmdbVoteAverage": 6.4,
-        "tmdbVoteCount": 17
-      },
-      "synopsis": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the housework. When Jae Hyuk said she seemed to be trying to seduce him, Cheol Min tells the innocent Jae Hyuk how to get around her. Can Jae Hyuk succeed in having sex with a beautiful housekeeper?"
     },
     "bobby-2006": {
       "id": "bobby-2006",
@@ -650528,25 +650738,6 @@
       },
       "synopsis": "A Russian circus visits the US. A clown wants to defect, but doesn't have the nerve. His saxophone playing friend however comes to the decision to defect in the middle of Bloomingdales. He is befriended by the black security guard and falls in love with the Italian immigrant from behind the perfume counter. We follow his life as he works his way through the American dream and tries to find work as a musician."
     },
-    "my-father-s-wings-2016": {
-      "id": "my-father-s-wings-2016",
-      "crew": [
-        {
-          "name": "Kıvanç Sezer",
-          "job": "Director"
-        },
-        {
-          "name": "Jörg Gruber",
-          "job": "Director of Photography"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.230Z",
-        "tmdbVoteAverage": 6.25,
-        "tmdbVoteCount": 12
-      },
-      "synopsis": "Set against the backdrop of construction activity promising to fill in the empty spaces of the urban landscape with entirely new neighborhoods, a story unfolds of an aging construction worker who, unlike his peers, has to drop all plans for the future after being diagnosed with a malignant tumor. This self-assured debut contemplates the dignity of the individual within the context of modern Turkish society."
-    },
     "narcissus-and-goldmund-2020": {
       "id": "narcissus-and-goldmund-2020",
       "crew": [
@@ -653946,49 +654137,6 @@
         "tmdbVoteCount": 936
       },
       "synopsis": "When terrorists try to seize control of a Berlin-Paris flight, a soft-spoken young American co-pilot struggles to save the lives of the passengers and crew while forging a surprising connection with one of the hijackers."
-    },
-    "a-2017": {
-      "id": "a-2017",
-      "crew": [
-        {
-          "name": "Mitchell Stafiej",
-          "job": "Director"
-        },
-        {
-          "name": "Mitchell Stafiej",
-          "job": "Producer"
-        },
-        {
-          "name": "Mitchell Stafiej",
-          "job": "Writer"
-        },
-        {
-          "name": "Mitchell Stafiej",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Daniel Dietzel",
-          "job": "Producer"
-        },
-        {
-          "name": "Alex Zhang Hungtai",
-          "job": "Original Music Composer"
-        },
-        {
-          "name": "Simran Dewan",
-          "job": "Director of Photography"
-        },
-        {
-          "name": "Daniel Dietzel",
-          "job": "Editor"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:59.619Z",
-        "tmdbVoteAverage": 6.205,
-        "tmdbVoteCount": 207
-      },
-      "synopsis": "A young alcoholic ambient musician locks himself in his apartment on a dangerous seven day bender as he attempts to finish his upcoming album."
     },
     "a-babysitter-s-guide-to-monster-hunting-2020": {
       "id": "a-babysitter-s-guide-to-monster-hunting-2020",
@@ -663541,33 +663689,6 @@
       },
       "synopsis": "Sandra, a young woman forced to leave the south of France to flee a violent husband. Without attachment, she returned to Boulogne-sur-Mer, the city of her childhood which she left almost 15 years ago. She finds her mother there and a world she left behind. Without money, she is hired in a fish cannery where she befriends two workers. But one day, one of her colleagues tackles her insistently, she defends herself and kills him accidentally."
     },
-    "red-s-dream-1987": {
-      "id": "red-s-dream-1987",
-      "crew": [
-        {
-          "name": "John Lasseter",
-          "job": "Writer"
-        },
-        {
-          "name": "John Lasseter",
-          "job": "Director"
-        },
-        {
-          "name": "John Lasseter",
-          "job": "Producer"
-        },
-        {
-          "name": "David Slusser",
-          "job": "Original Music Composer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:18:54.316Z",
-        "tmdbVoteAverage": 6.106,
-        "tmdbVoteCount": 381
-      },
-      "synopsis": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the sound of rainfall, as reality rushes back. Red must resign himself to sitting in the corner and await his fate."
-    },
     "reincarnation-2005": {
       "id": "reincarnation-2005",
       "crew": [
@@ -669761,25 +669882,6 @@
         "tmdbVoteCount": 165
       },
       "synopsis": "A dentist finds himself a murder suspect after a sexy patient seduces him into prescribing her drugs."
-    },
-    "odela-2-2025": {
-      "id": "odela-2-2025",
-      "crew": [
-        {
-          "name": "Ashok Teja",
-          "job": "Director"
-        },
-        {
-          "name": "Sampath Nandi",
-          "job": "Writer"
-        }
-      ],
-      "source": {
-        "tmdbUpdatedAt": "2026-12-25T15:19:00.227Z",
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 15
-      },
-      "synopsis": "A savior, Odela Mallanna Swamy, protects a village from evil forces."
     },
     "onesime-clockmaker-1912": {
       "id": "onesime-clockmaker-1912",

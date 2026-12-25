@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T15:19:00.847Z",
+  "generatedAt": "2026-12-25T16:41:55.096Z",
   "movies": [
     {
       "id": "avatar-aang-the-last-airbender-2026",
@@ -2682,6 +2682,54 @@
       "source": {
         "tmdbVoteAverage": 7.004,
         "tmdbVoteCount": 115
+      }
+    },
+    {
+      "id": "king-2026",
+      "tmdbId": 1145110,
+      "imdbId": "tt28228084",
+      "title": "King",
+      "originalTitle": "किंग",
+      "originalLanguage": "hi",
+      "year": 2026,
+      "releaseDate": "2026-12-23",
+      "runtimeMinutes": 197,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "tags": [
+        "mentor",
+        "tragedy",
+        "family conflict",
+        "dead family",
+        "revenge killing",
+        "revenge murderer",
+        "fighters",
+        "guns"
+      ],
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Kareena Kapoor Khan"
+      ],
+      "posterPath": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdropPath": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "posterTone": "from-orange-300 via-red-700 to-neutral-950",
+      "popularity": 100,
+      "criticalScore": 70,
+      "plexFit": "A useful action title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/6AEju7_sZxg",
+      "synopsisPreview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "source": {
+        "tmdbVoteAverage": 6.95,
+        "tmdbVoteCount": 10
       }
     },
     {
@@ -13341,6 +13389,52 @@
       "source": {
         "tmdbVoteAverage": 7.365,
         "tmdbVoteCount": 1872
+      }
+    },
+    {
+      "id": "werwulf-2026",
+      "tmdbId": 1421903,
+      "imdbId": "tt35514120",
+      "title": "Werwulf",
+      "originalLanguage": "en",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "runtimeMinutes": 121,
+      "genres": [
+        "Horror"
+      ],
+      "tags": [
+        "monster",
+        "england",
+        "superstition",
+        "religion and supernatural",
+        "peasant",
+        "village",
+        "satanism",
+        "mute"
+      ],
+      "directors": [
+        "Robert Eggers"
+      ],
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe",
+        "Vidal Arzoni",
+        "Bodhi Rae Breathnach",
+        "Ralph Ineson"
+      ],
+      "posterPath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdropPath": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "posterTone": "from-red-300 via-stone-800 to-black",
+      "popularity": 46,
+      "criticalScore": 74,
+      "plexFit": "A useful horror title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/CL1EFACsWag",
+      "synopsisPreview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the lan...",
+      "source": {
+        "tmdbVoteAverage": 7.364,
+        "tmdbVoteCount": 11
       }
     },
     {
@@ -33047,6 +33141,49 @@
       }
     },
     {
+      "id": "flow-2024",
+      "tmdbId": 823219,
+      "imdbId": "tt4772188",
+      "title": "Flow",
+      "originalTitle": "Straume",
+      "originalLanguage": "lv",
+      "year": 2024,
+      "releaseDate": "2024-08-29",
+      "runtimeMinutes": 85,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "tags": [
+        "ocean",
+        "cat",
+        "boat",
+        "dystopia",
+        "survival",
+        "dog",
+        "ruins",
+        "flood"
+      ],
+      "directors": [
+        "Gints Zilbalodis"
+      ],
+      "cast": [],
+      "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
+      "popularity": 15,
+      "criticalScore": 80,
+      "plexFit": "A compact adventure option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
+      "synopsisPreview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+      "source": {
+        "tmdbVoteAverage": 8.042,
+        "tmdbVoteCount": 3277
+      }
+    },
+    {
       "id": "rocky-s-cat-astrophe-2026",
       "tmdbId": 1627824,
       "imdbId": "tt39565775",
@@ -36470,49 +36607,6 @@
       "source": {
         "tmdbVoteAverage": 8,
         "tmdbVoteCount": 17113
-      }
-    },
-    {
-      "id": "flow-2024",
-      "tmdbId": 823219,
-      "imdbId": "tt4772188",
-      "title": "Flow",
-      "originalTitle": "Straume",
-      "originalLanguage": "lv",
-      "year": 2024,
-      "releaseDate": "2024-08-29",
-      "runtimeMinutes": 85,
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "tags": [
-        "ocean",
-        "cat",
-        "boat",
-        "dystopia",
-        "survival",
-        "dog",
-        "ruins",
-        "flood"
-      ],
-      "directors": [
-        "Gints Zilbalodis"
-      ],
-      "cast": [],
-      "posterPath": "/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
-      "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
-      "posterTone": "from-yellow-200 via-sky-800 to-slate-950",
-      "popularity": 15,
-      "criticalScore": 80,
-      "plexFit": "A compact adventure option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/shsVQvHUTxw",
-      "synopsisPreview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
-      "source": {
-        "tmdbVoteAverage": 8.042,
-        "tmdbVoteCount": 3277
       }
     },
     {
@@ -82769,6 +82863,43 @@
       }
     },
     {
+      "id": "new-golden-lotus-i-1996",
+      "tmdbId": 492101,
+      "imdbId": "tt3045918",
+      "title": "New Golden Lotus  I",
+      "originalTitle": "新金瓶梅 第一集",
+      "originalLanguage": "cn",
+      "year": 1996,
+      "releaseDate": "1996-03-08",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [],
+      "directors": [
+        "Tam Yui-Ming"
+      ],
+      "cast": [
+        "Pal Sinn Lap-Man",
+        "Asami Kanno",
+        "Choi Mei-yau",
+        "Eddie Koo Koon Chung",
+        "Tseng Ya-chun"
+      ],
+      "posterPath": "/54zOGJOTt0YMqp3cAqBnF6slN39.jpg",
+      "backdropPath": "/9R0D4i23Sr16d44D5hmwRGDW08W.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 8,
+      "criticalScore": 65,
+      "plexFit": "A useful drama title for broadening the local catalog.",
+      "synopsisPreview": "No synopsis is available yet.",
+      "source": {
+        "tmdbVoteAverage": 6.545,
+        "tmdbVoteCount": 11
+      }
+    },
+    {
       "id": "robots-2005",
       "tmdbId": 9928,
       "imdbId": "tt0358082",
@@ -99710,43 +99841,6 @@
       }
     },
     {
-      "id": "new-golden-lotus-i-1996",
-      "tmdbId": 492101,
-      "imdbId": "tt3045918",
-      "title": "New Golden Lotus  I",
-      "originalTitle": "新金瓶梅 第一集",
-      "originalLanguage": "cn",
-      "year": 1996,
-      "releaseDate": "1996-03-08",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tags": [],
-      "directors": [
-        "Tam Yui-Ming"
-      ],
-      "cast": [
-        "Pal Sinn Lap-Man",
-        "Asami Kanno",
-        "Choi Mei-yau",
-        "Eddie Koo Koon Chung",
-        "Tseng Ya-chun"
-      ],
-      "posterPath": "/54zOGJOTt0YMqp3cAqBnF6slN39.jpg",
-      "backdropPath": "/9R0D4i23Sr16d44D5hmwRGDW08W.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 8,
-      "criticalScore": 65,
-      "plexFit": "A useful drama title for broadening the local catalog.",
-      "synopsisPreview": "No synopsis is available yet.",
-      "source": {
-        "tmdbVoteAverage": 6.545,
-        "tmdbVoteCount": 11
-      }
-    },
-    {
       "id": "panda-plan-2-the-magical-tribe-2026",
       "tmdbId": 1421552,
       "imdbId": "tt35514520",
@@ -109989,6 +110083,51 @@
       "source": {
         "tmdbVoteAverage": 7.6,
         "tmdbVoteCount": 54
+      }
+    },
+    {
+      "id": "renegade-immortal-battle-of-the-immortal-slayer-2026",
+      "tmdbId": 1599191,
+      "imdbId": "tt47867242",
+      "title": "Renegade Immortal: Battle of the Immortal Slayer",
+      "originalTitle": "仙逆剧场版：弑仙之战",
+      "originalLanguage": "zh",
+      "year": 2026,
+      "releaseDate": "2026-10-01",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [
+        "based on fairy tale",
+        "xianxia",
+        "based on tv series",
+        "oriental fantasy"
+      ],
+      "directors": [
+        "TouXiong Shi"
+      ],
+      "cast": [
+        "Shi Zekun",
+        "Li Jiaxiang",
+        "Liu Sicen",
+        "Shuai Guan",
+        "Si Xi",
+        "Yang Houyao"
+      ],
+      "posterPath": "/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
+      "backdropPath": "/rJT7ARv4G2sr1uTZnBEUSigg1hf.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 6,
+      "criticalScore": 76,
+      "plexFit": "A useful animation title for broadening the local catalog.",
+      "synopsisPreview": "Trapped in a fatal pursuit within the Celestial Realm of Thunder, Wang Lin faces his ultimate crisis. Watch the underdog defy the odds, flip the script in a world-shaking counterattack, and achieve the ultimate, magnific...",
+      "source": {
+        "tmdbVoteAverage": 7.633,
+        "tmdbVoteCount": 15
       }
     },
     {
@@ -135228,43 +135367,6 @@
       "source": {
         "tmdbVoteAverage": 8.326,
         "tmdbVoteCount": 505
-      }
-    },
-    {
-      "id": "squid-game-making-season-2-2025",
-      "tmdbId": 1412113,
-      "imdbId": "tt37546146",
-      "title": "Squid Game: Making Season 2",
-      "originalTitle": "오징어 게임: 시즌2 제작 이야기",
-      "originalLanguage": "ko",
-      "year": 2025,
-      "releaseDate": "2025-01-02",
-      "runtimeMinutes": 28,
-      "genres": [
-        "Documentary"
-      ],
-      "tags": [
-        "making of"
-      ],
-      "directors": [],
-      "cast": [
-        "Hwang Dong-hyuk",
-        "Lee Jung-jae",
-        "Lee Byung-hun",
-        "Chae Kyoung-sun",
-        "Kim Ji-yong",
-        "Gong Yoo"
-      ],
-      "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
-      "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 4,
-      "criticalScore": 83,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "synopsisPreview": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
-      "source": {
-        "tmdbVoteAverage": 8.292,
-        "tmdbVoteCount": 467
       }
     },
     {
@@ -182746,6 +182848,43 @@
       }
     },
     {
+      "id": "squid-game-making-season-2-2025",
+      "tmdbId": 1412113,
+      "imdbId": "tt37546146",
+      "title": "Squid Game: Making Season 2",
+      "originalTitle": "오징어 게임: 시즌2 제작 이야기",
+      "originalLanguage": "ko",
+      "year": 2025,
+      "releaseDate": "2025-01-02",
+      "runtimeMinutes": 28,
+      "genres": [
+        "Documentary"
+      ],
+      "tags": [
+        "making of"
+      ],
+      "directors": [],
+      "cast": [
+        "Hwang Dong-hyuk",
+        "Lee Jung-jae",
+        "Lee Byung-hun",
+        "Chae Kyoung-sun",
+        "Kim Ji-yong",
+        "Gong Yoo"
+      ],
+      "posterPath": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
+      "backdropPath": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 4,
+      "criticalScore": 83,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "synopsisPreview": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
+      "source": {
+        "tmdbVoteAverage": 8.292,
+        "tmdbVoteCount": 467
+      }
+    },
+    {
       "id": "we-all-loved-each-other-so-much-1974",
       "tmdbId": 42269,
       "imdbId": "tt0075793",
@@ -183440,6 +183579,54 @@
       "source": {
         "tmdbVoteAverage": 8.1,
         "tmdbVoteCount": 50
+      }
+    },
+    {
+      "id": "evangelion-30th-anniversary-special-screening-2026",
+      "tmdbId": 1600672,
+      "imdbId": "tt39215384",
+      "title": "EVANGELION 30th Anniversary Special Screening",
+      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
+      "originalLanguage": "ja",
+      "year": 2026,
+      "releaseDate": "2026-02-21",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "tags": [
+        "reunion",
+        "mecha",
+        "anniversary",
+        "heart warming",
+        "anime",
+        "self parody",
+        "joyful",
+        "love letters"
+      ],
+      "directors": [
+        "Naoyuki Asano"
+      ],
+      "cast": [
+        "Yuko Miyamura",
+        "Megumi Ogata",
+        "Akira Ishida",
+        "Kotono Mitsuishi",
+        "Miki Nagasawa",
+        "Maria Kawamura"
+      ],
+      "posterPath": "/h1Mnf9n6qGGW9yaKZM4jB8vErXI.jpg",
+      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 4,
+      "criticalScore": 81,
+      "plexFit": "A useful animation title for broadening the local catalog.",
+      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
+      "source": {
+        "tmdbVoteAverage": 8.063,
+        "tmdbVoteCount": 16
       }
     },
     {
@@ -190537,51 +190724,6 @@
       "source": {
         "tmdbVoteAverage": 7.561,
         "tmdbVoteCount": 41
-      }
-    },
-    {
-      "id": "renegade-immortal-battle-of-the-immortal-slayer-2026",
-      "tmdbId": 1599191,
-      "imdbId": "tt47867242",
-      "title": "Renegade Immortal: Battle of the Immortal Slayer",
-      "originalTitle": "仙逆剧场版：弑仙之战",
-      "originalLanguage": "zh",
-      "year": 2026,
-      "releaseDate": "2026-10-01",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "tags": [
-        "based on fairy tale",
-        "xianxia",
-        "based on tv series",
-        "oriental fantasy"
-      ],
-      "directors": [
-        "TouXiong Shi"
-      ],
-      "cast": [
-        "Shi Zekun",
-        "Li Jiaxiang",
-        "Liu Sicen",
-        "Shuai Guan",
-        "Si Xi",
-        "Yang Houyao"
-      ],
-      "posterPath": "/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
-      "backdropPath": "/rJT7ARv4G2sr1uTZnBEUSigg1hf.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 6,
-      "criticalScore": 76,
-      "plexFit": "A useful animation title for broadening the local catalog.",
-      "synopsisPreview": "Trapped in a fatal pursuit within the Celestial Realm of Thunder, Wang Lin faces his ultimate crisis. Watch the underdog defy the odds, flip the script in a world-shaking counterattack, and achieve the ultimate, magnific...",
-      "source": {
-        "tmdbVoteAverage": 7.633,
-        "tmdbVoteCount": 15
       }
     },
     {
@@ -270901,6 +271043,49 @@
       }
     },
     {
+      "id": "piper-2016",
+      "tmdbId": 399106,
+      "imdbId": "tt5613056",
+      "title": "Piper",
+      "originalLanguage": "en",
+      "year": 2016,
+      "releaseDate": "2016-06-16",
+      "runtimeMinutes": 6,
+      "genres": [
+        "Family",
+        "Animation"
+      ],
+      "tags": [
+        "cute",
+        "visually appealing",
+        "short",
+        "fear",
+        "anxious",
+        "playful",
+        "short film",
+        "assertive",
+        "shorebird",
+        "fledgling",
+        "3d animation"
+      ],
+      "directors": [
+        "Alan Barillaro"
+      ],
+      "cast": [],
+      "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
+      "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 3,
+      "criticalScore": 81,
+      "plexFit": "A compact family option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
+      "synopsisPreview": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
+      "source": {
+        "tmdbVoteAverage": 8.126,
+        "tmdbVoteCount": 1810
+      }
+    },
+    {
       "id": "samsara-2011",
       "tmdbId": 89708,
       "imdbId": "tt0770802",
@@ -282823,6 +283008,43 @@
       "source": {
         "tmdbVoteAverage": 7.538,
         "tmdbVoteCount": 156
+      }
+    },
+    {
+      "id": "lou-2017",
+      "tmdbId": 433471,
+      "imdbId": "tt6267732",
+      "title": "Lou",
+      "originalLanguage": "en",
+      "year": 2017,
+      "releaseDate": "2017-06-16",
+      "runtimeMinutes": 6,
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Animation",
+        "Comedy"
+      ],
+      "tags": [
+        "short film",
+        "3d animation",
+        "short flims by pixar"
+      ],
+      "directors": [
+        "Dave Mullins"
+      ],
+      "cast": [],
+      "posterPath": "/4l9wSwvabTefMJ3TkXnh9evzmVV.jpg",
+      "backdropPath": "/f13RF99zjorGVJnSSsOqyj5dzYh.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 3,
+      "criticalScore": 75,
+      "plexFit": "A compact family option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/0iYsBnj2BUk",
+      "synopsisPreview": "A lost-and-found box holds a mysterious and unseen monster within.",
+      "source": {
+        "tmdbVoteAverage": 7.53,
+        "tmdbVoteCount": 445
       }
     },
     {
@@ -315922,6 +316144,42 @@
       "source": {
         "tmdbVoteAverage": 6.9,
         "tmdbVoteCount": 119
+      }
+    },
+    {
+      "id": "heroin-e-2017",
+      "tmdbId": 475345,
+      "imdbId": "tt7389366",
+      "title": "Heroin(e)",
+      "originalLanguage": "en",
+      "year": 2017,
+      "releaseDate": "2017-09-03",
+      "runtimeMinutes": 39,
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "tags": [
+        "heroin",
+        "drug addiction",
+        "drugs",
+        "heroine"
+      ],
+      "directors": [
+        "Elaine McMillion Sheldon"
+      ],
+      "cast": [],
+      "posterPath": "/rweSROB7BEo8cI1EHcoTKBNw5m9.jpg",
+      "backdropPath": "/s7yzWPek3OVUVUSuuhGWV1bknxI.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 3,
+      "criticalScore": 69,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/khSO7qEKbvo",
+      "synopsisPreview": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic.",
+      "source": {
+        "tmdbVoteAverage": 6.876,
+        "tmdbVoteCount": 133
       }
     },
     {
@@ -368636,6 +368894,46 @@
       }
     },
     {
+      "id": "gatao-big-brothers-2025",
+      "tmdbId": 1468057,
+      "imdbId": "tt37998920",
+      "title": "GATAO: Big Brothers",
+      "originalTitle": "角頭－鬥陣欸",
+      "originalLanguage": "zh",
+      "year": 2025,
+      "releaseDate": "2025-08-21",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "tags": [],
+      "directors": [
+        "Chiang Jui-chih",
+        "Yao Hung-i"
+      ],
+      "cast": [
+        "Jack Kao",
+        "Tsai Chen-nan",
+        "Tai Bo",
+        "King Jieh-wen",
+        "Lung Tien-hsiang",
+        "Tsui Hao-jan"
+      ],
+      "posterPath": "/tc5z5OADIYlOZLn0xNNM32c0Cq5.jpg",
+      "backdropPath": "/rGRjRlgSv1v6lnuBGhPCB74TVZt.jpg",
+      "posterTone": "from-cyan-300 via-blue-800 to-black",
+      "popularity": 3,
+      "criticalScore": 62,
+      "plexFit": "A useful crime title for broadening the local catalog.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/jJEkjoF18xE",
+      "synopsisPreview": "Michael and his right-hand man Scorpion, who find themselves embroiled in their father Ko's turf war against rival gangs in Taipei, setting off a conflict between old and new generations of gangsters. The film is the lat...",
+      "source": {
+        "tmdbVoteAverage": 6.2,
+        "tmdbVoteCount": 13
+      }
+    },
+    {
       "id": "gold-2022",
       "tmdbId": 760926,
       "imdbId": "tt6020800",
@@ -383333,6 +383631,42 @@
       "source": {
         "tmdbVoteAverage": 5.976,
         "tmdbVoteCount": 1063
+      }
+    },
+    {
+      "id": "new-golden-lotus-iii-1996",
+      "tmdbId": 492105,
+      "imdbId": "tt12952242",
+      "title": "New Golden Lotus III",
+      "originalTitle": "新金瓶梅 第三集",
+      "originalLanguage": "cn",
+      "year": 1996,
+      "releaseDate": "1996-03-22",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [],
+      "directors": [
+        "Tam Yui-Ming"
+      ],
+      "cast": [
+        "Pal Sinn Lap-Man",
+        "Asami Kanno",
+        "Cindy Yip Sin-Yi",
+        "Choi Mei-yau"
+      ],
+      "posterPath": "/lPgjena9aMaGtKzji4wkY0FDn2J.jpg",
+      "backdropPath": "/stJlG2HefS8XUXAVqVSB9X6K0W0.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 3,
+      "criticalScore": 60,
+      "plexFit": "A useful drama title for broadening the local catalog.",
+      "synopsisPreview": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concu...",
+      "source": {
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 14
       }
     },
     {
@@ -422305,54 +422639,6 @@
       }
     },
     {
-      "id": "evangelion-30th-anniversary-special-screening-2026",
-      "tmdbId": 1600672,
-      "imdbId": "tt39215384",
-      "title": "EVANGELION 30th Anniversary Special Screening",
-      "originalTitle": "エヴァンゲリオン放送30周年記念特別興行",
-      "originalLanguage": "ja",
-      "year": 2026,
-      "releaseDate": "2026-02-21",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Comedy"
-      ],
-      "tags": [
-        "reunion",
-        "mecha",
-        "anniversary",
-        "heart warming",
-        "anime",
-        "self parody",
-        "joyful",
-        "love letters"
-      ],
-      "directors": [
-        "Naoyuki Asano"
-      ],
-      "cast": [
-        "Yuko Miyamura",
-        "Megumi Ogata",
-        "Akira Ishida",
-        "Kotono Mitsuishi",
-        "Miki Nagasawa",
-        "Maria Kawamura"
-      ],
-      "posterPath": "/h1Mnf9n6qGGW9yaKZM4jB8vErXI.jpg",
-      "backdropPath": "/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 4,
-      "criticalScore": 81,
-      "plexFit": "A useful animation title for broadening the local catalog.",
-      "synopsisPreview": "A short film celebrating the 30th anniversary of Neon Genesis Evangelion starring both the original and Rebuild iterations of Asuka. The short comedically explores alternate timelines, with Rebuild Asuka helping her orig...",
-      "source": {
-        "tmdbVoteAverage": 8.063,
-        "tmdbVoteCount": 16
-      }
-    },
-    {
       "id": "gintama-the-very-final-2021",
       "tmdbId": 732203,
       "imdbId": "tt10766468",
@@ -422834,39 +423120,6 @@
       }
     },
     {
-      "id": "far-from-the-tree-2021",
-      "tmdbId": 831827,
-      "imdbId": "tt14927356",
-      "title": "Far from the Tree",
-      "originalLanguage": "en",
-      "year": 2021,
-      "releaseDate": "2021-11-24",
-      "runtimeMinutes": 7,
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "tags": [
-        "short film"
-      ],
-      "directors": [
-        "Natalie Nourigat"
-      ],
-      "cast": [],
-      "posterPath": "/39oaQUS0KxyXL6KYJ2o2u03PpHz.jpg",
-      "backdropPath": "/d3dkL8C7gfd8cv5xJLBJ3IG37nY.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 1,
-      "criticalScore": 81,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/dPKg1du3xmI",
-      "synopsisPreview": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe.",
-      "source": {
-        "tmdbVoteAverage": 8.085,
-        "tmdbVoteCount": 400
-      }
-    },
-    {
       "id": "my-friends-1975",
       "tmdbId": 20914,
       "imdbId": "tt0072637",
@@ -422906,49 +423159,6 @@
       "source": {
         "tmdbVoteAverage": 8.114,
         "tmdbVoteCount": 747
-      }
-    },
-    {
-      "id": "piper-2016",
-      "tmdbId": 399106,
-      "imdbId": "tt5613056",
-      "title": "Piper",
-      "originalLanguage": "en",
-      "year": 2016,
-      "releaseDate": "2016-06-16",
-      "runtimeMinutes": 6,
-      "genres": [
-        "Family",
-        "Animation"
-      ],
-      "tags": [
-        "cute",
-        "visually appealing",
-        "short",
-        "fear",
-        "anxious",
-        "playful",
-        "short film",
-        "assertive",
-        "shorebird",
-        "fledgling",
-        "3d animation"
-      ],
-      "directors": [
-        "Alan Barillaro"
-      ],
-      "cast": [],
-      "posterPath": "/5fu2d809jepLwEpES7wggiECLoQ.jpg",
-      "backdropPath": "/4GWYk5VP9qu1rNSeNAwNaBy9mwS.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 3,
-      "criticalScore": 81,
-      "plexFit": "A compact family option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/DW8T9nvitLI",
-      "synopsisPreview": "A mother bird tries to teach her little one how to find food by herself. In the process, she encounters a traumatic experience that she must overcome in order to survive.",
-      "source": {
-        "tmdbVoteAverage": 8.126,
-        "tmdbVoteCount": 1810
       }
     },
     {
@@ -423338,6 +423548,49 @@
       "source": {
         "tmdbVoteAverage": 8,
         "tmdbVoteCount": 179
+      }
+    },
+    {
+      "id": "a-portrait-of-jianghu-the-legend-2023",
+      "tmdbId": 1221210,
+      "imdbId": "tt35268651",
+      "title": "A Portrait of Jianghu: The Legend",
+      "originalTitle": "画江湖之天罡",
+      "originalLanguage": "zh",
+      "year": 2023,
+      "releaseDate": "2023-12-29",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Animation",
+        "Action"
+      ],
+      "tags": [
+        "martial arts",
+        "3d animation",
+        "画江湖",
+        "donghua",
+        "jianghu"
+      ],
+      "directors": [
+        "Weijie Ren",
+        "Feilong Zhou"
+      ],
+      "cast": [
+        "Meng Yu",
+        "Meme Yan",
+        "Kai Wang",
+        "Liu Qianhan"
+      ],
+      "posterPath": "/dXLsSAN6L6LjFyhPSB80axTDQoH.jpg",
+      "backdropPath": "/tyCAC89QbDqTPAGrmcpLhYql0Zf.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 80,
+      "plexFit": "A useful animation title for broadening the local catalog.",
+      "synopsisPreview": "No synopsis is available yet.",
+      "source": {
+        "tmdbVoteAverage": 8,
+        "tmdbVoteCount": 15
       }
     },
     {
@@ -476342,6 +476595,45 @@
       }
     },
     {
+      "id": "maggie-simpson-in-the-longest-daycare-2012",
+      "tmdbId": 116440,
+      "imdbId": "tt2175842",
+      "title": "Maggie Simpson in \"The Longest Daycare\"",
+      "originalLanguage": "en",
+      "year": 2012,
+      "releaseDate": "2012-07-03",
+      "runtimeMinutes": 5,
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "tags": [
+        "blue",
+        "daycare",
+        "toddler",
+        "butterfly",
+        "cocoon",
+        "short film"
+      ],
+      "directors": [
+        "David Silverman"
+      ],
+      "cast": [],
+      "posterPath": "/6db4Dzg3GmlQxbUrJCDhcbMvMxN.jpg",
+      "backdropPath": "/cxJsU3BfJ7NkKae5gWqJkmu3aCO.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 70,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/gV-NRwLV2qU",
+      "synopsisPreview": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmate...",
+      "source": {
+        "tmdbVoteAverage": 6.961,
+        "tmdbVoteCount": 401
+      }
+    },
+    {
       "id": "mary-shelley-2017",
       "tmdbId": 332283,
       "imdbId": "tt3906082",
@@ -484713,42 +485005,6 @@
       "source": {
         "tmdbVoteAverage": 6.892,
         "tmdbVoteCount": 1128
-      }
-    },
-    {
-      "id": "heroin-e-2017",
-      "tmdbId": 475345,
-      "imdbId": "tt7389366",
-      "title": "Heroin(e)",
-      "originalLanguage": "en",
-      "year": 2017,
-      "releaseDate": "2017-09-03",
-      "runtimeMinutes": 39,
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "tags": [
-        "heroin",
-        "drug addiction",
-        "drugs",
-        "heroine"
-      ],
-      "directors": [
-        "Elaine McMillion Sheldon"
-      ],
-      "cast": [],
-      "posterPath": "/rweSROB7BEo8cI1EHcoTKBNw5m9.jpg",
-      "backdropPath": "/s7yzWPek3OVUVUSuuhGWV1bknxI.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 3,
-      "criticalScore": 69,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/khSO7qEKbvo",
-      "synopsisPreview": "This documentary follows three women — a fire chief, a judge, and a street missionary — as they battle West Virginia's devastating opioid epidemic.",
-      "source": {
-        "tmdbVoteAverage": 6.876,
-        "tmdbVoteCount": 133
       }
     },
     {
@@ -500656,6 +500912,47 @@
       "source": {
         "tmdbVoteAverage": 6.821,
         "tmdbVoteCount": 224
+      }
+    },
+    {
+      "id": "vampire-princess-miyu-1988",
+      "tmdbId": 31649,
+      "imdbId": "tt0095474",
+      "title": "Vampire Princess Miyu",
+      "originalTitle": "吸血姫美夕",
+      "originalLanguage": "ja",
+      "year": 1988,
+      "releaseDate": "1988-07-21",
+      "runtimeMinutes": 100,
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Horror"
+      ],
+      "tags": [
+        "vampire",
+        "anime"
+      ],
+      "directors": [
+        "Toshiki Hirano"
+      ],
+      "cast": [
+        "Naoko Watanabe",
+        "Masato Kubota",
+        "Kaneto Shiozawa",
+        "Katsumi Toriumi",
+        "Mayumi Shou",
+        "Yuji Mitsuya"
+      ],
+      "posterPath": "/9E1MuQIu4KCY8LbH1k5aw7GkrKG.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 68,
+      "plexFit": "A compact fantasy option for easier weeknight discovery.",
+      "synopsisPreview": "Its central characters are a vampire girl named Miyu and her demonic companion Larva. Miyu is the daughter of both a human and a shinma (demon) and as such she was awakened as the guardian whose destiny is to hunt down a...",
+      "source": {
+        "tmdbVoteAverage": 6.8,
+        "tmdbVoteCount": 14
       }
     },
     {
@@ -528933,6 +529230,46 @@
       }
     },
     {
+      "id": "the-holy-grill-2026",
+      "tmdbId": 1427838,
+      "imdbId": "tt36586751",
+      "title": "The Holy Grill",
+      "originalTitle": "Extrawurst",
+      "originalLanguage": "de",
+      "year": 2026,
+      "releaseDate": "2026-01-15",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "tags": [
+        "based on play or musical"
+      ],
+      "directors": [
+        "Marcus H. Rosenmüller"
+      ],
+      "cast": [
+        "Hape Kerkeling",
+        "Christoph Maria Herbst",
+        "Fahri Yardım",
+        "Anja Knauer",
+        "Friedrich Mücke",
+        "Gaby Dohm"
+      ],
+      "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
+      "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
+      "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 65,
+      "plexFit": "A useful comedy title for broadening the local catalog.",
+      "synopsisPreview": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion qui...",
+      "source": {
+        "tmdbVoteAverage": 6.5,
+        "tmdbVoteCount": 94
+      }
+    },
+    {
       "id": "the-house-by-the-sea-2017",
       "tmdbId": 468207,
       "imdbId": "tt7219324",
@@ -531992,6 +532329,42 @@
       "source": {
         "tmdbVoteAverage": 6.422,
         "tmdbVoteCount": 596
+      }
+    },
+    {
+      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
+      "tmdbId": 854663,
+      "title": "Blood Type O, Watermelon Chest Housekeeper",
+      "originalTitle": "O형수박가슴가정부",
+      "originalLanguage": "ko",
+      "year": 2021,
+      "releaseDate": "2021-01-08",
+      "runtimeMinutes": 70,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        "softcore",
+        "melodrama"
+      ],
+      "directors": [],
+      "cast": [
+        "Seung Ha",
+        "Chul Jin",
+        "Kang Min-woo",
+        "Han Yi-seul"
+      ],
+      "posterPath": "/1xdJWTn5Tuqy7yWTywC9WBPyicW.jpg",
+      "backdropPath": "/2hUbwcGfmGZ0zAnJ7ZeqvImDUPK.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 64,
+      "plexFit": "A compact drama option for easier weeknight discovery.",
+      "synopsisPreview": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the h...",
+      "source": {
+        "tmdbVoteAverage": 6.4,
+        "tmdbVoteCount": 17
       }
     },
     {
@@ -546539,6 +546912,46 @@
       }
     },
     {
+      "id": "my-father-s-wings-2016",
+      "tmdbId": 412672,
+      "imdbId": "tt5830248",
+      "title": "My Father's Wings",
+      "originalTitle": "Babamın Kanatları",
+      "originalLanguage": "tr",
+      "year": 2016,
+      "releaseDate": "2016-07-06",
+      "runtimeMinutes": 101,
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        "turkey",
+        "poverty",
+        "construction worker"
+      ],
+      "directors": [
+        "Kıvanç Sezer"
+      ],
+      "cast": [
+        "Menderes Samancılar",
+        "Musab Ekici",
+        "Kübra Kip",
+        "Tansel Öngel",
+        "Mustafa Kirantepe",
+        "Sarp Aydınoğlu"
+      ],
+      "posterPath": "/4jam6ORO6UfADG0HtCGutgHJPTc.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 63,
+      "plexFit": "A compact drama option for easier weeknight discovery.",
+      "synopsisPreview": "Set against the backdrop of construction activity promising to fill in the empty spaces of the urban landscape with entirely new neighborhoods, a story unfolds of an aging construction worker who, unlike his peers, has t...",
+      "source": {
+        "tmdbVoteAverage": 6.25,
+        "tmdbVoteCount": 12
+      }
+    },
+    {
       "id": "never-back-down-revolt-2021",
       "tmdbId": 763025,
       "imdbId": "tt13470094",
@@ -551427,6 +551840,43 @@
       }
     },
     {
+      "id": "a-2017",
+      "tmdbId": 461191,
+      "imdbId": "tt5797796",
+      "title": "A",
+      "originalLanguage": "en",
+      "year": 2017,
+      "releaseDate": "2017-09-13",
+      "runtimeMinutes": 83,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "tags": [],
+      "directors": [
+        "Mitchell Stafiej"
+      ],
+      "cast": [
+        "Alex Zhang Hungtai",
+        "Romy Lightman",
+        "Bernardino Femminielli",
+        "Maica Armata",
+        "Alexis O'Hara",
+        "Alexandra M. Johns"
+      ],
+      "posterPath": "/qxs8BLtVdQtwgIiVMDwZvretQN5.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 2,
+      "criticalScore": 62,
+      "plexFit": "A compact drama option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/aFD8oBw0DoA",
+      "synopsisPreview": "A young alcoholic ambient musician locks himself in his apartment on a dangerous seven day bender as he attempts to finish his upcoming album.",
+      "source": {
+        "tmdbVoteAverage": 6.205,
+        "tmdbVoteCount": 207
+      }
+    },
+    {
       "id": "a-bigger-splash-2015",
       "tmdbId": 324807,
       "imdbId": "tt2056771",
@@ -553814,46 +554264,6 @@
       "source": {
         "tmdbVoteAverage": 6.183,
         "tmdbVoteCount": 300
-      }
-    },
-    {
-      "id": "gatao-big-brothers-2025",
-      "tmdbId": 1468057,
-      "imdbId": "tt37998920",
-      "title": "GATAO: Big Brothers",
-      "originalTitle": "角頭－鬥陣欸",
-      "originalLanguage": "zh",
-      "year": 2025,
-      "releaseDate": "2025-08-21",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Crime",
-        "Action"
-      ],
-      "tags": [],
-      "directors": [
-        "Chiang Jui-chih",
-        "Yao Hung-i"
-      ],
-      "cast": [
-        "Jack Kao",
-        "Tsai Chen-nan",
-        "Tai Bo",
-        "King Jieh-wen",
-        "Lung Tien-hsiang",
-        "Tsui Hao-jan"
-      ],
-      "posterPath": "/tc5z5OADIYlOZLn0xNNM32c0Cq5.jpg",
-      "backdropPath": "/rGRjRlgSv1v6lnuBGhPCB74TVZt.jpg",
-      "posterTone": "from-cyan-300 via-blue-800 to-black",
-      "popularity": 3,
-      "criticalScore": 62,
-      "plexFit": "A useful crime title for broadening the local catalog.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/jJEkjoF18xE",
-      "synopsisPreview": "Michael and his right-hand man Scorpion, who find themselves embroiled in their father Ko's turf war against rival gangs in Taipei, setting off a conflict between old and new generations of gangsters. The film is the lat...",
-      "source": {
-        "tmdbVoteAverage": 6.2,
-        "tmdbVoteCount": 13
       }
     },
     {
@@ -565621,6 +566031,44 @@
       }
     },
     {
+      "id": "red-s-dream-1987",
+      "tmdbId": 13926,
+      "imdbId": "tt0093832",
+      "title": "Red's Dream",
+      "originalLanguage": "en",
+      "year": 1987,
+      "releaseDate": "1987-07-10",
+      "runtimeMinutes": 4,
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "tags": [
+        "circus",
+        "clown",
+        "unicycling",
+        "short film",
+        "unicycle",
+        "short flims by pixar"
+      ],
+      "directors": [
+        "John Lasseter"
+      ],
+      "cast": [],
+      "posterPath": "/ebPNnYqoEYntnrGdwtmppvBRHpu.jpg",
+      "backdropPath": "/dxNJOGKmFRkTw9PATxvKhjlIHuP.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 2,
+      "criticalScore": 61,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/M80lX3Gl5Dw",
+      "synopsisPreview": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the...",
+      "source": {
+        "tmdbVoteAverage": 6.106,
+        "tmdbVoteCount": 381
+      }
+    },
+    {
       "id": "restless-2022",
       "tmdbId": 928381,
       "imdbId": "tt14465894",
@@ -574655,42 +575103,6 @@
       }
     },
     {
-      "id": "new-golden-lotus-iii-1996",
-      "tmdbId": 492105,
-      "imdbId": "tt12952242",
-      "title": "New Golden Lotus III",
-      "originalTitle": "新金瓶梅 第三集",
-      "originalLanguage": "cn",
-      "year": 1996,
-      "releaseDate": "1996-03-22",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tags": [],
-      "directors": [
-        "Tam Yui-Ming"
-      ],
-      "cast": [
-        "Pal Sinn Lap-Man",
-        "Asami Kanno",
-        "Cindy Yip Sin-Yi",
-        "Choi Mei-yau"
-      ],
-      "posterPath": "/lPgjena9aMaGtKzji4wkY0FDn2J.jpg",
-      "backdropPath": "/stJlG2HefS8XUXAVqVSB9X6K0W0.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 3,
-      "criticalScore": 60,
-      "plexFit": "A useful drama title for broadening the local catalog.",
-      "synopsisPreview": "3rd episode of a serie of 5. Chinny is stuck in a marriage with a disgusting midget, but is seduced and tricked into becoming the fifth concubine of sexy official Simon Hsin. While Chinny is mistreated by the other concu...",
-      "source": {
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 14
-      }
-    },
-    {
       "id": "no-one-lives-2013",
       "tmdbId": 123109,
       "imdbId": "tt1763264",
@@ -574775,6 +575187,45 @@
       "source": {
         "tmdbVoteAverage": 6,
         "tmdbVoteCount": 13
+      }
+    },
+    {
+      "id": "odela-2-2025",
+      "tmdbId": 1257693,
+      "imdbId": "tt31529147",
+      "title": "Odela 2",
+      "originalTitle": "ఒడేల 2",
+      "originalLanguage": "te",
+      "year": 2025,
+      "releaseDate": "2025-04-17",
+      "runtimeMinutes": 0,
+      "genres": [
+        "Thriller",
+        "Adventure",
+        "Crime"
+      ],
+      "tags": [],
+      "directors": [
+        "Ashok Teja"
+      ],
+      "cast": [
+        "Tamannaah Bhatia",
+        "Hebah Patel",
+        "Vasishta N. Simha",
+        "Naga Mahesh",
+        "Murali Sharma",
+        "Shafi"
+      ],
+      "posterPath": "/xG5SdRKXjWupcwXj2JJLOSX0PiS.jpg",
+      "backdropPath": "/4D7vkNkdDnAxYkmvpRaSO9diqhq.jpg",
+      "posterTone": "from-amber-200 via-stone-700 to-black",
+      "popularity": 2,
+      "criticalScore": 60,
+      "plexFit": "A useful thriller title for broadening the local catalog.",
+      "synopsisPreview": "A savior, Odela Mallanna Swamy, protects a village from evil forces.",
+      "source": {
+        "tmdbVoteAverage": 6,
+        "tmdbVoteCount": 15
       }
     },
     {
@@ -628431,6 +628882,39 @@
       }
     },
     {
+      "id": "far-from-the-tree-2021",
+      "tmdbId": 831827,
+      "imdbId": "tt14927356",
+      "title": "Far from the Tree",
+      "originalLanguage": "en",
+      "year": 2021,
+      "releaseDate": "2021-11-24",
+      "runtimeMinutes": 7,
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "tags": [
+        "short film"
+      ],
+      "directors": [
+        "Natalie Nourigat"
+      ],
+      "cast": [],
+      "posterPath": "/39oaQUS0KxyXL6KYJ2o2u03PpHz.jpg",
+      "backdropPath": "/d3dkL8C7gfd8cv5xJLBJ3IG37nY.jpg",
+      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
+      "popularity": 1,
+      "criticalScore": 81,
+      "plexFit": "A compact animation option for easier weeknight discovery.",
+      "trailerUrl": "https://www.youtube-nocookie.com/embed/dPKg1du3xmI",
+      "synopsisPreview": "On an idyllic beach in the Pacific Northwest, curiosity gets the better of a young raccoon whose frustrated parent attempts to keep them both safe.",
+      "source": {
+        "tmdbVoteAverage": 8.085,
+        "tmdbVoteCount": 400
+      }
+    },
+    {
       "id": "gabriel-s-rapture-part-ii-2022",
       "tmdbId": 953553,
       "imdbId": "tt19121744",
@@ -628833,49 +629317,6 @@
       "source": {
         "tmdbVoteAverage": 8.1,
         "tmdbVoteCount": 155
-      }
-    },
-    {
-      "id": "a-portrait-of-jianghu-the-legend-2023",
-      "tmdbId": 1221210,
-      "imdbId": "tt35268651",
-      "title": "A Portrait of Jianghu: The Legend",
-      "originalTitle": "画江湖之天罡",
-      "originalLanguage": "zh",
-      "year": 2023,
-      "releaseDate": "2023-12-29",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Animation",
-        "Action"
-      ],
-      "tags": [
-        "martial arts",
-        "3d animation",
-        "画江湖",
-        "donghua",
-        "jianghu"
-      ],
-      "directors": [
-        "Weijie Ren",
-        "Feilong Zhou"
-      ],
-      "cast": [
-        "Meng Yu",
-        "Meme Yan",
-        "Kai Wang",
-        "Liu Qianhan"
-      ],
-      "posterPath": "/dXLsSAN6L6LjFyhPSB80axTDQoH.jpg",
-      "backdropPath": "/tyCAC89QbDqTPAGrmcpLhYql0Zf.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 80,
-      "plexFit": "A useful animation title for broadening the local catalog.",
-      "synopsisPreview": "No synopsis is available yet.",
-      "source": {
-        "tmdbVoteAverage": 8,
-        "tmdbVoteCount": 15
       }
     },
     {
@@ -630002,42 +630443,6 @@
       "source": {
         "tmdbVoteAverage": 7.944,
         "tmdbVoteCount": 450
-      }
-    },
-    {
-      "id": "creating-the-queen-s-gambit-2021",
-      "tmdbId": 784047,
-      "imdbId": "tt13818410",
-      "title": "Creating The Queen's Gambit",
-      "originalLanguage": "en",
-      "year": 2021,
-      "releaseDate": "2021-01-10",
-      "runtimeMinutes": 14,
-      "genres": [
-        "Documentary"
-      ],
-      "tags": [
-        "chess"
-      ],
-      "directors": [],
-      "cast": [
-        "Anya Taylor-Joy",
-        "Scott Frank",
-        "Bruce Pandolfini",
-        "Allan Scott",
-        "Thomas Brodie-Sangster",
-        "Sabine Schaaf"
-      ],
-      "posterPath": "/gKxPyeItCrOscP8On4y5sG3WY9A.jpg",
-      "backdropPath": "/4aTonMQCSEgu5PV3n3xRaNMZmG1.jpg",
-      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
-      "popularity": 1,
-      "criticalScore": 78,
-      "plexFit": "A compact documentary option for easier weeknight discovery.",
-      "synopsisPreview": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life.",
-      "source": {
-        "tmdbVoteAverage": 7.848,
-        "tmdbVoteCount": 145
       }
     },
     {
@@ -631826,6 +632231,42 @@
       "source": {
         "tmdbVoteAverage": 7.8,
         "tmdbVoteCount": 90
+      }
+    },
+    {
+      "id": "creating-the-queen-s-gambit-2021",
+      "tmdbId": 784047,
+      "imdbId": "tt13818410",
+      "title": "Creating The Queen's Gambit",
+      "originalLanguage": "en",
+      "year": 2021,
+      "releaseDate": "2021-01-10",
+      "runtimeMinutes": 14,
+      "genres": [
+        "Documentary"
+      ],
+      "tags": [
+        "chess"
+      ],
+      "directors": [],
+      "cast": [
+        "Anya Taylor-Joy",
+        "Scott Frank",
+        "Bruce Pandolfini",
+        "Allan Scott",
+        "Thomas Brodie-Sangster",
+        "Sabine Schaaf"
+      ],
+      "posterPath": "/gKxPyeItCrOscP8On4y5sG3WY9A.jpg",
+      "backdropPath": "/4aTonMQCSEgu5PV3n3xRaNMZmG1.jpg",
+      "posterTone": "from-stone-100 via-stone-500 to-neutral-950",
+      "popularity": 1,
+      "criticalScore": 78,
+      "plexFit": "A compact documentary option for easier weeknight discovery.",
+      "synopsisPreview": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life.",
+      "source": {
+        "tmdbVoteAverage": 7.848,
+        "tmdbVoteCount": 145
       }
     },
     {
@@ -633722,6 +634163,44 @@
       "source": {
         "tmdbVoteAverage": 7.782,
         "tmdbVoteCount": 985
+      }
+    },
+    {
+      "id": "the-storyteller-2024",
+      "tmdbId": 1108906,
+      "imdbId": "tt27304417",
+      "title": "The Storyteller",
+      "originalTitle": "L'enchanteur",
+      "originalLanguage": "fr",
+      "year": 2024,
+      "releaseDate": "2024-02-12",
+      "runtimeMinutes": 92,
+      "genres": [
+        "Drama",
+        "TV Movie"
+      ],
+      "tags": [],
+      "directors": [
+        "Philippe Lefebvre"
+      ],
+      "cast": [
+        "Charles Berling",
+        "Miranda Raison",
+        "Claire de la Rüe du Can",
+        "Pierre Perrier",
+        "Anne Charrier",
+        "Gaspard Meier-Chaurand"
+      ],
+      "posterPath": "/iqiWiA2E0pywiFW1iXAMfz8w3ex.jpg",
+      "backdropPath": "/ejJRQP4gJCAZnZQq4ytk9ZRPOrM.jpg",
+      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
+      "popularity": 1,
+      "criticalScore": 78,
+      "plexFit": "A compact drama option for easier weeknight discovery.",
+      "synopsisPreview": "No synopsis is available yet.",
+      "source": {
+        "tmdbVoteAverage": 7.821,
+        "tmdbVoteCount": 14
       }
     },
     {
@@ -636272,44 +636751,6 @@
       "source": {
         "tmdbVoteAverage": 7.731,
         "tmdbVoteCount": 80
-      }
-    },
-    {
-      "id": "the-storyteller-2024",
-      "tmdbId": 1108906,
-      "imdbId": "tt27304417",
-      "title": "The Storyteller",
-      "originalTitle": "L'enchanteur",
-      "originalLanguage": "fr",
-      "year": 2024,
-      "releaseDate": "2024-02-12",
-      "runtimeMinutes": 92,
-      "genres": [
-        "Drama",
-        "TV Movie"
-      ],
-      "tags": [],
-      "directors": [
-        "Philippe Lefebvre"
-      ],
-      "cast": [
-        "Charles Berling",
-        "Miranda Raison",
-        "Claire de la Rüe du Can",
-        "Pierre Perrier",
-        "Anne Charrier",
-        "Gaspard Meier-Chaurand"
-      ],
-      "posterPath": "/iqiWiA2E0pywiFW1iXAMfz8w3ex.jpg",
-      "backdropPath": "/ejJRQP4gJCAZnZQq4ytk9ZRPOrM.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 1,
-      "criticalScore": 78,
-      "plexFit": "A compact drama option for easier weeknight discovery.",
-      "synopsisPreview": "No synopsis is available yet.",
-      "source": {
-        "tmdbVoteAverage": 7.821,
-        "tmdbVoteCount": 14
       }
     },
     {
@@ -640992,43 +641433,6 @@
       "source": {
         "tmdbVoteAverage": 7.511,
         "tmdbVoteCount": 371
-      }
-    },
-    {
-      "id": "lou-2017",
-      "tmdbId": 433471,
-      "imdbId": "tt6267732",
-      "title": "Lou",
-      "originalLanguage": "en",
-      "year": 2017,
-      "releaseDate": "2017-06-16",
-      "runtimeMinutes": 6,
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Animation",
-        "Comedy"
-      ],
-      "tags": [
-        "short film",
-        "3d animation",
-        "short flims by pixar"
-      ],
-      "directors": [
-        "Dave Mullins"
-      ],
-      "cast": [],
-      "posterPath": "/4l9wSwvabTefMJ3TkXnh9evzmVV.jpg",
-      "backdropPath": "/f13RF99zjorGVJnSSsOqyj5dzYh.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 3,
-      "criticalScore": 75,
-      "plexFit": "A compact family option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/0iYsBnj2BUk",
-      "synopsisPreview": "A lost-and-found box holds a mysterious and unseen monster within.",
-      "source": {
-        "tmdbVoteAverage": 7.53,
-        "tmdbVoteCount": 445
       }
     },
     {
@@ -666963,45 +667367,6 @@
       }
     },
     {
-      "id": "maggie-simpson-in-the-longest-daycare-2012",
-      "tmdbId": 116440,
-      "imdbId": "tt2175842",
-      "title": "Maggie Simpson in \"The Longest Daycare\"",
-      "originalLanguage": "en",
-      "year": 2012,
-      "releaseDate": "2012-07-03",
-      "runtimeMinutes": 5,
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "tags": [
-        "blue",
-        "daycare",
-        "toddler",
-        "butterfly",
-        "cocoon",
-        "short film"
-      ],
-      "directors": [
-        "David Silverman"
-      ],
-      "cast": [],
-      "posterPath": "/6db4Dzg3GmlQxbUrJCDhcbMvMxN.jpg",
-      "backdropPath": "/cxJsU3BfJ7NkKae5gWqJkmu3aCO.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 70,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/gV-NRwLV2qU",
-      "synopsisPreview": "Maggie must navigate an eventful first day in daycare. At the Ayn Rand School for Tots, Maggie is diagnosed with average intelligence. Barred from the gifted children, she longs to escape from her glue-guzzling classmate...",
-      "source": {
-        "tmdbVoteAverage": 6.961,
-        "tmdbVoteCount": 401
-      }
-    },
-    {
       "id": "malang-2020",
       "tmdbId": 661043,
       "imdbId": "tt9877170",
@@ -684724,47 +685089,6 @@
       "source": {
         "tmdbVoteAverage": 6.794,
         "tmdbVoteCount": 51
-      }
-    },
-    {
-      "id": "vampire-princess-miyu-1988",
-      "tmdbId": 31649,
-      "imdbId": "tt0095474",
-      "title": "Vampire Princess Miyu",
-      "originalTitle": "吸血姫美夕",
-      "originalLanguage": "ja",
-      "year": 1988,
-      "releaseDate": "1988-07-21",
-      "runtimeMinutes": 100,
-      "genres": [
-        "Fantasy",
-        "Animation",
-        "Horror"
-      ],
-      "tags": [
-        "vampire",
-        "anime"
-      ],
-      "directors": [
-        "Toshiki Hirano"
-      ],
-      "cast": [
-        "Naoko Watanabe",
-        "Masato Kubota",
-        "Kaneto Shiozawa",
-        "Katsumi Toriumi",
-        "Mayumi Shou",
-        "Yuji Mitsuya"
-      ],
-      "posterPath": "/9E1MuQIu4KCY8LbH1k5aw7GkrKG.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 68,
-      "plexFit": "A compact fantasy option for easier weeknight discovery.",
-      "synopsisPreview": "Its central characters are a vampire girl named Miyu and her demonic companion Larva. Miyu is the daughter of both a human and a shinma (demon) and as such she was awakened as the guardian whose destiny is to hunt down a...",
-      "source": {
-        "tmdbVoteAverage": 6.8,
-        "tmdbVoteCount": 14
       }
     },
     {
@@ -703991,46 +704315,6 @@
       }
     },
     {
-      "id": "the-holy-grill-2026",
-      "tmdbId": 1427838,
-      "imdbId": "tt36586751",
-      "title": "The Holy Grill",
-      "originalTitle": "Extrawurst",
-      "originalLanguage": "de",
-      "year": 2026,
-      "releaseDate": "2026-01-15",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "tags": [
-        "based on play or musical"
-      ],
-      "directors": [
-        "Marcus H. Rosenmüller"
-      ],
-      "cast": [
-        "Hape Kerkeling",
-        "Christoph Maria Herbst",
-        "Fahri Yardım",
-        "Anja Knauer",
-        "Friedrich Mücke",
-        "Gaby Dohm"
-      ],
-      "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
-      "backdropPath": "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
-      "posterTone": "from-amber-200 via-orange-600 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 65,
-      "plexFit": "A useful comedy title for broadening the local catalog.",
-      "synopsisPreview": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion qui...",
-      "source": {
-        "tmdbVoteAverage": 6.5,
-        "tmdbVoteCount": 94
-      }
-    },
-    {
       "id": "the-immortal-wars-rebirth-2021",
       "tmdbId": 920258,
       "imdbId": "tt9896768",
@@ -706184,42 +706468,6 @@
       "source": {
         "tmdbVoteAverage": 6.438,
         "tmdbVoteCount": 572
-      }
-    },
-    {
-      "id": "blood-type-o-watermelon-chest-housekeeper-2021",
-      "tmdbId": 854663,
-      "title": "Blood Type O, Watermelon Chest Housekeeper",
-      "originalTitle": "O형수박가슴가정부",
-      "originalLanguage": "ko",
-      "year": 2021,
-      "releaseDate": "2021-01-08",
-      "runtimeMinutes": 70,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tags": [
-        "softcore",
-        "melodrama"
-      ],
-      "directors": [],
-      "cast": [
-        "Seung Ha",
-        "Chul Jin",
-        "Kang Min-woo",
-        "Han Yi-seul"
-      ],
-      "posterPath": "/1xdJWTn5Tuqy7yWTywC9WBPyicW.jpg",
-      "backdropPath": "/2hUbwcGfmGZ0zAnJ7ZeqvImDUPK.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 64,
-      "plexFit": "A compact drama option for easier weeknight discovery.",
-      "synopsisPreview": "Friends Cheol Min and Jae Hyuk meet and talk to each other after a long time. Jae Hyuk said that the domestic helper who recently came to work at his house is strange. He said he was worried because she couldn't do the h...",
-      "source": {
-        "tmdbVoteAverage": 6.4,
-        "tmdbVoteCount": 17
       }
     },
     {
@@ -715153,46 +715401,6 @@
       }
     },
     {
-      "id": "my-father-s-wings-2016",
-      "tmdbId": 412672,
-      "imdbId": "tt5830248",
-      "title": "My Father's Wings",
-      "originalTitle": "Babamın Kanatları",
-      "originalLanguage": "tr",
-      "year": 2016,
-      "releaseDate": "2016-07-06",
-      "runtimeMinutes": 101,
-      "genres": [
-        "Drama"
-      ],
-      "tags": [
-        "turkey",
-        "poverty",
-        "construction worker"
-      ],
-      "directors": [
-        "Kıvanç Sezer"
-      ],
-      "cast": [
-        "Menderes Samancılar",
-        "Musab Ekici",
-        "Kübra Kip",
-        "Tansel Öngel",
-        "Mustafa Kirantepe",
-        "Sarp Aydınoğlu"
-      ],
-      "posterPath": "/4jam6ORO6UfADG0HtCGutgHJPTc.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 63,
-      "plexFit": "A compact drama option for easier weeknight discovery.",
-      "synopsisPreview": "Set against the backdrop of construction activity promising to fill in the empty spaces of the urban landscape with entirely new neighborhoods, a story unfolds of an aging construction worker who, unlike his peers, has t...",
-      "source": {
-        "tmdbVoteAverage": 6.25,
-        "tmdbVoteCount": 12
-      }
-    },
-    {
       "id": "narcissus-and-goldmund-2020",
       "tmdbId": 644852,
       "imdbId": "tt9014656",
@@ -718738,43 +718946,6 @@
       "source": {
         "tmdbVoteAverage": 6.151,
         "tmdbVoteCount": 936
-      }
-    },
-    {
-      "id": "a-2017",
-      "tmdbId": 461191,
-      "imdbId": "tt5797796",
-      "title": "A",
-      "originalLanguage": "en",
-      "year": 2017,
-      "releaseDate": "2017-09-13",
-      "runtimeMinutes": 83,
-      "genres": [
-        "Drama",
-        "Music"
-      ],
-      "tags": [],
-      "directors": [
-        "Mitchell Stafiej"
-      ],
-      "cast": [
-        "Alex Zhang Hungtai",
-        "Romy Lightman",
-        "Bernardino Femminielli",
-        "Maica Armata",
-        "Alexis O'Hara",
-        "Alexandra M. Johns"
-      ],
-      "posterPath": "/qxs8BLtVdQtwgIiVMDwZvretQN5.jpg",
-      "posterTone": "from-stone-100 via-slate-600 to-neutral-950",
-      "popularity": 2,
-      "criticalScore": 62,
-      "plexFit": "A compact drama option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/aFD8oBw0DoA",
-      "synopsisPreview": "A young alcoholic ambient musician locks himself in his apartment on a dangerous seven day bender as he attempts to finish his upcoming album.",
-      "source": {
-        "tmdbVoteAverage": 6.205,
-        "tmdbVoteCount": 207
       }
     },
     {
@@ -728550,44 +728721,6 @@
       }
     },
     {
-      "id": "red-s-dream-1987",
-      "tmdbId": 13926,
-      "imdbId": "tt0093832",
-      "title": "Red's Dream",
-      "originalLanguage": "en",
-      "year": 1987,
-      "releaseDate": "1987-07-10",
-      "runtimeMinutes": 4,
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "tags": [
-        "circus",
-        "clown",
-        "unicycling",
-        "short film",
-        "unicycle",
-        "short flims by pixar"
-      ],
-      "directors": [
-        "John Lasseter"
-      ],
-      "cast": [],
-      "posterPath": "/ebPNnYqoEYntnrGdwtmppvBRHpu.jpg",
-      "backdropPath": "/dxNJOGKmFRkTw9PATxvKhjlIHuP.jpg",
-      "posterTone": "from-sky-200 via-orange-400 to-stone-900",
-      "popularity": 2,
-      "criticalScore": 61,
-      "plexFit": "A compact animation option for easier weeknight discovery.",
-      "trailerUrl": "https://www.youtube-nocookie.com/embed/M80lX3Gl5Dw",
-      "synopsisPreview": "Life as the sole sale item in the clearance corner of Eben's Bikes can get lonely. So Red, a unicycle, dreams up a clown owner and his own juggling act that steals the show. But all too soon, the applause turns into the...",
-      "source": {
-        "tmdbVoteAverage": 6.106,
-        "tmdbVoteCount": 381
-      }
-    },
-    {
       "id": "reincarnation-2005",
       "tmdbId": 14217,
       "imdbId": "tt0456630",
@@ -735006,45 +735139,6 @@
       "source": {
         "tmdbVoteAverage": 6.009,
         "tmdbVoteCount": 165
-      }
-    },
-    {
-      "id": "odela-2-2025",
-      "tmdbId": 1257693,
-      "imdbId": "tt31529147",
-      "title": "Odela 2",
-      "originalTitle": "ఒడేల 2",
-      "originalLanguage": "te",
-      "year": 2025,
-      "releaseDate": "2025-04-17",
-      "runtimeMinutes": 0,
-      "genres": [
-        "Thriller",
-        "Adventure",
-        "Crime"
-      ],
-      "tags": [],
-      "directors": [
-        "Ashok Teja"
-      ],
-      "cast": [
-        "Tamannaah Bhatia",
-        "Hebah Patel",
-        "Vasishta N. Simha",
-        "Naga Mahesh",
-        "Murali Sharma",
-        "Shafi"
-      ],
-      "posterPath": "/xG5SdRKXjWupcwXj2JJLOSX0PiS.jpg",
-      "backdropPath": "/4D7vkNkdDnAxYkmvpRaSO9diqhq.jpg",
-      "posterTone": "from-amber-200 via-stone-700 to-black",
-      "popularity": 2,
-      "criticalScore": 60,
-      "plexFit": "A useful thriller title for broadening the local catalog.",
-      "synopsisPreview": "A savior, Odela Mallanna Swamy, protects a village from evil forces.",
-      "source": {
-        "tmdbVoteAverage": 6,
-        "tmdbVoteCount": 15
       }
     },
     {
