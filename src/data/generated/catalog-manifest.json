@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:56:02.942Z",
-  "movieCount": 16651,
+  "generatedAt": "2026-12-27T16:22:18.359Z",
+  "movieCount": 16652,
   "indexFields": [
     "id",
     "tmdbId",
@@ -71,7 +71,7 @@
       "adult": 0
     },
     "ko": {
-      "total": 354,
+      "total": 355,
       "adult": 69
     },
     "hu": {
@@ -138,6 +138,10 @@
       "total": 31,
       "adult": 0
     },
+    "lv": {
+      "total": 6,
+      "adult": 0
+    },
     "fi": {
       "total": 20,
       "adult": 1
@@ -145,10 +149,6 @@
     "sr": {
       "total": 6,
       "adult": 1
-    },
-    "lv": {
-      "total": 6,
-      "adult": 0
     },
     "cn": {
       "total": 230,
